@@ -1,0 +1,67 @@
+=== Log iniciado: etapa04_milp | 2026-11-21 19:18:55 ===
+=== Archivo de log: C:\Users\dtama\Desktop\Verificacion-Robustez-Adversarial\resultados\logs\etapa04_milp_2026-11-21_19-18-55.txt ===
+Set parameter Username
+Set parameter LicenseID to value 2870067
+Academic license - for non-commercial use only - expires 2027-09-30
+================================================================
+ETAPA 4: CONSTRUCTOR DEL MILP Y EXPORTACIÓN A .LP
+================================================================
+MLP real para la parte 3: c32 | eps = 0.1 | posicion = 0
+
+----------------------------------------------------------------
+JUGUETE 2-2-2: x = (0.3, 0.1), lambda = 0, eps = 0.05
+----------------------------------------------------------------
+Clasificación de neuronas con las cotas:
+  Capa oculta 1: 2 neuronas -> 1 estables inactivas, 1 estables activas, 0 inestables
+Tamaño: 10 variables, 1 binarias (ReLU + clase), 11 restricciones (construcción: 0.009 s)
+Neuronas inestables por capa: {1: 0} (total 0)
+Estado: INFACTIBLE (status crudo de Gurobi: 3)
+Sin solución: certificado de robustez dentro de eps.
+
+----------------------------------------------------------------
+JUGUETE 2-2-2: x = (0.3, 0.1), lambda = 0, eps = 0.2
+----------------------------------------------------------------
+Clasificación de neuronas con las cotas:
+  Capa oculta 1: 2 neuronas -> 0 estables inactivas, 0 estables activas, 2 inestables
+Tamaño: 12 variables, 3 binarias (ReLU + clase), 18 restricciones (construcción: 0.001 s)
+Neuronas inestables por capa: {1: 2} (total 2)
+Estado: OPTIMO (status crudo de Gurobi: 2)
+Objetivo: t* = 0.100000000
+x' = [0.2 0.2]
+
+----------------------------------------------------------------
+EXPORTACIÓN A .LP Y RELECTURA CON GUROBI (juguete 2-2-2, eps = 0.2)
+----------------------------------------------------------------
+.lp escrito en: C:\Users\dtama\Desktop\Verificacion-Robustez-Adversarial\resultados\lp\juguete2d_eps0.2.lp
+Original: 12 variables, 3 binarias, 18 restricciones
+Releído:  12 variables, 3 binarias, 18 restricciones
+
+----------------------------------------------------------------
+MLP REAL: c32, imagen en posición 0, eps = 0.1
+----------------------------------------------------------------
+Imagen: posicion 0 -> indice_test 9583, clase 5
+Clasificación de neuronas con las cotas:
+  Capa oculta 1: 32 neuronas -> 2 estables inactivas, 8 estables activas, 22 inestables
+Tamaño: 890 variables, 31 binarias, 1716 restricciones (construcción: 0.090 s)
+Neuronas inestables por capa: {1: 22} (total 22)
+.lp escrito en: C:\Users\dtama\Desktop\Verificacion-Robustez-Adversarial\resultados\lp\c32_eps0.1_img0.lp (0.84 MB)
+
+----------------------------------------------------------------
+CHEQUEO PRELIMINAR DEL ADVERSARIAL (juguete 2-2-2, eps = 0.2)
+----------------------------------------------------------------
+Logits en x' = [0.2 0.2]: f = [0. 0.]
+f_1(x') - f_0(x') = 0.000e+00 (se requiere >= -1e-6; el empate cuenta)
+
+================================================================
+REPORTE DE VALIDACIÓN
+================================================================
+[OK] Juguete 2-2-2 eps=0.05: INFACTIBLE (certificado de robustez)
+[OK] Juguete 2-2-2 eps=0.2: OPTIMO con t* = 0.1 (tol 1e-6)
+[OK] Juguete 2-2-2 eps=0.2: x' = (0.2, 0.2) (tol 1e-6)
+[OK] Relectura del .lp conserva variables, binarias y restricciones
+[OK] MLP real: n_binarias (31) == n_inestables_total + 9 (31)
+[OK] .lp del MLP real escrito en c32_eps0.1_img0.lp
+[OK] Chequeo preliminar: f_1(x') >= f_0(x') - 1e-6
+----------------------------------------------------------------
+Resumen: 7 verificaciones, 0 fallas
+================================================================
