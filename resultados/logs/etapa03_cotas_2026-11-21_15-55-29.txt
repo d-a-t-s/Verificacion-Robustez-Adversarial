@@ -1,0 +1,47 @@
+=== Log iniciado: etapa03_cotas | 2026-11-21 15:55:29 ===
+=== Archivo de log: C:\Users\Daniel Tamaro\Desktop\Verificacion-Robustez-Adversarial\resultados\logs\etapa03_cotas_2026-11-21_15-55-29.txt ===
+================================================================
+ETAPA 3: COTAS POR ARITMÉTICA DE INTERVALOS
+================================================================
+TOL_ESTABLE = 1e-09 | caso C: modelo c32, eps = 0.1, 10000 muestras, semilla 42
+
+forward_juguete((0.3, 0.1)) = [ 0.2 -0.2] (esperado [0.2, -0.2], clase predicha 0 = lambda)
+
+----------------------------------------------------------------
+CASO A: caja de entrada [0,1]^2 (red de juguete 2-2-2)
+----------------------------------------------------------------
+Pre-activación capa 1: l = [-1.  -0.5], u = [1.  1.5] (esperado l = [-1, -0.5], u = [1, 1.5])
+Estado capa 1: [0 0] (-1 inactiva, +1 activa, 0 inestable)
+Post-ReLU capa 1: l = [0. 0.], u = [1.  1.5] (esperado [0, 0] y [1, 1.5])
+Logits: l = [-1.5 -1. ], u = [1.  1.5] (esperado l = [-1.5, -1], u = [1, 1.5])
+
+----------------------------------------------------------------
+CASO B: x = (0.3, 0.1) con eps = 0.05
+----------------------------------------------------------------
+Caja de entrada: lx = [0.25 0.05], ux = [0.35 0.15] (esperado [0.25,0.05] y [0.35,0.15])
+Neurona 1: l = 0.100000, u = 0.300000 (esperado l = 0.1, u = 0.3) -> estado +1
+Neurona 2: l = -0.200000, u = 0.000000 (esperado l = -0.2, u = 0) -> estado -1
+
+----------------------------------------------------------------
+CASO C: muestreo con el MLP c32, eps = 0.1
+----------------------------------------------------------------
+Primera imagen seleccionada: indice_test = 9583, clase = 5
+Resumen de cotas:
+  Capa oculta 1: 32 neuronas -> 2 estables inactivas, 8 estables activas, 22 inestables
+Muestras evaluadas: 10000 | violación máxima de las cotas: 0.000e+00 (tolerancia 1e-09)
+
+================================================================
+REPORTE DE VALIDACIÓN
+================================================================
+[OK] Caso A: pre-activación capa 1 l=[-1,-0.5], u=[1,1.5]
+[OK] Caso A: ambas neuronas de la capa 1 inestables
+[OK] Caso A: post-ReLU capa 1 [0,1] y [0,1.5]
+[OK] Caso A: logits l=[-1.5,-1], u=[1,1.5]
+[OK] Caso B: caja de entrada [0.25,0.35] x [0.05,0.15]
+[OK] Caso B: neurona 1 l=0.1, u=0.3 -> estable activa
+[OK] Caso B: neurona 2 l=-0.2, u=0 -> estable inactiva
+[OK] Caso C: toda pre-activación y todo logit de 10000 muestras dentro de [l, u] (dif < 1e-9)
+[OK] forward_juguete((0.3,0.1)) = [0.2, -0.2]
+----------------------------------------------------------------
+Resumen: 9 verificaciones, 0 fallas
+================================================================
