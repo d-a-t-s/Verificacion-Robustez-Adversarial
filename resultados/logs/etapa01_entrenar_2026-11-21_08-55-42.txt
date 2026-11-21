@@ -1,0 +1,154 @@
+=== Log iniciado: etapa01_entrenar | 2026-11-21 08:55:42 ===
+=== Archivo de log: C:\Users\Daniel Tamaro\Desktop\Verificacion-Robustez-Adversarial\resultados\logs\etapa01_entrenar_2026-11-21_08-55-42.txt ===
+================================================================
+ETAPA 1: DATOS Y MLPs
+================================================================
+Modelos a entrenar: ['juguete', 'c16', 'c32', 'c64', 'c32x2', 'c64x2']
+Épocas: 10 | fraccion_train: 1.0
+MNIST cargado: train=(60000, 784), test=(10000, 784)
+Rango de píxeles: [0.000000, 1.000000] (debe ser [0, 1], sin estandarizar)
+
+----------------------------------------------------------------
+MODELO: juguete -> capas ocultas [8]
+----------------------------------------------------------------
+Entrenando en GPU: NVIDIA GeForce GTX 1660 SUPER
+Época 1/10: pérdida=0.9165 accuracy_test=88.37%
+Época 2/10: pérdida=0.3961 accuracy_test=90.05%
+Época 3/10: pérdida=0.3458 accuracy_test=90.88%
+Época 4/10: pérdida=0.3235 accuracy_test=91.13%
+Época 5/10: pérdida=0.3110 accuracy_test=91.31%
+Época 6/10: pérdida=0.3033 accuracy_test=91.66%
+Época 7/10: pérdida=0.2966 accuracy_test=91.70%
+Época 8/10: pérdida=0.2923 accuracy_test=91.86%
+Época 9/10: pérdida=0.2876 accuracy_test=91.80%
+Época 10/10: pérdida=0.2839 accuracy_test=92.01%
+Modelo guardado en: C:\Users\Daniel Tamaro\Desktop\Verificacion-Robustez-Adversarial\modelos\juguete.pt
+Accuracy de test (juguete): 92.01% (tiempo total: 14.2 s)
+Diferencia máxima NumPy vs PyTorch: 8.882e-15
+Accuracy con modelo cargado: 92.01% (guardado: 92.01%)
+
+----------------------------------------------------------------
+MODELO: c16 -> capas ocultas [16]
+----------------------------------------------------------------
+Entrenando en GPU: NVIDIA GeForce GTX 1660 SUPER
+Época 1/10: pérdida=0.6994 accuracy_test=90.36%
+Época 2/10: pérdida=0.3135 accuracy_test=91.94%
+Época 3/10: pérdida=0.2780 accuracy_test=92.42%
+Época 4/10: pérdida=0.2592 accuracy_test=92.75%
+Época 5/10: pérdida=0.2440 accuracy_test=92.94%
+Época 6/10: pérdida=0.2311 accuracy_test=93.12%
+Época 7/10: pérdida=0.2197 accuracy_test=93.58%
+Época 8/10: pérdida=0.2102 accuracy_test=93.72%
+Época 9/10: pérdida=0.2018 accuracy_test=93.98%
+Época 10/10: pérdida=0.1937 accuracy_test=94.04%
+Modelo guardado en: C:\Users\Daniel Tamaro\Desktop\Verificacion-Robustez-Adversarial\modelos\c16.pt
+Accuracy de test (c16): 94.04% (tiempo total: 13.8 s)
+Diferencia máxima NumPy vs PyTorch: 7.105e-15
+Accuracy con modelo cargado: 94.04% (guardado: 94.04%)
+
+----------------------------------------------------------------
+MODELO: c32 -> capas ocultas [32]
+----------------------------------------------------------------
+Entrenando en GPU: NVIDIA GeForce GTX 1660 SUPER
+Época 1/10: pérdida=0.5642 accuracy_test=91.87%
+Época 2/10: pérdida=0.2694 accuracy_test=93.26%
+Época 3/10: pérdida=0.2208 accuracy_test=94.06%
+Época 4/10: pérdida=0.1906 accuracy_test=94.44%
+Época 5/10: pérdida=0.1683 accuracy_test=95.20%
+Época 6/10: pérdida=0.1514 accuracy_test=95.50%
+Época 7/10: pérdida=0.1384 accuracy_test=95.76%
+Época 8/10: pérdida=0.1269 accuracy_test=95.83%
+Época 9/10: pérdida=0.1180 accuracy_test=96.08%
+Época 10/10: pérdida=0.1097 accuracy_test=96.34%
+Modelo guardado en: C:\Users\Daniel Tamaro\Desktop\Verificacion-Robustez-Adversarial\modelos\c32.pt
+Accuracy de test (c32): 96.34% (tiempo total: 14.0 s)
+Diferencia máxima NumPy vs PyTorch: 1.066e-14
+Accuracy con modelo cargado: 96.34% (guardado: 96.34%)
+
+----------------------------------------------------------------
+MODELO: c64 -> capas ocultas [64]
+----------------------------------------------------------------
+Entrenando en GPU: NVIDIA GeForce GTX 1660 SUPER
+Época 1/10: pérdida=0.4810 accuracy_test=92.58%
+Época 2/10: pérdida=0.2333 accuracy_test=94.39%
+Época 3/10: pérdida=0.1816 accuracy_test=95.28%
+Época 4/10: pérdida=0.1500 accuracy_test=95.75%
+Época 5/10: pérdida=0.1273 accuracy_test=96.05%
+Época 6/10: pérdida=0.1114 accuracy_test=96.42%
+Época 7/10: pérdida=0.0981 accuracy_test=96.74%
+Época 8/10: pérdida=0.0862 accuracy_test=96.93%
+Época 9/10: pérdida=0.0774 accuracy_test=97.06%
+Época 10/10: pérdida=0.0695 accuracy_test=97.14%
+Modelo guardado en: C:\Users\Daniel Tamaro\Desktop\Verificacion-Robustez-Adversarial\modelos\c64.pt
+Accuracy de test (c64): 97.14% (tiempo total: 14.6 s)
+Diferencia máxima NumPy vs PyTorch: 1.066e-14
+Accuracy con modelo cargado: 97.14% (guardado: 97.14%)
+
+----------------------------------------------------------------
+MODELO: c32x2 -> capas ocultas [32, 32]
+----------------------------------------------------------------
+Entrenando en GPU: NVIDIA GeForce GTX 1660 SUPER
+Época 1/10: pérdida=0.5718 accuracy_test=91.96%
+Época 2/10: pérdida=0.2522 accuracy_test=93.69%
+Época 3/10: pérdida=0.2018 accuracy_test=94.35%
+Época 4/10: pérdida=0.1722 accuracy_test=94.84%
+Época 5/10: pérdida=0.1496 accuracy_test=95.65%
+Época 6/10: pérdida=0.1347 accuracy_test=95.85%
+Época 7/10: pérdida=0.1211 accuracy_test=96.21%
+Época 8/10: pérdida=0.1105 accuracy_test=96.03%
+Época 9/10: pérdida=0.1031 accuracy_test=96.27%
+Época 10/10: pérdida=0.0942 accuracy_test=96.54%
+Modelo guardado en: C:\Users\Daniel Tamaro\Desktop\Verificacion-Robustez-Adversarial\modelos\c32x2.pt
+Accuracy de test (c32x2): 96.54% (tiempo total: 16.1 s)
+Diferencia máxima NumPy vs PyTorch: 1.066e-14
+Accuracy con modelo cargado: 96.54% (guardado: 96.54%)
+
+----------------------------------------------------------------
+MODELO: c64x2 -> capas ocultas [64, 64]
+----------------------------------------------------------------
+Entrenando en GPU: NVIDIA GeForce GTX 1660 SUPER
+Época 1/10: pérdida=0.4825 accuracy_test=92.90%
+Época 2/10: pérdida=0.2188 accuracy_test=94.56%
+Época 3/10: pérdida=0.1649 accuracy_test=95.37%
+Época 4/10: pérdida=0.1326 accuracy_test=96.02%
+Época 5/10: pérdida=0.1100 accuracy_test=96.47%
+Época 6/10: pérdida=0.0933 accuracy_test=96.70%
+Época 7/10: pérdida=0.0821 accuracy_test=96.83%
+Época 8/10: pérdida=0.0719 accuracy_test=97.11%
+Época 9/10: pérdida=0.0637 accuracy_test=97.06%
+Época 10/10: pérdida=0.0552 accuracy_test=97.29%
+Modelo guardado en: C:\Users\Daniel Tamaro\Desktop\Verificacion-Robustez-Adversarial\modelos\c64x2.pt
+Accuracy de test (c64x2): 97.29% (tiempo total: 16.2 s)
+Diferencia máxima NumPy vs PyTorch: 1.066e-14
+Accuracy con modelo cargado: 97.29% (guardado: 97.29%)
+
+================================================================
+REPORTE DE VALIDACIÓN
+================================================================
+[OK] Arquitectura de juguete coincide con ARQUITECTURAS (formas de W)
+[OK] juguete contiene solo módulos Linear y ReLU
+[OK] Pesos de juguete: forward NumPy == PyTorch (dif máx < 1e-9)
+[OK] cargar_modelo(juguete) reproduce el mismo accuracy
+[OK] Arquitectura de c16 coincide con ARQUITECTURAS (formas de W)
+[OK] c16 contiene solo módulos Linear y ReLU
+[OK] Pesos de c16: forward NumPy == PyTorch (dif máx < 1e-9)
+[OK] cargar_modelo(c16) reproduce el mismo accuracy
+[OK] Arquitectura de c32 coincide con ARQUITECTURAS (formas de W)
+[OK] c32 contiene solo módulos Linear y ReLU
+[OK] Pesos de c32: forward NumPy == PyTorch (dif máx < 1e-9)
+[OK] cargar_modelo(c32) reproduce el mismo accuracy
+[OK] Arquitectura de c64 coincide con ARQUITECTURAS (formas de W)
+[OK] c64 contiene solo módulos Linear y ReLU
+[OK] Pesos de c64: forward NumPy == PyTorch (dif máx < 1e-9)
+[OK] cargar_modelo(c64) reproduce el mismo accuracy
+[OK] Arquitectura de c32x2 coincide con ARQUITECTURAS (formas de W)
+[OK] c32x2 contiene solo módulos Linear y ReLU
+[OK] Pesos de c32x2: forward NumPy == PyTorch (dif máx < 1e-9)
+[OK] cargar_modelo(c32x2) reproduce el mismo accuracy
+[OK] Arquitectura de c64x2 coincide con ARQUITECTURAS (formas de W)
+[OK] c64x2 contiene solo módulos Linear y ReLU
+[OK] Pesos de c64x2: forward NumPy == PyTorch (dif máx < 1e-9)
+[OK] cargar_modelo(c64x2) reproduce el mismo accuracy
+----------------------------------------------------------------
+Resumen: 24 verificaciones, 0 fallas
+================================================================
