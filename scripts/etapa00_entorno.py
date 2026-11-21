@@ -97,6 +97,8 @@ def prueba_gurobi(verificaciones):
 
         modelo.setObjective(gp.quicksum(x[n] for n in nombres), GRB.MAXIMIZE)
 
+        modelo.update()
+
         print(f"Modelo construido: {modelo.NumVars} variables, {modelo.NumConstrs} restricciones.")
 
         modelo.optimize()
