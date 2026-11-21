@@ -1,0 +1,12 @@
+# Dependencias del proyecto. Instalar con:  pip install -r requirements.txt
+# Nota: gurobipy y cplex instalados por pip quedan en edición limitada;
+# la etapa 0 verifica que se pueda trabajar con las ediciones completas.
+torch
+torchvision
+numpy
+pandas
+matplotlib
+psutil
+gurobipy
+cplex
+docplex
