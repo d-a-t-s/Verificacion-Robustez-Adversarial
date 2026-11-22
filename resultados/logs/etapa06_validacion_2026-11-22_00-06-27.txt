@@ -1,0 +1,33 @@
+=== Log iniciado: etapa06_validacion | 2026-11-22 00:06:27 ===
+=== Archivo de log: C:\Users\Daniel Tamaro\Desktop\Verificacion-Robustez-Adversarial\resultados\logs\etapa06_validacion_2026-11-22_00-06-27.txt ===
+================================================================
+ETAPA 6: VALIDACIÓN DEL ADVERSARIAL CONTRA LA RED REAL
+================================================================
+Red de juguete 2-2-2 | x = (0.3, 0.1) | lambda = 0 | eps = 0.1 | tol = 1e-06
+
+CASO 1: x' = (0.2, 0.2) (el óptimo de las etapas 4 y 5)
+  x' = (0.2, 0.2): clase_predicha=0 | margen=+0.000000 | norma_inf=0.100000 | es_adversarial=True | dentro_de_eps=True | valido=True
+
+CASO 2: x' = x (imagen sin perturbar)
+  x' = x: clase_predicha=0 | margen=-0.400000 | norma_inf=0.000000 | es_adversarial=False | dentro_de_eps=True | valido=False
+
+CASO 3: x' = (0.5, 0.1) (norma 0.2 > eps)
+  x' = (0.5, 0.1): clase_predicha=0 | margen=-0.600000 | norma_inf=0.200000 | es_adversarial=False | dentro_de_eps=False | valido=False
+
+CASO 4: x' = (0.3, -0.05) (un pixel fuera de [0,1])
+  x' = (0.3, -0.05): clase_predicha=0 | margen=-0.700000 | norma_inf=0.150000 | es_adversarial=False | dentro_de_eps=False | valido=False
+
+CASO EXTRA: MLP real c64x2, primera imagen seleccionada, x' = x
+  x' = x (c64x2): clase_predicha=5 | margen=-16.987862 | norma_inf=0.000000 | es_adversarial=False | dentro_de_eps=True | valido=False
+
+================================================================
+REPORTE DE VALIDACIÓN
+================================================================
+[OK] Caso 1: x'=(0.2,0.2) -> valido=True con margen≈0 y norma=0.1
+[OK] Caso 2: x'=x -> es_adversarial=False
+[OK] Caso 3: x'=(0.5,0.1) -> dentro_de_eps=False (norma 0.2)
+[OK] Caso 4: pixel fuera de [0,1] -> dentro_de_eps=False
+[OK] Extra: c64x2 con x'=x -> es_adversarial=False (la selección exige margen estricto)
+----------------------------------------------------------------
+Resumen: 5 verificaciones, 0 fallas
+================================================================
