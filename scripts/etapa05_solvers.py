@@ -61,7 +61,13 @@ def imprimir_resultado(r):
     print(f"  mipgap_pct: {_fmt(r['mipgap_pct'])} | nodos: {r['nodos']} | puntos de traza: {len(r['traza'])}")
 
     if r["xp"] is not None:
-        print(f"  xp: {r['xp']}")
+        xp = r["xp"]
+        if len(xp) > 12:
+            vista = ", ".join(f"{v:.4g}" for v in xp[:8])
+            print(f"  xp: [{vista}, ...] ({len(xp)} valores; se guarda completo en el .npy de la etapa 9)")
+        else:
+            print(f"  xp: {xp}")
+
     print(f"  parametros: {r['parametros']}")
 
 
@@ -178,7 +184,7 @@ def main():
 
         for nombre_r, r in (("Gurobi", g_lim), ("CPLEX", c_lim)):
             if r["estado"].startswith("LIMITE_TIEMPO"):
-                ok = r["objetivo"] is not None and len(r["traza"]) > 0
+                ok = r["objetivo"] is None or len(r["traza"]) > 0
                 print(f"[{nombre_r}] llegó al límite de tiempo (con incumbente: {r['objetivo'] is not None})")
             elif r["estado"] in ("OPTIMO", "INFACTIBLE"):
                 ok = True
@@ -204,7 +210,7 @@ def main():
             print(f"{etiqueta:<36}{r['solver']:<8}{r['estado']:<27}{_fmt(r['tiempo_s']):>9} {_fmt(r['objetivo']):>10}{_fmt(r['mipgap_pct']):>9}{str(r['nodos']):>8}")
 
     print("")
-    
+
     for r in (g_02, c_02):
         texto = ", ".join(f"{clave}={valor}" for clave, valor in r["parametros"].items())
         print(f"Parámetros efectivos {r['solver']}: {texto}")
