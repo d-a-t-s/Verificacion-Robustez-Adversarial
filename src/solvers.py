@@ -230,6 +230,7 @@ def resolver_cplex(ruta_lp, limite_s, threads, semilla, ruta_log):
         modelo.set_log_stream(archivo_log)
         modelo.set_results_stream(archivo_log)
         modelo.set_error_stream(archivo_log)
+        modelo.set_warning_stream(archivo_log) 
 
         modelo.parameters.timelimit.set(float(limite_s))
         modelo.parameters.clocktype.set(modelo.parameters.clocktype.values.wall)
