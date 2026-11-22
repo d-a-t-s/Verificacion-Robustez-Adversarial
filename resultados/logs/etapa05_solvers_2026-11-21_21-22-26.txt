@@ -1,0 +1,99 @@
+=== Log iniciado: etapa05_solvers | 2026-11-21 21:22:26 ===
+=== Archivo de log: C:\Users\dtama\Desktop\Verificacion-Robustez-Adversarial\resultados\logs\etapa05_solvers_2026-11-21_21-22-26.txt ===
+================================================================
+ETAPA 5: WRAPPERS DE SOLVERS (GUROBI Y CPLEX)
+================================================================
+Threads: 10 | semilla: 42 | límite de la prueba: 1.0 s
+
+----------------------------------------------------------------
+CONSTRUCCIÓN Y EXPORTACIÓN DE LOS .LP DEL JUGUETE 2-2-2
+----------------------------------------------------------------
+Set parameter Username
+Set parameter LicenseID to value 2870067
+Academic license - for non-commercial use only - expires 2027-09-30
+.lp de juguete2d_eps0.2: 12 variables, 3 binarias, 18 restricciones -> juguete2d_eps0.2.lp
+.lp de juguete2d_eps0.05: 10 variables, 1 binarias, 11 restricciones -> juguete2d_eps0.05.lp
+
+----------------------------------------------------------------
+RESOLUCIÓN DEL JUGUETE CON AMBOS SOLVERS
+----------------------------------------------------------------
+
+--- Resolviendo juguete2d_eps0.2 con gurobi (límite 60.0 s) ---
+Set parameter LogToConsole to value 0
+[Gurobi] Parámetros efectivos: timelimit_s=60.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+  estado: OPTIMO (crudo: OPTIMAL) | tiempo_s: 0.024 | objetivo: 0.1 | mejor_cota: 0.1
+  mipgap_pct: 0 | nodos: 1 | puntos de traza: 2
+  xp: [0.2 0.2]
+  parametros: {'timelimit_s': 60.0, 'threads': 10, 'semilla': 42, 'mipgap': 0.0001, 'mipgap_abs': 1e-10, 'tol_integralidad': 1e-05, 'tol_factibilidad': 1e-06}
+
+--- Resolviendo juguete2d_eps0.2 con cplex (límite 60.0 s) ---
+[CPLEX] Parámetros efectivos: timelimit_s=60.0, clocktype=wall, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+  estado: OPTIMO (crudo: integer optimal solution) | tiempo_s: 0.22 | objetivo: 0.1 | mejor_cota: 0.1
+  mipgap_pct: 0 | nodos: 0 | puntos de traza: 2
+  xp: [0.2 0.2]
+  parametros: {'timelimit_s': 60.0, 'clocktype': 'wall', 'threads': 10, 'semilla': 42, 'mipgap': 0.0001, 'mipgap_abs': 1e-06, 'tol_integralidad': 1e-05, 'tol_factibilidad': 1e-06}
+
+--- Resolviendo juguete2d_eps0.05 con gurobi (límite 60.0 s) ---
+[Gurobi] Parámetros efectivos: timelimit_s=60.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+  estado: INFACTIBLE (crudo: INFEASIBLE) | tiempo_s: 0.003 | objetivo: NA | mejor_cota: NA
+  mipgap_pct: NA | nodos: 0 | puntos de traza: 0
+  parametros: {'timelimit_s': 60.0, 'threads': 10, 'semilla': 42, 'mipgap': 0.0001, 'mipgap_abs': 1e-10, 'tol_integralidad': 1e-05, 'tol_factibilidad': 1e-06}
+
+--- Resolviendo juguete2d_eps0.05 con cplex (límite 60.0 s) ---
+[CPLEX] Parámetros efectivos: timelimit_s=60.0, clocktype=wall, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+  estado: INFACTIBLE (crudo: integer infeasible) | tiempo_s: 0.006 | objetivo: NA | mejor_cota: NA
+  mipgap_pct: NA | nodos: 0 | puntos de traza: 1
+  parametros: {'timelimit_s': 60.0, 'clocktype': 'wall', 'threads': 10, 'semilla': 42, 'mipgap': 0.0001, 'mipgap_abs': 1e-06, 'tol_integralidad': 1e-05, 'tol_factibilidad': 1e-06}
+
+----------------------------------------------------------------
+TAMAÑO DEL .LP CARGADO POR CADA SOLVER (juguete2d_eps0.2.lp)
+----------------------------------------------------------------
+Gurobi: 12 variables, 3 binarias, 18 restricciones
+CPLEX:  12 variables, 3 binarias, 18 restricciones
+
+----------------------------------------------------------------
+PRUEBA DE LÍMITE DE TIEMPO: c64x2, eps = 0.1, posición 0, límite 1.0 s
+----------------------------------------------------------------
+.lp: 1176 variables, 125 binarias, 2187 restricciones -> c64x2_eps0.1_img0.lp
+
+--- Resolviendo c64x2_eps0.1_img0 con gurobi (límite 1.0 s) ---
+[Gurobi] Parámetros efectivos: timelimit_s=1.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+  estado: LIMITE_TIEMPO_SIN_SOLUCION (crudo: TIME_LIMIT) | tiempo_s: 1.161 | objetivo: NA | mejor_cota: NA
+  mipgap_pct: NA | nodos: 1 | puntos de traza: 1
+  parametros: {'timelimit_s': 1.0, 'threads': 10, 'semilla': 42, 'mipgap': 0.0001, 'mipgap_abs': 1e-10, 'tol_integralidad': 1e-05, 'tol_factibilidad': 1e-06}
+
+--- Resolviendo c64x2_eps0.1_img0 con cplex (límite 1.0 s) ---
+[CPLEX] Parámetros efectivos: timelimit_s=1.0, clocktype=wall, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+  estado: LIMITE_TIEMPO_SIN_SOLUCION (crudo: time limit exceeded, no integer solution) | tiempo_s: 1.04 | objetivo: NA | mejor_cota: NA
+  mipgap_pct: NA | nodos: 0 | puntos de traza: 1
+  parametros: {'timelimit_s': 1.0, 'clocktype': 'wall', 'threads': 10, 'semilla': 42, 'mipgap': 0.0001, 'mipgap_abs': 1e-06, 'tol_integralidad': 1e-05, 'tol_factibilidad': 1e-06}
+[Gurobi] llegó al límite de tiempo (con incumbente: False)
+[CPLEX] llegó al límite de tiempo (con incumbente: False)
+
+----------------------------------------------------------------
+TABLA COMPARATIVA
+----------------------------------------------------------------
+instancia                           solver  estado                      tiempo_s   objetivo  mipgap%   nodos
+juguete2d_eps0.2                    gurobi  OPTIMO                         0.024        0.1        0       1
+juguete2d_eps0.2                    cplex   OPTIMO                          0.22        0.1        0       0
+juguete2d_eps0.05                   gurobi  INFACTIBLE                     0.003         NA       NA       0
+juguete2d_eps0.05                   cplex   INFACTIBLE                     0.006         NA       NA       0
+c64x2_eps0.1_img0                   gurobi  LIMITE_TIEMPO_SIN_SOLUCION     1.161         NA       NA       1
+c64x2_eps0.1_img0                   cplex   LIMITE_TIEMPO_SIN_SOLUCION      1.04         NA       NA       0
+
+Parámetros efectivos gurobi: timelimit_s=60.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+Parámetros efectivos cplex: timelimit_s=60.0, clocktype=wall, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+
+================================================================
+REPORTE DE VALIDACIÓN
+================================================================
+[OK] Gurobi juguete2d eps=0.2: OPTIMO con objetivo=0.1 y x'≈(0.2,0.2) (tol 1e-5)
+[OK] CPLEX juguete2d eps=0.2: OPTIMO con objetivo=0.1 y x'≈(0.2,0.2) (tol 1e-5)
+[OK] Gurobi juguete2d eps=0.05: INFACTIBLE
+[OK] CPLEX juguete2d eps=0.05: INFACTIBLE
+[OK] Ambos solvers cargan el mismo número de variables, binarias y restricciones
+[OK] Límite de tiempo (1.0 s) con Gurobi: LIMITE_TIEMPO_* con traza no vacía, o resolución más rápida
+[OK] Límite de tiempo (1.0 s) con CPLEX: LIMITE_TIEMPO_* con traza no vacía, o resolución más rápida
+----------------------------------------------------------------
+Resumen: 7 verificaciones, 0 fallas
+================================================================
