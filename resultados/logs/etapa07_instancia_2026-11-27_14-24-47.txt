@@ -1,0 +1,36 @@
+=== Log iniciado: etapa07_instancia | 2026-11-27 14:24:47 ===
+=== Archivo de log: C:\Users\dtama\Desktop\Verificacion-Robustez-Adversarial\resultados\logs\etapa07_instancia_2026-11-27_14-24-47.txt ===
+================================================================
+ETAPA 7: INTEGRACIÓN DE UNA INSTANCIA
+================================================================
+Threads: 10 | semilla: 42 | límite: 120.0 s | modo: MLP real juguete
+
+----------------------------------------------------------------
+INSTANCIA REAL: juguete, eps = 0.1, posición = 0
+----------------------------------------------------------------
+Set parameter Username
+Set parameter LicenseID to value 2870067
+Academic license - for non-commercial use only - expires 2027-09-30
+Set parameter LogToConsole to value 0
+[Gurobi] Parámetros efectivos: timelimit_s=120.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+[CPLEX] Parámetros efectivos: timelimit_s=120.0, clocktype=wall, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+
+INSTANCIA: modelo=juguete | eps=0.1 | posicion=0 | indice_test=9583 | clase=5
+MILP: 824 variables, 13 binarias, 1616 restricciones (construcción: 0.110 s)
+Inestables por capa: {1: 4} (total 4)
+.lp: C:\Users\dtama\Desktop\Verificacion-Robustez-Adversarial\resultados\lp\juguete_eps0.1_img0.lp
+
+solver  estado                      tiempo_s  objetivo  mipgap%   valido      margen norma_inf
+gurobi  OPTIMO                         0.404 0.0770575        0    True 3.15596e-11 0.0770575
+cplex   OPTIMO                         0.301 0.0770575        0    True 3.15588e-11 0.0770575
+
+================================================================
+REPORTE DE VALIDACIÓN
+================================================================
+[OK] Ambos solvers terminan sin estado OTRO
+[OK] gurobi: solución válida (margen=+3.156e-11, norma=0.077057)
+[OK] cplex: solución válida (margen=+3.156e-11, norma=0.077057)
+[OK] Ambos OPTIMO: |objetivo_gurobi - objetivo_cplex| = 1.388e-17 < 1e-4
+----------------------------------------------------------------
+Resumen: 4 verificaciones, 0 fallas
+================================================================
