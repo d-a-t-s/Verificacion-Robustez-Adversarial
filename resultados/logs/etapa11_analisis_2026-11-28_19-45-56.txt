@@ -1,0 +1,91 @@
+=== Log iniciado: etapa11_analisis | 2026-11-28 19:45:56 ===
+=== Archivo de log: /Users/matfigueroa/Documents/Udec/Optimizacion/Verificacion-Robustez-Adversarial/resultados/logs/etapa11_analisis_2026-11-28_19-45-56.txt ===
+================================================================
+ETAPA 11: ANÁLISIS (TABLAS Y GRÁFICOS)
+================================================================
+Filas: 50 | instancias: 25 | validación (etapa 10): disponible
+
+----------------------------------------------------------------
+TABLA B: RESUMEN POR CONFIGURACIÓN Y SOLVER
+----------------------------------------------------------------
+         config_id arquitectura  eps solver n_imagenes n_optimo n_infactible n_limite_tiempo n_otro tiempo_medio_s tiempo_mediano_s mipgap_medio_pct objetivo_medio
+   arq=c16_eps=0.1          c16  0.1 gurobi          5        5            0               0      0          0.586            0.611      3.08311e-07       0.041565
+   arq=c16_eps=0.1          c16  0.1  cplex          5        5            0               0      0         0.6678            0.671      0.000682787       0.041565
+ arq=c32x2_eps=0.1        c32x2  0.1 gurobi          5        5            0               0      0         7.4784            4.645                0      0.0415756
+ arq=c32x2_eps=0.1        c32x2  0.1  cplex          5        5            0               0      0        10.4004           11.772       0.00081861      0.0415756
+ arq=c64x2_eps=0.1        c64x2  0.1 gurobi          5        4            0               1      0        1211.79          451.137          10.8574      0.0411006
+ arq=c64x2_eps=0.1        c64x2  0.1  cplex          5        4            0               1      0         2049.8          1995.46          2.79503      0.0411006
+arq=c64x2_eps=0.05        c64x2 0.05 gurobi          5        3            2               0      0        800.042          231.977                0      0.0270573
+arq=c64x2_eps=0.05        c64x2 0.05  cplex          5        3            2               0      0        198.496          217.663       0.00520532      0.0270573
+ arq=c64x2_eps=0.2        c64x2  0.2 gurobi          5        5            0               0      0        718.736          835.258                0      0.0411006
+ arq=c64x2_eps=0.2        c64x2  0.2  cplex          5        2            0               3      0        2327.06          3600.05          11.3866      0.0411006
+
+----------------------------------------------------------------
+TABLA C: GUROBI VS CPLEX POR INSTANCIA
+----------------------------------------------------------------
+         config_id pos_imagen estado_gurobi estado_cplex tiempo_gurobi_s tiempo_cplex_s razon_tiempos    razon_tipo dif_objetivo_abs mas_rapido
+   arq=c16_eps=0.1          0        OPTIMO       OPTIMO           1.063          0.765      0.719661        exacta      2.77556e-17      cplex
+   arq=c16_eps=0.1          1        OPTIMO       OPTIMO           0.238          0.671       2.81933        exacta      1.38778e-17     gurobi
+   arq=c16_eps=0.1          2        OPTIMO       OPTIMO           0.646          0.484      0.749226        exacta      2.08167e-17      cplex
+   arq=c16_eps=0.1          3        OPTIMO       OPTIMO           0.372            0.6        1.6129        exacta      3.29597e-17     gurobi
+   arq=c16_eps=0.1          4        OPTIMO       OPTIMO           0.611          0.819       1.34043        exacta      2.77556e-17     gurobi
+ arq=c32x2_eps=0.1          0        OPTIMO       OPTIMO           4.645         10.854       2.33671        exacta      2.77556e-17     gurobi
+ arq=c32x2_eps=0.1          1        OPTIMO       OPTIMO           7.506         11.772       1.56835        exacta      2.08167e-16     gurobi
+ arq=c32x2_eps=0.1          2        OPTIMO       OPTIMO           3.616          4.234       1.17091        exacta      3.79823e-08     gurobi
+ arq=c32x2_eps=0.1          3        OPTIMO       OPTIMO           3.945         12.065        3.0583        exacta      1.04083e-17     gurobi
+ arq=c32x2_eps=0.1          4        OPTIMO       OPTIMO           17.68         13.077      0.739649        exacta      6.93889e-18      cplex
+ arq=c64x2_eps=0.1          0   LIM_CON_SOL       OPTIMO         3600.04        2651.58      0.736541 cota superior                0      cplex
+ arq=c64x2_eps=0.1          1        OPTIMO       OPTIMO         451.137        306.958       0.68041        exacta      2.99297e-10      cplex
+ arq=c64x2_eps=0.1          2        OPTIMO       OPTIMO         1932.49        1995.46       1.03259        exacta      1.09575e-09     gurobi
+ arq=c64x2_eps=0.1          3        OPTIMO  LIM_CON_SOL          30.646        3600.05       117.472 cota inferior       1.4356e-09     gurobi
+ arq=c64x2_eps=0.1          4        OPTIMO       OPTIMO          44.624        1694.96       37.9831        exacta      1.41864e-08     gurobi
+arq=c64x2_eps=0.05          0    INFACTIBLE   INFACTIBLE         2788.24          56.41     0.0202314        exacta               NA      cplex
+arq=c64x2_eps=0.05          1        OPTIMO       OPTIMO          65.584        288.676       4.40162        exacta      1.17961e-16     gurobi
+arq=c64x2_eps=0.05          2    INFACTIBLE   INFACTIBLE         849.774         79.183     0.0931812        exacta               NA      cplex
+arq=c64x2_eps=0.05          3        OPTIMO       OPTIMO          64.637        217.663       3.36747        exacta      5.55112e-17     gurobi
+arq=c64x2_eps=0.05          4        OPTIMO       OPTIMO         231.977        350.546       1.51112        exacta      3.44024e-11     gurobi
+ arq=c64x2_eps=0.2          0        OPTIMO  LIM_CON_SOL          1044.1        3600.05       3.44799 cota inferior      1.55138e-08     gurobi
+ arq=c64x2_eps=0.2          1        OPTIMO       OPTIMO         287.249        437.808       1.52414        exacta      2.28983e-16     gurobi
+ arq=c64x2_eps=0.2          2        OPTIMO  LIM_CON_SOL          1362.1        3600.06       2.64303 cota inferior      6.21701e-10     gurobi
+ arq=c64x2_eps=0.2          3        OPTIMO  LIM_CON_SOL          64.976        3602.42       55.4424 cota inferior      2.08138e-10     gurobi
+ arq=c64x2_eps=0.2          4        OPTIMO       OPTIMO         835.258        394.934      0.472829        exacta       3.1225e-17      cplex
+
+Tabla A (50 filas), B y C guardadas en /Users/matfigueroa/Documents/Udec/Optimizacion/Verificacion-Robustez-Adversarial/resultados/tablas (CSV y .md).
+
+----------------------------------------------------------------
+OBSERVACIONES
+----------------------------------------------------------------
+Resoluciones con límite de tiempo y solución: 5; en 5 el otro solver demostró el óptimo y la diferencia máxima de objetivos es 1.55e-08.
+Solver más rápido en 25 instancias comparables: Gurobi 17, CPLEX 8 (razon_tipo != exacta en 5).
+
+----------------------------------------------------------------
+GRÁFICOS
+----------------------------------------------------------------
+25 gráficos de evolución y 1 de barras guardados en /Users/matfigueroa/Documents/Udec/Optimizacion/Verificacion-Robustez-Adversarial/resultados/graficos
+
+----------------------------------------------------------------
+LIMITACIONES Y NOTAS
+----------------------------------------------------------------
+  - El MIPGap no se define idéntico en ambos solvers (cada uno usa su fórmula y sus tolerancias por defecto, p. ej. MIPGapAbs 1e-10 en Gurobi y 1e-6 en CPLEX); se reporta tal cual lo informa cada uno.
+  - OPTIMO significa óptimo dentro de la tolerancia de gap por defecto, no necesariamente gap = 0.
+  - Los empates cuentan como adversarial y la validación usa la tolerancia TOL_VALIDACION (1e-6): un x' sobre la frontera puede tener margen del orden de ±1e-9.
+  - Las cotas son por aritmética de intervalos, sin refinamiento por LP.
+  - Se verifica la copia float64 de los pesos entrenados; el .lp que escribe Gurobi redondea los coeficientes a 1e-10 (efecto < 1e-9 en los logits).
+  - El tiempo medido es de pared de la llamada de resolución. En la corrida original incluía además la lectura del .lp (≈5-16 ms; corregido después en src/solvers.py).
+  - Con límite de tiempo el tiempo real es mayor que el medido: la media de tiempos queda sesgada y las razones de tiempos pasan a ser cotas (ver razon_tipo en la Tabla C). Preferir la mediana y n_limite_tiempo.
+  - Con pocas imágenes por configuración y una sola semilla, las comparaciones entre solvers son descriptivas, no estadísticamente concluyentes.
+
+================================================================
+REPORTE DE VALIDACIÓN
+================================================================
+[OK] Tabla A tiene una fila por cada resolución de resultados.csv (50)
+[OK] Tabla C tiene una fila por instancia (25) con ambos solvers
+[OK] Tabla B: óptimo + infactible + límite + otro = nº de imágenes en cada grupo
+[OK] Toda solución figura en validacion.csv y es válida (valido=True)
+[OK] Ninguna resolución terminó con estado OTRO
+[OK] Se escribieron las Tablas A, B y C (CSV y .md)
+[OK] Se generaron los gráficos de evolución (25 de 25)
+[OK] Se generó el gráfico de barras de tiempos
+----------------------------------------------------------------
+Resumen: 8 verificaciones, 0 fallas
+================================================================
