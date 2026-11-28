@@ -1,0 +1,109 @@
+=== Log iniciado: etapa10_validar_resultados | 2026-11-28 18:16:04 ===
+=== Archivo de log: /Users/matfigueroa/Documents/Udec/Optimizacion/Verificacion-Robustez-Adversarial/resultados/logs/etapa10_validar_resultados_2026-11-28_18-16-04.txt ===
+================================================================
+ETAPA 10: VALIDACIÓN FINAL DE LOS EJEMPLOS ADVERSARIALES
+================================================================
+Filas en resultados.csv: 50
+
+----------------------------------------------------------------
+VALIDACIÓN DE CADA SOLUCIÓN CONTRA LA RED REAL (float64)
+----------------------------------------------------------------
+config_id                img solver estado                            margen  norma_inf |norma-obj|  valido
+arq=c16_eps=0.1            0 gurobi OPTIMO                        +1.086e-11   0.085747 4.16334e-17  True
+arq=c16_eps=0.1            0 cplex  OPTIMO                        +1.085e-11   0.085747 6.93889e-17  True
+arq=c32x2_eps=0.1          0 cplex  OPTIMO                        -1.184e-10   0.064977 5.55112e-17  True
+arq=c32x2_eps=0.1          0 gurobi OPTIMO                        -1.184e-10   0.064977 8.32667e-17  True
+arq=c64x2_eps=0.1          0 gurobi LIMITE_TIEMPO_CON_SOLUCION    -1.316e-11   0.063105 5.55112e-17  True
+arq=c64x2_eps=0.1          0 cplex  OPTIMO                        -1.316e-11   0.063105 4.16334e-17  True
+arq=c64x2_eps=0.2          0 gurobi OPTIMO                        -1.316e-11   0.063105 4.16334e-17  True
+arq=c64x2_eps=0.2          0 cplex  LIMITE_TIEMPO_CON_SOLUCION    -1.315e-11   0.063105 5.30525e-07  True
+arq=c16_eps=0.1            1 cplex  OPTIMO                        -7.007e-11   0.021213 5.55112e-17  True
+arq=c16_eps=0.1            1 gurobi OPTIMO                        -7.007e-11   0.021213 6.93889e-17  True
+arq=c32x2_eps=0.1          1 gurobi OPTIMO                        +5.238e-11   0.049837 9.02056e-17  True
+arq=c32x2_eps=0.1          1 cplex  OPTIMO                        +5.235e-11   0.049837 7.63278e-17  True
+arq=c64x2_eps=0.1          1 cplex  OPTIMO                        -2.983e-10   0.034787 5.55112e-17  True
+arq=c64x2_eps=0.1          1 gurobi OPTIMO                        -3.042e-10   0.034788 1.04626e-07  True
+arq=c64x2_eps=0.05         1 gurobi OPTIMO                        -2.983e-10   0.034787 4.85723e-17  True
+arq=c64x2_eps=0.05         1 cplex  OPTIMO                        -2.983e-10   0.034787 4.16334e-17  True
+arq=c64x2_eps=0.2          1 cplex  OPTIMO                        -2.983e-10   0.034787 9.71445e-17  True
+arq=c64x2_eps=0.2          1 gurobi OPTIMO                        -2.983e-10   0.034787 9.02056e-17  True
+arq=c16_eps=0.1            2 gurobi OPTIMO                        +5.419e-11   0.034056   6.245e-17  True
+arq=c16_eps=0.1            2 cplex  OPTIMO                        +5.418e-11   0.034056 2.77556e-17  True
+arq=c32x2_eps=0.1          2 cplex  OPTIMO                        -1.632e-10   0.040273 3.46945e-17  True
+arq=c32x2_eps=0.1          2 gurobi OPTIMO                        -1.624e-10   0.040272   6.245e-17  True
+arq=c64x2_eps=0.1          2 gurobi OPTIMO                        +3.922e-09   0.061227 7.69728e-07  True
+arq=c64x2_eps=0.1          2 cplex  OPTIMO                        -2.666e-10   0.061226   6.245e-17  True
+arq=c64x2_eps=0.2          2 gurobi OPTIMO                        -8.366e-09   0.061227 4.86189e-07  True
+arq=c64x2_eps=0.2          2 cplex  LIMITE_TIEMPO_CON_SOLUCION    -2.667e-10   0.061226 4.16334e-17  True
+arq=c16_eps=0.1            3 cplex  OPTIMO                        +2.321e-11   0.015165   6.245e-17  True
+arq=c16_eps=0.1            3 gurobi OPTIMO                        +2.320e-11   0.015165 6.76542e-17  True
+arq=c32x2_eps=0.1          3 gurobi OPTIMO                        +1.040e-10   0.013751 8.67362e-17  True
+arq=c32x2_eps=0.1          3 cplex  OPTIMO                        +1.040e-10   0.013751 4.16334e-17  True
+arq=c64x2_eps=0.1          3 cplex  LIMITE_TIEMPO_CON_SOLUCION    +9.869e-11   0.017978  3.4338e-09  True
+arq=c64x2_eps=0.1          3 gurobi OPTIMO                        +9.869e-11   0.017978 4.85723e-17  True
+arq=c64x2_eps=0.05         3 gurobi OPTIMO                        +9.868e-11   0.017978 8.32667e-17  True
+arq=c64x2_eps=0.05         3 cplex  OPTIMO                        +9.867e-11   0.017978 8.32667e-17  True
+arq=c64x2_eps=0.2          3 cplex  LIMITE_TIEMPO_CON_SOLUCION    +9.865e-11   0.017978 2.20634e-09  True
+arq=c64x2_eps=0.2          3 gurobi OPTIMO                        +9.868e-11   0.017978 5.89806e-17  True
+arq=c16_eps=0.1            4 gurobi OPTIMO                        +5.197e-11   0.051645 6.93889e-17  True
+arq=c16_eps=0.1            4 cplex  OPTIMO                        +5.198e-11   0.051645 4.16334e-17  True
+arq=c32x2_eps=0.1          4 cplex  OPTIMO                        -1.331e-10   0.039041 6.93889e-17  True
+arq=c32x2_eps=0.1          4 gurobi OPTIMO                        -1.331e-10   0.039041 1.31839e-16  True
+arq=c64x2_eps=0.1          4 gurobi OPTIMO                        -3.901e-11   0.028407 1.70003e-16  True
+arq=c64x2_eps=0.1          4 cplex  OPTIMO                        -3.910e-11   0.028407 4.85723e-17  True
+arq=c64x2_eps=0.05         4 cplex  OPTIMO                        -3.910e-11   0.028407 4.51028e-17  True
+arq=c64x2_eps=0.05         4 gurobi OPTIMO                        -3.910e-11   0.028407 4.25245e-08  True
+arq=c64x2_eps=0.2          4 gurobi OPTIMO                        -3.910e-11   0.028407 1.83881e-16  True
+arq=c64x2_eps=0.2          4 cplex  OPTIMO                        -3.910e-11   0.028407 4.85723e-17  True
+CSV guardado en: /Users/matfigueroa/Documents/Udec/Optimizacion/Verificacion-Robustez-Adversarial/resultados/crudos/validacion.csv
+
+Total de soluciones: 46 | válidas: 46 | inválidas: 0
+
+----------------------------------------------------------------
+CONSISTENCIA ENTRE SOLVERS (por instancia)
+----------------------------------------------------------------
+[ok]             arq=c16_eps=0.1         img0 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 2.78e-17
+[ok]             arq=c32x2_eps=0.1       img0 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 2.78e-17
+[ok]             arq=c64x2_eps=0.1       img0 gurobi=LIMITE_TIEMPO_CON_SOLUCION, cplex=OPTIMO -> con solución en ambos (límite de tiempo): comparables solo por cota
+[ok]             arq=c64x2_eps=0.05      img0 gurobi=INFACTIBLE, cplex=INFACTIBLE -> no comparable (sin solución o sin certificado en algún solver)
+[ok]             arq=c64x2_eps=0.2       img0 gurobi=OPTIMO, cplex=LIMITE_TIEMPO_CON_SOLUCION -> con solución en ambos (límite de tiempo): comparables solo por cota
+[ok]             arq=c16_eps=0.1         img1 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 1.39e-17
+[ok]             arq=c32x2_eps=0.1       img1 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 2.08e-16
+[ok]             arq=c64x2_eps=0.1       img1 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 2.99e-10
+[ok]             arq=c64x2_eps=0.05      img1 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 1.18e-16
+[ok]             arq=c64x2_eps=0.2       img1 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 2.29e-16
+[ok]             arq=c16_eps=0.1         img2 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 2.08e-17
+[ok]             arq=c32x2_eps=0.1       img2 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 3.80e-08
+[ok]             arq=c64x2_eps=0.1       img2 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 1.10e-09
+[ok]             arq=c64x2_eps=0.05      img2 gurobi=INFACTIBLE, cplex=INFACTIBLE -> no comparable (sin solución o sin certificado en algún solver)
+[ok]             arq=c64x2_eps=0.2       img2 gurobi=OPTIMO, cplex=LIMITE_TIEMPO_CON_SOLUCION -> con solución en ambos (límite de tiempo): comparables solo por cota
+[ok]             arq=c16_eps=0.1         img3 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 3.30e-17
+[ok]             arq=c32x2_eps=0.1       img3 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 1.04e-17
+[ok]             arq=c64x2_eps=0.1       img3 gurobi=OPTIMO, cplex=LIMITE_TIEMPO_CON_SOLUCION -> con solución en ambos (límite de tiempo): comparables solo por cota
+[ok]             arq=c64x2_eps=0.05      img3 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 5.55e-17
+[ok]             arq=c64x2_eps=0.2       img3 gurobi=OPTIMO, cplex=LIMITE_TIEMPO_CON_SOLUCION -> con solución en ambos (límite de tiempo): comparables solo por cota
+[ok]             arq=c16_eps=0.1         img4 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 2.78e-17
+[ok]             arq=c32x2_eps=0.1       img4 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 6.94e-18
+[ok]             arq=c64x2_eps=0.1       img4 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 1.42e-08
+[ok]             arq=c64x2_eps=0.05      img4 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 3.44e-11
+[ok]             arq=c64x2_eps=0.2       img4 gurobi=OPTIMO, cplex=OPTIMO -> |dif objetivos| = 3.12e-17
+
+----------------------------------------------------------------
+VERIFICACIONES ADICIONALES (no pedidas en el prompt)
+----------------------------------------------------------------
+  Entre distintos ε de la misma (arquitectura, imagen): sin contradicciones.
+  Máxima diferencia |norma real - objetivo del MILP| = 7.697e-07
+
+================================================================
+REPORTE DE VALIDACIÓN
+================================================================
+[OK] Toda fila con solución tiene su .npy
+[OK] Identificadores (indice_test, clase) coinciden con la selección y con MNIST
+[OK] Todas las soluciones son válidas (46 de 46)
+[OK] Consistencia entre solvers: 0 inconsistencias en 25 instancias
+[OK] Consistencia entre distintos ε (mismo t* si OPTIMO; INFACTIBLE implica t* > ε)
+[OK] La norma real de cada solución no supera el objetivo del MILP
+[OK] En OPTIMO, la norma real coincide con el objetivo del MILP (tol 1e-6)
+----------------------------------------------------------------
+Resumen: 7 verificaciones, 0 fallas
+================================================================

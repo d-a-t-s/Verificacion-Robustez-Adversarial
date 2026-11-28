@@ -175,6 +175,9 @@ def resolver_gurobi(ruta_lp, limite_s, threads, semilla, ruta_log):
                 cota = None if abs(cota) >= UMBRAL_INF else float(cota)
                 colector.registrar(time.perf_counter() - t0, inc, cota)
 
+        # El reloj parte justo antes de resolver: no cuenta la lectura del .lp ni
+        # el arranque del entorno (el callback usa este mismo t0).
+        t0 = time.perf_counter()
         modelo.optimize(callback)
         tiempo = time.perf_counter() - t0
 
@@ -253,6 +256,9 @@ def resolver_cplex(ruta_lp, limite_s, threads, semilla, ruta_log):
         modelo.read(str(ruta_lp))
 
         colector = _ColectorTraza()
+        # El reloj parte justo antes de resolver: no cuenta la creación del
+        # objeto CPLEX ni la lectura del .lp.
+        t0 = time.perf_counter()
         modelo.set_callback(_TrazaCPLEX(colector, t0), Context.id.global_progress)
 
         modelo.solve()
