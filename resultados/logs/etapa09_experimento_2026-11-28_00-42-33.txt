@@ -1,0 +1,235 @@
+=== Log iniciado: etapa09_experimento | 2026-11-28 00:42:33 ===
+=== Archivo de log: /home/optimizacion-2026/grupo09/Verificacion-Robustez-Adversarial/resultados/logs/etapa09_experimento_2026-11-28_00-42-33.txt ===
+================================================================
+ETAPA 9: EXPERIMENTO FINAL
+================================================================
+Configuración: config_experimento.py
+threads: 16 | semilla: 42 | límite: 3600 s | N_IMAGENES: 5
+
+Configuraciones (5):
+  arq=c16_eps=0.1
+  arq=c32x2_eps=0.1
+  arq=c64x2_eps=0.1
+  arq=c64x2_eps=0.05
+  arq=c64x2_eps=0.2
+
+Instancias: 5 configuraciones × 5 imágenes = 25
+MILPs: 25 instancias × 2 solvers = 50
+Peor caso de tiempo: 50 × 3600 s = 50.00 h
+
+--- Instancia 1 de 25: arq=c16_eps=0.1, pos = 0 (orden de solvers: gurobi, cplex) ---
+Set parameter Username
+Set parameter LicenseID to value 2889346
+Academic license - for non-commercial use only - expires 2027-11-27
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=1.063 s | objetivo=0.0857467 | mipgap=0 % | nodos=260
+    transcurrido: 1 s | restante estimado: 68 s
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=0.765 s | objetivo=0.0857467 | mipgap=0.00341393 % | nodos=125
+    transcurrido: 2 s | restante estimado: 54 s
+
+--- Instancia 2 de 25: arq=c32x2_eps=0.1, pos = 0 (orden de solvers: cplex, gurobi) ---
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=10.854 s | objetivo=0.0649769 | mipgap=0.00409305 % | nodos=8122
+    transcurrido: 13 s | restante estimado: 3.5 min
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=4.645 s | objetivo=0.0649769 | mipgap=0 % | nodos=2226
+    transcurrido: 18 s | restante estimado: 3.5 min
+
+--- Instancia 3 de 25: arq=c64x2_eps=0.1, pos = 0 (orden de solvers: gurobi, cplex) ---
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=3600.04 s | objetivo=0.0631048 | mipgap=54.287 % | nodos=2139763
+    transcurrido: 60.3 min | restante estimado: 9.05 h
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=2651.58 s | objetivo=0.0631048 | mipgap=0.00994279 % | nodos=3376107
+    transcurrido: 1.74 h | restante estimado: 12.77 h
+
+--- Instancia 4 de 25: arq=c64x2_eps=0.05, pos = 0 (orden de solvers: cplex, gurobi) ---
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=INFACTIBLE | tiempo=56.41 s | objetivo=NA | mipgap=NA % | nodos=23405
+    transcurrido: 1.76 h | restante estimado: 10.80 h
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=INFACTIBLE | tiempo=2788.24 s | objetivo=NA | mipgap=NA % | nodos=1114632
+    transcurrido: 2.53 h | restante estimado: 13.29 h
+
+--- Instancia 5 de 25: arq=c64x2_eps=0.2, pos = 0 (orden de solvers: gurobi, cplex) ---
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=1044.1 s | objetivo=0.0631048 | mipgap=0 % | nodos=618833
+    transcurrido: 2.82 h | restante estimado: 12.86 h
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=3600.05 s | objetivo=0.0631048 | mipgap=7.85842 % | nodos=3767090
+    transcurrido: 3.82 h | restante estimado: 15.29 h
+
+--- Instancia 6 de 25: arq=c16_eps=0.1, pos = 1 (orden de solvers: cplex, gurobi) ---
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=0.671 s | objetivo=0.0212129 | mipgap=0 % | nodos=57
+    transcurrido: 3.82 h | restante estimado: 13.55 h
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=0.238 s | objetivo=0.0212129 | mipgap=1.54155e-06 % | nodos=1
+    transcurrido: 3.82 h | restante estimado: 12.11 h
+
+--- Instancia 7 de 25: arq=c32x2_eps=0.1, pos = 1 (orden de solvers: gurobi, cplex) ---
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=7.506 s | objetivo=0.0498367 | mipgap=0 % | nodos=4690
+    transcurrido: 3.82 h | restante estimado: 10.89 h
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=11.772 s | objetivo=0.0498367 | mipgap=0 % | nodos=10874
+    transcurrido: 3.83 h | restante estimado: 9.84 h
+
+--- Instancia 8 de 25: arq=c64x2_eps=0.1, pos = 1 (orden de solvers: cplex, gurobi) ---
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=306.958 s | objetivo=0.0347874 | mipgap=0.00911156 % | nodos=167874
+    transcurrido: 3.91 h | restante estimado: 9.13 h
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=451.137 s | objetivo=0.0347874 | mipgap=0 % | nodos=320027
+    transcurrido: 4.04 h | restante estimado: 8.58 h
+
+--- Instancia 9 de 25: arq=c64x2_eps=0.05, pos = 1 (orden de solvers: gurobi, cplex) ---
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=65.584 s | objetivo=0.0347874 | mipgap=0 % | nodos=41694
+    transcurrido: 4.06 h | restante estimado: 7.88 h
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=288.676 s | objetivo=0.0347874 | mipgap=0.00881792 % | nodos=224587
+    transcurrido: 4.14 h | restante estimado: 7.36 h
+
+--- Instancia 10 de 25: arq=c64x2_eps=0.2, pos = 1 (orden de solvers: cplex, gurobi) ---
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=437.808 s | objetivo=0.0347874 | mipgap=0.00579687 % | nodos=314780
+    transcurrido: 4.26 h | restante estimado: 6.95 h
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=287.249 s | objetivo=0.0347874 | mipgap=0 % | nodos=215928
+    transcurrido: 4.34 h | restante estimado: 6.51 h
+
+--- Instancia 11 de 25: arq=c16_eps=0.1, pos = 2 (orden de solvers: gurobi, cplex) ---
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=0.646 s | objetivo=0.0340555 | mipgap=0 % | nodos=113
+    transcurrido: 4.34 h | restante estimado: 5.99 h
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=0.484 s | objetivo=0.0340555 | mipgap=0 % | nodos=0
+    transcurrido: 4.34 h | restante estimado: 5.52 h
+
+--- Instancia 12 de 25: arq=c32x2_eps=0.1, pos = 2 (orden de solvers: cplex, gurobi) ---
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=4.234 s | objetivo=0.0402725 | mipgap=0 % | nodos=2567
+    transcurrido: 4.34 h | restante estimado: 5.10 h
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=3.616 s | objetivo=0.0402725 | mipgap=0 % | nodos=2170
+    transcurrido: 4.34 h | restante estimado: 4.70 h
+
+--- Instancia 13 de 25: arq=c64x2_eps=0.1, pos = 2 (orden de solvers: gurobi, cplex) ---
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=1932.49 s | objetivo=0.0612261 | mipgap=0 % | nodos=1218691
+    transcurrido: 4.88 h | restante estimado: 4.88 h
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=1995.46 s | objetivo=0.0612261 | mipgap=0.00904206 % | nodos=1865517
+    transcurrido: 5.43 h | restante estimado: 5.01 h
+
+--- Instancia 14 de 25: arq=c64x2_eps=0.05, pos = 2 (orden de solvers: cplex, gurobi) ---
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=INFACTIBLE | tiempo=79.183 s | objetivo=NA | mipgap=NA % | nodos=42846
+    transcurrido: 5.45 h | restante estimado: 4.65 h
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=INFACTIBLE | tiempo=849.774 s | objetivo=NA | mipgap=NA % | nodos=352903
+    transcurrido: 5.69 h | restante estimado: 4.47 h
+
+--- Instancia 15 de 25: arq=c64x2_eps=0.2, pos = 2 (orden de solvers: gurobi, cplex) ---
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=1362.1 s | objetivo=0.0612261 | mipgap=0 % | nodos=744883
+    transcurrido: 6.07 h | restante estimado: 4.40 h
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=3600.06 s | objetivo=0.0612261 | mipgap=16.958 % | nodos=3917610
+    transcurrido: 7.07 h | restante estimado: 4.71 h
+
+--- Instancia 16 de 25: arq=c16_eps=0.1, pos = 3 (orden de solvers: cplex, gurobi) ---
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=0.6 s | objetivo=0.0151648 | mipgap=0 % | nodos=65
+    transcurrido: 7.07 h | restante estimado: 4.33 h
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=0.372 s | objetivo=0.0151648 | mipgap=0 % | nodos=17
+    transcurrido: 7.07 h | restante estimado: 3.98 h
+
+--- Instancia 17 de 25: arq=c32x2_eps=0.1, pos = 3 (orden de solvers: gurobi, cplex) ---
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=3.945 s | objetivo=0.0137511 | mipgap=0 % | nodos=1420
+    transcurrido: 7.07 h | restante estimado: 3.64 h
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=12.065 s | objetivo=0.0137511 | mipgap=0 % | nodos=8695
+    transcurrido: 7.07 h | restante estimado: 3.33 h
+
+--- Instancia 18 de 25: arq=c64x2_eps=0.1, pos = 3 (orden de solvers: cplex, gurobi) ---
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=3600.05 s | objetivo=0.017978 | mipgap=13.9379 % | nodos=2488143
+    transcurrido: 8.07 h | restante estimado: 3.46 h
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=30.646 s | objetivo=0.017978 | mipgap=0 % | nodos=18825
+    transcurrido: 8.08 h | restante estimado: 3.14 h
+
+--- Instancia 19 de 25: arq=c64x2_eps=0.05, pos = 3 (orden de solvers: gurobi, cplex) ---
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=64.637 s | objetivo=0.017978 | mipgap=0 % | nodos=30293
+    transcurrido: 8.10 h | restante estimado: 2.85 h
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=217.663 s | objetivo=0.017978 | mipgap=0.00247071 % | nodos=114573
+    transcurrido: 8.16 h | restante estimado: 2.58 h
+
+--- Instancia 20 de 25: arq=c64x2_eps=0.2, pos = 3 (orden de solvers: cplex, gurobi) ---
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=3602.42 s | objetivo=0.017978 | mipgap=32.1081 % | nodos=2241728
+    transcurrido: 9.16 h | restante estimado: 2.58 h
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=64.976 s | objetivo=0.017978 | mipgap=0 % | nodos=49551
+    transcurrido: 9.18 h | restante estimado: 2.30 h
+
+--- Instancia 21 de 25: arq=c16_eps=0.1, pos = 4 (orden de solvers: gurobi, cplex) ---
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=0.611 s | objetivo=0.0516451 | mipgap=0 % | nodos=106
+    transcurrido: 9.18 h | restante estimado: 2.02 h
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=0.819 s | objetivo=0.0516451 | mipgap=0 % | nodos=89
+    transcurrido: 9.18 h | restante estimado: 1.75 h
+
+--- Instancia 22 de 25: arq=c32x2_eps=0.1, pos = 4 (orden de solvers: cplex, gurobi) ---
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=13.077 s | objetivo=0.0390407 | mipgap=0 % | nodos=11226
+    transcurrido: 9.19 h | restante estimado: 89.7 min
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=17.68 s | objetivo=0.0390407 | mipgap=0 % | nodos=8967
+    transcurrido: 9.19 h | restante estimado: 75.2 min
+
+--- Instancia 23 de 25: arq=c64x2_eps=0.1, pos = 4 (orden de solvers: gurobi, cplex) ---
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=44.624 s | objetivo=0.0284066 | mipgap=0 % | nodos=17671
+    transcurrido: 9.20 h | restante estimado: 61.3 min
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=1694.96 s | objetivo=0.0284065 | mipgap=0.00913155 % | nodos=1555666
+    transcurrido: 9.67 h | restante estimado: 50.5 min
+
+--- Instancia 24 de 25: arq=c64x2_eps=0.05, pos = 4 (orden de solvers: cplex, gurobi) ---
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=350.546 s | objetivo=0.0284065 | mipgap=0.00432734 % | nodos=195345
+    transcurrido: 9.77 h | restante estimado: 37.4 min
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=231.977 s | objetivo=0.0284065 | mipgap=0 % | nodos=185683
+    transcurrido: 9.84 h | restante estimado: 24.6 min
+
+--- Instancia 25 de 25: arq=c64x2_eps=0.2, pos = 4 (orden de solvers: gurobi, cplex) ---
+[Gurobi] Parámetros efectivos: timelimit_s=3600.0, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [gurobi] estado=OPTIMO | tiempo=835.258 s | objetivo=0.0284065 | mipgap=0 % | nodos=608132
+    transcurrido: 10.07 h | restante estimado: 12.3 min
+[CPLEX] Parámetros efectivos: timelimit_s=3600.0, clocktype=wall, threads=16, semilla=42, mipgap=0.0001, mipgap_abs=1e-06, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    [cplex] estado=OPTIMO | tiempo=394.934 s | objetivo=0.0284065 | mipgap=0.00282615 % | nodos=206810
+
+Resoluciones nuevas: 50 | tiempo total: 10.18 h
+CSV: /home/optimizacion-2026/grupo09/Verificacion-Robustez-Adversarial/resultados/crudos/resultados.csv
+
+================================================================
+REPORTE DE VALIDACIÓN
+================================================================
+[OK] Plan construido: 5 configuraciones y 50 MILPs
+[OK] Se resolvieron los MILPs pendientes (50)
+[OK] Todas las resoluciones del plan están en resultados.csv
+[OK] Se guardaron los .npy y las trazas de cada resolución
+[OK] Ninguna resolución nueva quedó con estado OTRO
+----------------------------------------------------------------
+Resumen: 5 verificaciones, 0 fallas
+================================================================

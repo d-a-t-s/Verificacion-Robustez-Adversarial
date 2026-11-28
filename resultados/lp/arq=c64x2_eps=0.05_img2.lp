@@ -1,6 +1,6 @@
-\ Model c64x2_eps0.1_img0
+\ Model arq=c64x2_eps=0.05_img2
 \ LP format - for model browsing. Use MPS format to capture full model detail.
-\ Signature: 0xc33e8286e1b9e714
+\ Signature: 0xee24ee7cde5bfde5
 Minimize
   t
 Subject To
@@ -298,42 +298,42 @@ Subject To
  norma_inf_145: - xp_145 - t <= 0
  norma_sup_146: xp_146 - t <= 0
  norma_inf_146: - xp_146 - t <= 0
- norma_sup_147: xp_147 - t <= 0
- norma_inf_147: - xp_147 - t <= 0
- norma_sup_148: xp_148 - t <= 0
- norma_inf_148: - xp_148 - t <= 0
- norma_sup_149: xp_149 - t <= 0
- norma_inf_149: - xp_149 - t <= 0
- norma_sup_150: xp_150 - t <= 0
- norma_inf_150: - xp_150 - t <= 0
- norma_sup_151: xp_151 - t <= 0
- norma_inf_151: - xp_151 - t <= 0
- norma_sup_152: xp_152 - t <= 0
- norma_inf_152: - xp_152 - t <= 0
- norma_sup_153: xp_153 - t <= 0
- norma_inf_153: - xp_153 - t <= 0
- norma_sup_154: xp_154 - t <= 0
- norma_inf_154: - xp_154 - t <= 0
- norma_sup_155: xp_155 - t <= 0
- norma_inf_155: - xp_155 - t <= 0
- norma_sup_156: xp_156 - t <= 0
- norma_inf_156: - xp_156 - t <= 0
+ norma_sup_147: xp_147 - t <= 0.00392156885936856
+ norma_inf_147: - xp_147 - t <= -0.00392156885936856
+ norma_sup_148: xp_148 - t <= 0.2235294133424759
+ norma_inf_148: - xp_148 - t <= -0.2235294133424759
+ norma_sup_149: xp_149 - t <= 0.8901960849761963
+ norma_inf_149: - xp_149 - t <= -0.8901960849761963
+ norma_sup_150: xp_150 - t <= 1
+ norma_inf_150: - xp_150 - t <= -1
+ norma_sup_151: xp_151 - t <= 0.9176470637321472
+ norma_inf_151: - xp_151 - t <= -0.9176470637321472
+ norma_sup_152: xp_152 - t <= 0.572549045085907
+ norma_inf_152: - xp_152 - t <= -0.572549045085907
+ norma_sup_153: xp_153 - t <= 0.572549045085907
+ norma_inf_153: - xp_153 - t <= -0.572549045085907
+ norma_sup_154: xp_154 - t <= 0.572549045085907
+ norma_inf_154: - xp_154 - t <= -0.572549045085907
+ norma_sup_155: xp_155 - t <= 0.572549045085907
+ norma_inf_155: - xp_155 - t <= -0.572549045085907
+ norma_sup_156: xp_156 - t <= 0.1647058874368668
+ norma_inf_156: - xp_156 - t <= -0.1647058874368668
  norma_sup_157: xp_157 - t <= 0
  norma_inf_157: - xp_157 - t <= 0
  norma_sup_158: xp_158 - t <= 0
  norma_inf_158: - xp_158 - t <= 0
- norma_sup_159: xp_159 - t <= 0.364705890417099
- norma_inf_159: - xp_159 - t <= -0.364705890417099
- norma_sup_160: xp_160 - t <= 0.4117647111415863
- norma_inf_160: - xp_160 - t <= -0.4117647111415863
- norma_sup_161: xp_161 - t <= 0.4117647111415863
- norma_inf_161: - xp_161 - t <= -0.4117647111415863
- norma_sup_162: xp_162 - t <= 0.4117647111415863
- norma_inf_162: - xp_162 - t <= -0.4117647111415863
- norma_sup_163: xp_163 - t <= 0.4117647111415863
- norma_inf_163: - xp_163 - t <= -0.4117647111415863
- norma_sup_164: xp_164 - t <= 0.168627455830574
- norma_inf_164: - xp_164 - t <= -0.168627455830574
+ norma_sup_159: xp_159 - t <= 0
+ norma_inf_159: - xp_159 - t <= 0
+ norma_sup_160: xp_160 - t <= 0
+ norma_inf_160: - xp_160 - t <= 0
+ norma_sup_161: xp_161 - t <= 0
+ norma_inf_161: - xp_161 - t <= 0
+ norma_sup_162: xp_162 - t <= 0
+ norma_inf_162: - xp_162 - t <= 0
+ norma_sup_163: xp_163 - t <= 0
+ norma_inf_163: - xp_163 - t <= 0
+ norma_sup_164: xp_164 - t <= 0
+ norma_inf_164: - xp_164 - t <= 0
  norma_sup_165: xp_165 - t <= 0
  norma_inf_165: - xp_165 - t <= 0
  norma_sup_166: xp_166 - t <= 0
@@ -354,42 +354,42 @@ Subject To
  norma_inf_173: - xp_173 - t <= 0
  norma_sup_174: xp_174 - t <= 0
  norma_inf_174: - xp_174 - t <= 0
- norma_sup_175: xp_175 - t <= 0
- norma_inf_175: - xp_175 - t <= 0
- norma_sup_176: xp_176 - t <= 0
- norma_inf_176: - xp_176 - t <= 0
- norma_sup_177: xp_177 - t <= 0
- norma_inf_177: - xp_177 - t <= 0
- norma_sup_178: xp_178 - t <= 0
- norma_inf_178: - xp_178 - t <= 0
- norma_sup_179: xp_179 - t <= 0
- norma_inf_179: - xp_179 - t <= 0
- norma_sup_180: xp_180 - t <= 0
- norma_inf_180: - xp_180 - t <= 0
- norma_sup_181: xp_181 - t <= 0
- norma_inf_181: - xp_181 - t <= 0
- norma_sup_182: xp_182 - t <= 0
- norma_inf_182: - xp_182 - t <= 0
- norma_sup_183: xp_183 - t <= 0
- norma_inf_183: - xp_183 - t <= 0
- norma_sup_184: xp_184 - t <= 0.196078434586525
- norma_inf_184: - xp_184 - t <= -0.196078434586525
- norma_sup_185: xp_185 - t <= 0.6117647290229797
- norma_inf_185: - xp_185 - t <= -0.6117647290229797
- norma_sup_186: xp_186 - t <= 0.8156862854957581
- norma_inf_186: - xp_186 - t <= -0.8156862854957581
- norma_sup_187: xp_187 - t <= 0.9686274528503418
- norma_inf_187: - xp_187 - t <= -0.9686274528503418
- norma_sup_188: xp_188 - t <= 0.9882352948188782
- norma_inf_188: - xp_188 - t <= -0.9882352948188782
- norma_sup_189: xp_189 - t <= 0.9882352948188782
- norma_inf_189: - xp_189 - t <= -0.9882352948188782
- norma_sup_190: xp_190 - t <= 0.9882352948188782
- norma_inf_190: - xp_190 - t <= -0.9882352948188782
- norma_sup_191: xp_191 - t <= 0.9882352948188782
- norma_inf_191: - xp_191 - t <= -0.9882352948188782
- norma_sup_192: xp_192 - t <= 0.886274516582489
- norma_inf_192: - xp_192 - t <= -0.886274516582489
+ norma_sup_175: xp_175 - t <= 0.1490196138620377
+ norma_inf_175: - xp_175 - t <= -0.1490196138620377
+ norma_sup_176: xp_176 - t <= 0.9921568632125854
+ norma_inf_176: - xp_176 - t <= -0.9921568632125854
+ norma_sup_177: xp_177 - t <= 0.9921568632125854
+ norma_inf_177: - xp_177 - t <= -0.9921568632125854
+ norma_sup_178: xp_178 - t <= 0.9921568632125854
+ norma_inf_178: - xp_178 - t <= -0.9921568632125854
+ norma_sup_179: xp_179 - t <= 0.9921568632125854
+ norma_inf_179: - xp_179 - t <= -0.9921568632125854
+ norma_sup_180: xp_180 - t <= 0.9921568632125854
+ norma_inf_180: - xp_180 - t <= -0.9921568632125854
+ norma_sup_181: xp_181 - t <= 0.9921568632125854
+ norma_inf_181: - xp_181 - t <= -0.9921568632125854
+ norma_sup_182: xp_182 - t <= 0.9921568632125854
+ norma_inf_182: - xp_182 - t <= -0.9921568632125854
+ norma_sup_183: xp_183 - t <= 0.9921568632125854
+ norma_inf_183: - xp_183 - t <= -0.9921568632125854
+ norma_sup_184: xp_184 - t <= 0.9686274528503418
+ norma_inf_184: - xp_184 - t <= -0.9686274528503418
+ norma_sup_185: xp_185 - t <= 0.7215686440467834
+ norma_inf_185: - xp_185 - t <= -0.7215686440467834
+ norma_sup_186: xp_186 - t <= 0.2666666805744171
+ norma_inf_186: - xp_186 - t <= -0.2666666805744171
+ norma_sup_187: xp_187 - t <= 0
+ norma_inf_187: - xp_187 - t <= 0
+ norma_sup_188: xp_188 - t <= 0
+ norma_inf_188: - xp_188 - t <= 0
+ norma_sup_189: xp_189 - t <= 0
+ norma_inf_189: - xp_189 - t <= 0
+ norma_sup_190: xp_190 - t <= 0
+ norma_inf_190: - xp_190 - t <= 0
+ norma_sup_191: xp_191 - t <= 0
+ norma_inf_191: - xp_191 - t <= 0
+ norma_sup_192: xp_192 - t <= 0
+ norma_inf_192: - xp_192 - t <= 0
  norma_sup_193: xp_193 - t <= 0
  norma_inf_193: - xp_193 - t <= 0
  norma_sup_194: xp_194 - t <= 0
@@ -408,44 +408,44 @@ Subject To
  norma_inf_200: - xp_200 - t <= 0
  norma_sup_201: xp_201 - t <= 0
  norma_inf_201: - xp_201 - t <= 0
- norma_sup_202: xp_202 - t <= 0
- norma_inf_202: - xp_202 - t <= 0
- norma_sup_203: xp_203 - t <= 0
- norma_inf_203: - xp_203 - t <= 0
- norma_sup_204: xp_204 - t <= 0
- norma_inf_204: - xp_204 - t <= 0
- norma_sup_205: xp_205 - t <= 0
- norma_inf_205: - xp_205 - t <= 0
- norma_sup_206: xp_206 - t <= 0
- norma_inf_206: - xp_206 - t <= 0
- norma_sup_207: xp_207 - t <= 0
- norma_inf_207: - xp_207 - t <= 0
- norma_sup_208: xp_208 - t <= 0.0588235296308994
- norma_inf_208: - xp_208 - t <= -0.0588235296308994
- norma_sup_209: xp_209 - t <= 0.0588235296308994
- norma_inf_209: - xp_209 - t <= -0.0588235296308994
- norma_sup_210: xp_210 - t <= 0.0588235296308994
- norma_inf_210: - xp_210 - t <= -0.0588235296308994
- norma_sup_211: xp_211 - t <= 0.062745101749897
- norma_inf_211: - xp_211 - t <= -0.062745101749897
- norma_sup_212: xp_212 - t <= 0.8274509906768799
- norma_inf_212: - xp_212 - t <= -0.8274509906768799
+ norma_sup_202: xp_202 - t <= 0.1372549086809158
+ norma_inf_202: - xp_202 - t <= -0.1372549086809158
+ norma_sup_203: xp_203 - t <= 0.6901960968971252
+ norma_inf_203: - xp_203 - t <= -0.6901960968971252
+ norma_sup_204: xp_204 - t <= 0.9921568632125854
+ norma_inf_204: - xp_204 - t <= -0.9921568632125854
+ norma_sup_205: xp_205 - t <= 0.9921568632125854
+ norma_inf_205: - xp_205 - t <= -0.9921568632125854
+ norma_sup_206: xp_206 - t <= 0.7568627595901489
+ norma_inf_206: - xp_206 - t <= -0.7568627595901489
+ norma_sup_207: xp_207 - t <= 0.2078431397676468
+ norma_inf_207: - xp_207 - t <= -0.2078431397676468
+ norma_sup_208: xp_208 - t <= 0.8823529481887817
+ norma_inf_208: - xp_208 - t <= -0.8823529481887817
+ norma_sup_209: xp_209 - t <= 0.9921568632125854
+ norma_inf_209: - xp_209 - t <= -0.9921568632125854
+ norma_sup_210: xp_210 - t <= 0.9803921580314636
+ norma_inf_210: - xp_210 - t <= -0.9803921580314636
+ norma_sup_211: xp_211 - t <= 0.7921568751335144
+ norma_inf_211: - xp_211 - t <= -0.7921568751335144
+ norma_sup_212: xp_212 - t <= 0.9725490212440491
+ norma_inf_212: - xp_212 - t <= -0.9725490212440491
  norma_sup_213: xp_213 - t <= 0.9882352948188782
  norma_inf_213: - xp_213 - t <= -0.9882352948188782
- norma_sup_214: xp_214 - t <= 0.9882352948188782
- norma_inf_214: - xp_214 - t <= -0.9882352948188782
- norma_sup_215: xp_215 - t <= 0.9882352948188782
- norma_inf_215: - xp_215 - t <= -0.9882352948188782
- norma_sup_216: xp_216 - t <= 0.9882352948188782
- norma_inf_216: - xp_216 - t <= -0.9882352948188782
- norma_sup_217: xp_217 - t <= 0.95686274766922
- norma_inf_217: - xp_217 - t <= -0.95686274766922
- norma_sup_218: xp_218 - t <= 0.929411768913269
- norma_inf_218: - xp_218 - t <= -0.929411768913269
- norma_sup_219: xp_219 - t <= 0.9725490212440491
- norma_inf_219: - xp_219 - t <= -0.9725490212440491
- norma_sup_220: xp_220 - t <= 0.9529411792755127
- norma_inf_220: - xp_220 - t <= -0.9529411792755127
+ norma_sup_214: xp_214 - t <= 0.9450980424880981
+ norma_inf_214: - xp_214 - t <= -0.9450980424880981
+ norma_sup_215: xp_215 - t <= 0.6431372761726379
+ norma_inf_215: - xp_215 - t <= -0.6431372761726379
+ norma_sup_216: xp_216 - t <= 0.1529411822557449
+ norma_inf_216: - xp_216 - t <= -0.1529411822557449
+ norma_sup_217: xp_217 - t <= 0
+ norma_inf_217: - xp_217 - t <= 0
+ norma_sup_218: xp_218 - t <= 0
+ norma_inf_218: - xp_218 - t <= 0
+ norma_sup_219: xp_219 - t <= 0
+ norma_inf_219: - xp_219 - t <= 0
+ norma_sup_220: xp_220 - t <= 0
+ norma_inf_220: - xp_220 - t <= 0
  norma_sup_221: xp_221 - t <= 0
  norma_inf_221: - xp_221 - t <= 0
  norma_sup_222: xp_222 - t <= 0
@@ -462,46 +462,46 @@ Subject To
  norma_inf_227: - xp_227 - t <= 0
  norma_sup_228: xp_228 - t <= 0
  norma_inf_228: - xp_228 - t <= 0
- norma_sup_229: xp_229 - t <= 0
- norma_inf_229: - xp_229 - t <= 0
- norma_sup_230: xp_230 - t <= 0
- norma_inf_230: - xp_230 - t <= 0
- norma_sup_231: xp_231 - t <= 0
- norma_inf_231: - xp_231 - t <= 0
- norma_sup_232: xp_232 - t <= 0
- norma_inf_232: - xp_232 - t <= 0
- norma_sup_233: xp_233 - t <= 0.1411764770746231
- norma_inf_233: - xp_233 - t <= -0.1411764770746231
- norma_sup_234: xp_234 - t <= 0.4705882370471954
- norma_inf_234: - xp_234 - t <= -0.4705882370471954
- norma_sup_235: xp_235 - t <= 0.4705882370471954
- norma_inf_235: - xp_235 - t <= -0.4705882370471954
- norma_sup_236: xp_236 - t <= 0.95686274766922
- norma_inf_236: - xp_236 - t <= -0.95686274766922
- norma_sup_237: xp_237 - t <= 0.9882352948188782
- norma_inf_237: - xp_237 - t <= -0.9882352948188782
- norma_sup_238: xp_238 - t <= 0.9882352948188782
- norma_inf_238: - xp_238 - t <= -0.9882352948188782
- norma_sup_239: xp_239 - t <= 0.9921568632125854
- norma_inf_239: - xp_239 - t <= -0.9921568632125854
- norma_sup_240: xp_240 - t <= 0.9882352948188782
- norma_inf_240: - xp_240 - t <= -0.9882352948188782
- norma_sup_241: xp_241 - t <= 0.9882352948188782
- norma_inf_241: - xp_241 - t <= -0.9882352948188782
- norma_sup_242: xp_242 - t <= 0.7647058963775635
- norma_inf_242: - xp_242 - t <= -0.7647058963775635
- norma_sup_243: xp_243 - t <= 0.5176470875740051
- norma_inf_243: - xp_243 - t <= -0.5176470875740051
- norma_sup_244: xp_244 - t <= 0.5176470875740051
- norma_inf_244: - xp_244 - t <= -0.5176470875740051
- norma_sup_245: xp_245 - t <= 0.2470588237047195
- norma_inf_245: - xp_245 - t <= -0.2470588237047195
- norma_sup_246: xp_246 - t <= 0
- norma_inf_246: - xp_246 - t <= 0
- norma_sup_247: xp_247 - t <= 0.4039215743541718
- norma_inf_247: - xp_247 - t <= -0.4039215743541718
- norma_sup_248: xp_248 - t <= 0.2156862765550613
- norma_inf_248: - xp_248 - t <= -0.2156862765550613
+ norma_sup_229: xp_229 - t <= 0.0274509806185961
+ norma_inf_229: - xp_229 - t <= -0.0274509806185961
+ norma_sup_230: xp_230 - t <= 0.5960784554481506
+ norma_inf_230: - xp_230 - t <= -0.5960784554481506
+ norma_sup_231: xp_231 - t <= 0.9921568632125854
+ norma_inf_231: - xp_231 - t <= -0.9921568632125854
+ norma_sup_232: xp_232 - t <= 0.9921568632125854
+ norma_inf_232: - xp_232 - t <= -0.9921568632125854
+ norma_sup_233: xp_233 - t <= 0.729411780834198
+ norma_inf_233: - xp_233 - t <= -0.729411780834198
+ norma_sup_234: xp_234 - t <= 0.0431372560560703
+ norma_inf_234: - xp_234 - t <= -0.0431372560560703
+ norma_sup_235: xp_235 - t <= 0
+ norma_inf_235: - xp_235 - t <= 0
+ norma_sup_236: xp_236 - t <= 0.2823529541492462
+ norma_inf_236: - xp_236 - t <= -0.2823529541492462
+ norma_sup_237: xp_237 - t <= 0.9803921580314636
+ norma_inf_237: - xp_237 - t <= -0.9803921580314636
+ norma_sup_238: xp_238 - t <= 0.4313725531101227
+ norma_inf_238: - xp_238 - t <= -0.4313725531101227
+ norma_sup_239: xp_239 - t <= 0
+ norma_inf_239: - xp_239 - t <= 0
+ norma_sup_240: xp_240 - t <= 0
+ norma_inf_240: - xp_240 - t <= 0
+ norma_sup_241: xp_241 - t <= 0.2666666805744171
+ norma_inf_241: - xp_241 - t <= -0.2666666805744171
+ norma_sup_242: xp_242 - t <= 0.8078431487083435
+ norma_inf_242: - xp_242 - t <= -0.8078431487083435
+ norma_sup_243: xp_243 - t <= 0.9921568632125854
+ norma_inf_243: - xp_243 - t <= -0.9921568632125854
+ norma_sup_244: xp_244 - t <= 0.8901960849761963
+ norma_inf_244: - xp_244 - t <= -0.8901960849761963
+ norma_sup_245: xp_245 - t <= 0.2431372553110123
+ norma_inf_245: - xp_245 - t <= -0.2431372553110123
+ norma_sup_246: xp_246 - t <= 0.00392156885936856
+ norma_inf_246: - xp_246 - t <= -0.00392156885936856
+ norma_sup_247: xp_247 - t <= 0
+ norma_inf_247: - xp_247 - t <= 0
+ norma_sup_248: xp_248 - t <= 0
+ norma_inf_248: - xp_248 - t <= 0
  norma_sup_249: xp_249 - t <= 0
  norma_inf_249: - xp_249 - t <= 0
  norma_sup_250: xp_250 - t <= 0
@@ -518,42 +518,42 @@ Subject To
  norma_inf_255: - xp_255 - t <= 0
  norma_sup_256: xp_256 - t <= 0
  norma_inf_256: - xp_256 - t <= 0
- norma_sup_257: xp_257 - t <= 0
- norma_inf_257: - xp_257 - t <= 0
- norma_sup_258: xp_258 - t <= 0
- norma_inf_258: - xp_258 - t <= 0
- norma_sup_259: xp_259 - t <= 0.0196078438311815
- norma_inf_259: - xp_259 - t <= -0.0196078438311815
- norma_sup_260: xp_260 - t <= 0.5686274766921997
- norma_inf_260: - xp_260 - t <= -0.5686274766921997
- norma_sup_261: xp_261 - t <= 0.9098039269447327
- norma_inf_261: - xp_261 - t <= -0.9098039269447327
- norma_sup_262: xp_262 - t <= 0.9882352948188782
- norma_inf_262: - xp_262 - t <= -0.9882352948188782
- norma_sup_263: xp_263 - t <= 0.9882352948188782
- norma_inf_263: - xp_263 - t <= -0.9882352948188782
- norma_sup_264: xp_264 - t <= 0.9882352948188782
- norma_inf_264: - xp_264 - t <= -0.9882352948188782
- norma_sup_265: xp_265 - t <= 0.9882352948188782
- norma_inf_265: - xp_265 - t <= -0.9882352948188782
- norma_sup_266: xp_266 - t <= 0.9882352948188782
- norma_inf_266: - xp_266 - t <= -0.9882352948188782
- norma_sup_267: xp_267 - t <= 0.9921568632125854
- norma_inf_267: - xp_267 - t <= -0.9921568632125854
- norma_sup_268: xp_268 - t <= 0.7450980544090271
- norma_inf_268: - xp_268 - t <= -0.7450980544090271
- norma_sup_269: xp_269 - t <= 0.658823549747467
- norma_inf_269: - xp_269 - t <= -0.658823549747467
- norma_sup_270: xp_270 - t <= 0.0588235296308994
- norma_inf_270: - xp_270 - t <= -0.0588235296308994
- norma_sup_271: xp_271 - t <= 0
- norma_inf_271: - xp_271 - t <= 0
- norma_sup_272: xp_272 - t <= 0
- norma_inf_272: - xp_272 - t <= 0
- norma_sup_273: xp_273 - t <= 0
- norma_inf_273: - xp_273 - t <= 0
- norma_sup_274: xp_274 - t <= 0
- norma_inf_274: - xp_274 - t <= 0
+ norma_sup_257: xp_257 - t <= 0.4705882370471954
+ norma_inf_257: - xp_257 - t <= -0.4705882370471954
+ norma_sup_258: xp_258 - t <= 0.9921568632125854
+ norma_inf_258: - xp_258 - t <= -0.9921568632125854
+ norma_sup_259: xp_259 - t <= 0.9921568632125854
+ norma_inf_259: - xp_259 - t <= -0.9921568632125854
+ norma_sup_260: xp_260 - t <= 0.9411764740943909
+ norma_inf_260: - xp_260 - t <= -0.9411764740943909
+ norma_sup_261: xp_261 - t <= 0.1725490242242813
+ norma_inf_261: - xp_261 - t <= -0.1725490242242813
+ norma_sup_262: xp_262 - t <= 0
+ norma_inf_262: - xp_262 - t <= 0
+ norma_sup_263: xp_263 - t <= 0
+ norma_inf_263: - xp_263 - t <= 0
+ norma_sup_264: xp_264 - t <= 0
+ norma_inf_264: - xp_264 - t <= 0
+ norma_sup_265: xp_265 - t <= 0.7764706015586853
+ norma_inf_265: - xp_265 - t <= -0.7764706015586853
+ norma_sup_266: xp_266 - t <= 0.8509804010391235
+ norma_inf_266: - xp_266 - t <= -0.8509804010391235
+ norma_sup_267: xp_267 - t <= 0.0705882385373116
+ norma_inf_267: - xp_267 - t <= -0.0705882385373116
+ norma_sup_268: xp_268 - t <= 0
+ norma_inf_268: - xp_268 - t <= 0
+ norma_sup_269: xp_269 - t <= 0
+ norma_inf_269: - xp_269 - t <= 0
+ norma_sup_270: xp_270 - t <= 0.0980392172932625
+ norma_inf_270: - xp_270 - t <= -0.0980392172932625
+ norma_sup_271: xp_271 - t <= 0.5098039507865906
+ norma_inf_271: - xp_271 - t <= -0.5098039507865906
+ norma_sup_272: xp_272 - t <= 0.9921568632125854
+ norma_inf_272: - xp_272 - t <= -0.9921568632125854
+ norma_sup_273: xp_273 - t <= 0.9921568632125854
+ norma_inf_273: - xp_273 - t <= -0.9921568632125854
+ norma_sup_274: xp_274 - t <= 0.2901960909366608
+ norma_inf_274: - xp_274 - t <= -0.2901960909366608
  norma_sup_275: xp_275 - t <= 0
  norma_inf_275: - xp_275 - t <= 0
  norma_sup_276: xp_276 - t <= 0
@@ -574,44 +574,44 @@ Subject To
  norma_inf_283: - xp_283 - t <= 0
  norma_sup_284: xp_284 - t <= 0
  norma_inf_284: - xp_284 - t <= 0
- norma_sup_285: xp_285 - t <= 0
- norma_inf_285: - xp_285 - t <= 0
- norma_sup_286: xp_286 - t <= 0
- norma_inf_286: - xp_286 - t <= 0
- norma_sup_287: xp_287 - t <= 0.4745098054409027
- norma_inf_287: - xp_287 - t <= -0.4745098054409027
- norma_sup_288: xp_288 - t <= 0.9882352948188782
- norma_inf_288: - xp_288 - t <= -0.9882352948188782
- norma_sup_289: xp_289 - t <= 0.9882352948188782
- norma_inf_289: - xp_289 - t <= -0.9882352948188782
- norma_sup_290: xp_290 - t <= 0.9882352948188782
- norma_inf_290: - xp_290 - t <= -0.9882352948188782
- norma_sup_291: xp_291 - t <= 0.9882352948188782
- norma_inf_291: - xp_291 - t <= -0.9882352948188782
- norma_sup_292: xp_292 - t <= 0.9882352948188782
- norma_inf_292: - xp_292 - t <= -0.9882352948188782
- norma_sup_293: xp_293 - t <= 0.9882352948188782
- norma_inf_293: - xp_293 - t <= -0.9882352948188782
- norma_sup_294: xp_294 - t <= 0.9882352948188782
- norma_inf_294: - xp_294 - t <= -0.9882352948188782
- norma_sup_295: xp_295 - t <= 0.6313725709915161
- norma_inf_295: - xp_295 - t <= -0.6313725709915161
- norma_sup_296: xp_296 - t <= 0.0509803928434849
- norma_inf_296: - xp_296 - t <= -0.0509803928434849
+ norma_sup_285: xp_285 - t <= 0.572549045085907
+ norma_inf_285: - xp_285 - t <= -0.572549045085907
+ norma_sup_286: xp_286 - t <= 0.9921568632125854
+ norma_inf_286: - xp_286 - t <= -0.9921568632125854
+ norma_sup_287: xp_287 - t <= 0.9921568632125854
+ norma_inf_287: - xp_287 - t <= -0.9921568632125854
+ norma_sup_288: xp_288 - t <= 0.4470588266849518
+ norma_inf_288: - xp_288 - t <= -0.4470588266849518
+ norma_sup_289: xp_289 - t <= 0
+ norma_inf_289: - xp_289 - t <= 0
+ norma_sup_290: xp_290 - t <= 0
+ norma_inf_290: - xp_290 - t <= 0
+ norma_sup_291: xp_291 - t <= 0
+ norma_inf_291: - xp_291 - t <= 0
+ norma_sup_292: xp_292 - t <= 0
+ norma_inf_292: - xp_292 - t <= 0
+ norma_sup_293: xp_293 - t <= 0.0784313753247261
+ norma_inf_293: - xp_293 - t <= -0.0784313753247261
+ norma_sup_294: xp_294 - t <= 0.8274509906768799
+ norma_inf_294: - xp_294 - t <= -0.8274509906768799
+ norma_sup_295: xp_295 - t <= 0.5882353186607361
+ norma_inf_295: - xp_295 - t <= -0.5882353186607361
+ norma_sup_296: xp_296 - t <= 0
+ norma_inf_296: - xp_296 - t <= 0
  norma_sup_297: xp_297 - t <= 0
  norma_inf_297: - xp_297 - t <= 0
  norma_sup_298: xp_298 - t <= 0
  norma_inf_298: - xp_298 - t <= 0
- norma_sup_299: xp_299 - t <= 0
- norma_inf_299: - xp_299 - t <= 0
- norma_sup_300: xp_300 - t <= 0
- norma_inf_300: - xp_300 - t <= 0
- norma_sup_301: xp_301 - t <= 0
- norma_inf_301: - xp_301 - t <= 0
- norma_sup_302: xp_302 - t <= 0
- norma_inf_302: - xp_302 - t <= 0
- norma_sup_303: xp_303 - t <= 0
- norma_inf_303: - xp_303 - t <= 0
+ norma_sup_299: xp_299 - t <= 0.0117647061124444
+ norma_inf_299: - xp_299 - t <= -0.0117647061124444
+ norma_sup_300: xp_300 - t <= 0.321568638086319
+ norma_inf_300: - xp_300 - t <= -0.321568638086319
+ norma_sup_301: xp_301 - t <= 0.9882352948188782
+ norma_inf_301: - xp_301 - t <= -0.9882352948188782
+ norma_sup_302: xp_302 - t <= 0.9254902005195618
+ norma_inf_302: - xp_302 - t <= -0.9254902005195618
+ norma_sup_303: xp_303 - t <= 0.1411764770746231
+ norma_inf_303: - xp_303 - t <= -0.1411764770746231
  norma_sup_304: xp_304 - t <= 0
  norma_inf_304: - xp_304 - t <= 0
  norma_sup_305: xp_305 - t <= 0
@@ -630,28 +630,28 @@ Subject To
  norma_inf_311: - xp_311 - t <= 0
  norma_sup_312: xp_312 - t <= 0
  norma_inf_312: - xp_312 - t <= 0
- norma_sup_313: xp_313 - t <= 0
- norma_inf_313: - xp_313 - t <= 0
- norma_sup_314: xp_314 - t <= 0
- norma_inf_314: - xp_314 - t <= 0
- norma_sup_315: xp_315 - t <= 0.6431372761726379
- norma_inf_315: - xp_315 - t <= -0.6431372761726379
- norma_sup_316: xp_316 - t <= 0.9882352948188782
- norma_inf_316: - xp_316 - t <= -0.9882352948188782
- norma_sup_317: xp_317 - t <= 0.9882352948188782
- norma_inf_317: - xp_317 - t <= -0.9882352948188782
- norma_sup_318: xp_318 - t <= 0.9882352948188782
- norma_inf_318: - xp_318 - t <= -0.9882352948188782
- norma_sup_319: xp_319 - t <= 0.9882352948188782
- norma_inf_319: - xp_319 - t <= -0.9882352948188782
- norma_sup_320: xp_320 - t <= 0.9882352948188782
- norma_inf_320: - xp_320 - t <= -0.9882352948188782
- norma_sup_321: xp_321 - t <= 0.9882352948188782
- norma_inf_321: - xp_321 - t <= -0.9882352948188782
- norma_sup_322: xp_322 - t <= 0.6745098233222961
- norma_inf_322: - xp_322 - t <= -0.6745098233222961
- norma_sup_323: xp_323 - t <= 0
- norma_inf_323: - xp_323 - t <= 0
+ norma_sup_313: xp_313 - t <= 0.572549045085907
+ norma_inf_313: - xp_313 - t <= -0.572549045085907
+ norma_sup_314: xp_314 - t <= 0.9921568632125854
+ norma_inf_314: - xp_314 - t <= -0.9921568632125854
+ norma_sup_315: xp_315 - t <= 0.9803921580314636
+ norma_inf_315: - xp_315 - t <= -0.9803921580314636
+ norma_sup_316: xp_316 - t <= 0.1529411822557449
+ norma_inf_316: - xp_316 - t <= -0.1529411822557449
+ norma_sup_317: xp_317 - t <= 0
+ norma_inf_317: - xp_317 - t <= 0
+ norma_sup_318: xp_318 - t <= 0
+ norma_inf_318: - xp_318 - t <= 0
+ norma_sup_319: xp_319 - t <= 0
+ norma_inf_319: - xp_319 - t <= 0
+ norma_sup_320: xp_320 - t <= 0
+ norma_inf_320: - xp_320 - t <= 0
+ norma_sup_321: xp_321 - t <= 0
+ norma_inf_321: - xp_321 - t <= 0
+ norma_sup_322: xp_322 - t <= 0.2431372553110123
+ norma_inf_322: - xp_322 - t <= -0.2431372553110123
+ norma_sup_323: xp_323 - t <= 0.2431372553110123
+ norma_inf_323: - xp_323 - t <= -0.2431372553110123
  norma_sup_324: xp_324 - t <= 0
  norma_inf_324: - xp_324 - t <= 0
  norma_sup_325: xp_325 - t <= 0
@@ -662,12 +662,12 @@ Subject To
  norma_inf_327: - xp_327 - t <= 0
  norma_sup_328: xp_328 - t <= 0
  norma_inf_328: - xp_328 - t <= 0
- norma_sup_329: xp_329 - t <= 0
- norma_inf_329: - xp_329 - t <= 0
- norma_sup_330: xp_330 - t <= 0
- norma_inf_330: - xp_330 - t <= 0
- norma_sup_331: xp_331 - t <= 0
- norma_inf_331: - xp_331 - t <= 0
+ norma_sup_329: xp_329 - t <= 0.5647059082984924
+ norma_inf_329: - xp_329 - t <= -0.5647059082984924
+ norma_sup_330: xp_330 - t <= 0.9921568632125854
+ norma_inf_330: - xp_330 - t <= -0.9921568632125854
+ norma_sup_331: xp_331 - t <= 0.294117659330368
+ norma_inf_331: - xp_331 - t <= -0.294117659330368
  norma_sup_332: xp_332 - t <= 0
  norma_inf_332: - xp_332 - t <= 0
  norma_sup_333: xp_333 - t <= 0
@@ -686,26 +686,26 @@ Subject To
  norma_inf_339: - xp_339 - t <= 0
  norma_sup_340: xp_340 - t <= 0
  norma_inf_340: - xp_340 - t <= 0
- norma_sup_341: xp_341 - t <= 0
- norma_inf_341: - xp_341 - t <= 0
- norma_sup_342: xp_342 - t <= 0
- norma_inf_342: - xp_342 - t <= 0
- norma_sup_343: xp_343 - t <= 0.0705882385373116
- norma_inf_343: - xp_343 - t <= -0.0705882385373116
- norma_sup_344: xp_344 - t <= 0.800000011920929
- norma_inf_344: - xp_344 - t <= -0.800000011920929
- norma_sup_345: xp_345 - t <= 0.9882352948188782
- norma_inf_345: - xp_345 - t <= -0.9882352948188782
- norma_sup_346: xp_346 - t <= 0.9882352948188782
- norma_inf_346: - xp_346 - t <= -0.9882352948188782
- norma_sup_347: xp_347 - t <= 0.9882352948188782
- norma_inf_347: - xp_347 - t <= -0.9882352948188782
- norma_sup_348: xp_348 - t <= 0.9882352948188782
- norma_inf_348: - xp_348 - t <= -0.9882352948188782
- norma_sup_349: xp_349 - t <= 0.9882352948188782
- norma_inf_349: - xp_349 - t <= -0.9882352948188782
- norma_sup_350: xp_350 - t <= 0.4039215743541718
- norma_inf_350: - xp_350 - t <= -0.4039215743541718
+ norma_sup_341: xp_341 - t <= 0.572549045085907
+ norma_inf_341: - xp_341 - t <= -0.572549045085907
+ norma_sup_342: xp_342 - t <= 0.9921568632125854
+ norma_inf_342: - xp_342 - t <= -0.9921568632125854
+ norma_sup_343: xp_343 - t <= 0.9725490212440491
+ norma_inf_343: - xp_343 - t <= -0.9725490212440491
+ norma_sup_344: xp_344 - t <= 0
+ norma_inf_344: - xp_344 - t <= 0
+ norma_sup_345: xp_345 - t <= 0
+ norma_inf_345: - xp_345 - t <= 0
+ norma_sup_346: xp_346 - t <= 0
+ norma_inf_346: - xp_346 - t <= 0
+ norma_sup_347: xp_347 - t <= 0
+ norma_inf_347: - xp_347 - t <= 0
+ norma_sup_348: xp_348 - t <= 0
+ norma_inf_348: - xp_348 - t <= 0
+ norma_sup_349: xp_349 - t <= 0
+ norma_inf_349: - xp_349 - t <= 0
+ norma_sup_350: xp_350 - t <= 0
+ norma_inf_350: - xp_350 - t <= 0
  norma_sup_351: xp_351 - t <= 0
  norma_inf_351: - xp_351 - t <= 0
  norma_sup_352: xp_352 - t <= 0
@@ -718,12 +718,12 @@ Subject To
  norma_inf_355: - xp_355 - t <= 0
  norma_sup_356: xp_356 - t <= 0
  norma_inf_356: - xp_356 - t <= 0
- norma_sup_357: xp_357 - t <= 0
- norma_inf_357: - xp_357 - t <= 0
- norma_sup_358: xp_358 - t <= 0
- norma_inf_358: - xp_358 - t <= 0
- norma_sup_359: xp_359 - t <= 0
- norma_inf_359: - xp_359 - t <= 0
+ norma_sup_357: xp_357 - t <= 0.407843142747879
+ norma_inf_357: - xp_357 - t <= -0.407843142747879
+ norma_sup_358: xp_358 - t <= 0.9921568632125854
+ norma_inf_358: - xp_358 - t <= -0.9921568632125854
+ norma_sup_359: xp_359 - t <= 0.4392156898975372
+ norma_inf_359: - xp_359 - t <= -0.4392156898975372
  norma_sup_360: xp_360 - t <= 0
  norma_inf_360: - xp_360 - t <= 0
  norma_sup_361: xp_361 - t <= 0
@@ -742,30 +742,30 @@ Subject To
  norma_inf_367: - xp_367 - t <= 0
  norma_sup_368: xp_368 - t <= 0
  norma_inf_368: - xp_368 - t <= 0
- norma_sup_369: xp_369 - t <= 0
- norma_inf_369: - xp_369 - t <= 0
- norma_sup_370: xp_370 - t <= 0
- norma_inf_370: - xp_370 - t <= 0
- norma_sup_371: xp_371 - t <= 0
- norma_inf_371: - xp_371 - t <= 0
- norma_sup_372: xp_372 - t <= 0.1098039224743843
- norma_inf_372: - xp_372 - t <= -0.1098039224743843
- norma_sup_373: xp_373 - t <= 0.7450980544090271
- norma_inf_373: - xp_373 - t <= -0.7450980544090271
- norma_sup_374: xp_374 - t <= 0.9372549057006836
- norma_inf_374: - xp_374 - t <= -0.9372549057006836
- norma_sup_375: xp_375 - t <= 0.9882352948188782
- norma_inf_375: - xp_375 - t <= -0.9882352948188782
- norma_sup_376: xp_376 - t <= 0.9882352948188782
- norma_inf_376: - xp_376 - t <= -0.9882352948188782
- norma_sup_377: xp_377 - t <= 0.9882352948188782
- norma_inf_377: - xp_377 - t <= -0.9882352948188782
- norma_sup_378: xp_378 - t <= 0.8509804010391235
- norma_inf_378: - xp_378 - t <= -0.8509804010391235
- norma_sup_379: xp_379 - t <= 0.5215686559677124
- norma_inf_379: - xp_379 - t <= -0.5215686559677124
- norma_sup_380: xp_380 - t <= 0.1372549086809158
- norma_inf_380: - xp_380 - t <= -0.1372549086809158
+ norma_sup_369: xp_369 - t <= 0.572549045085907
+ norma_inf_369: - xp_369 - t <= -0.572549045085907
+ norma_sup_370: xp_370 - t <= 0.9921568632125854
+ norma_inf_370: - xp_370 - t <= -0.9921568632125854
+ norma_sup_371: xp_371 - t <= 0.5803921818733215
+ norma_inf_371: - xp_371 - t <= -0.5803921818733215
+ norma_sup_372: xp_372 - t <= 0
+ norma_inf_372: - xp_372 - t <= 0
+ norma_sup_373: xp_373 - t <= 0
+ norma_inf_373: - xp_373 - t <= 0
+ norma_sup_374: xp_374 - t <= 0
+ norma_inf_374: - xp_374 - t <= 0
+ norma_sup_375: xp_375 - t <= 0
+ norma_inf_375: - xp_375 - t <= 0
+ norma_sup_376: xp_376 - t <= 0
+ norma_inf_376: - xp_376 - t <= 0
+ norma_sup_377: xp_377 - t <= 0
+ norma_inf_377: - xp_377 - t <= 0
+ norma_sup_378: xp_378 - t <= 0
+ norma_inf_378: - xp_378 - t <= 0
+ norma_sup_379: xp_379 - t <= 0
+ norma_inf_379: - xp_379 - t <= 0
+ norma_sup_380: xp_380 - t <= 0
+ norma_inf_380: - xp_380 - t <= 0
  norma_sup_381: xp_381 - t <= 0
  norma_inf_381: - xp_381 - t <= 0
  norma_sup_382: xp_382 - t <= 0
@@ -774,14 +774,14 @@ Subject To
  norma_inf_383: - xp_383 - t <= 0
  norma_sup_384: xp_384 - t <= 0
  norma_inf_384: - xp_384 - t <= 0
- norma_sup_385: xp_385 - t <= 0
- norma_inf_385: - xp_385 - t <= 0
- norma_sup_386: xp_386 - t <= 0
- norma_inf_386: - xp_386 - t <= 0
- norma_sup_387: xp_387 - t <= 0
- norma_inf_387: - xp_387 - t <= 0
- norma_sup_388: xp_388 - t <= 0
- norma_inf_388: - xp_388 - t <= 0
+ norma_sup_385: xp_385 - t <= 0.2352941185235977
+ norma_inf_385: - xp_385 - t <= -0.2352941185235977
+ norma_sup_386: xp_386 - t <= 0.9882352948188782
+ norma_inf_386: - xp_386 - t <= -0.9882352948188782
+ norma_sup_387: xp_387 - t <= 0.8549019694328308
+ norma_inf_387: - xp_387 - t <= -0.8549019694328308
+ norma_sup_388: xp_388 - t <= 0.0745098069310188
+ norma_inf_388: - xp_388 - t <= -0.0745098069310188
  norma_sup_389: xp_389 - t <= 0
  norma_inf_389: - xp_389 - t <= 0
  norma_sup_390: xp_390 - t <= 0
@@ -798,46 +798,46 @@ Subject To
  norma_inf_395: - xp_395 - t <= 0
  norma_sup_396: xp_396 - t <= 0
  norma_inf_396: - xp_396 - t <= 0
- norma_sup_397: xp_397 - t <= 0
- norma_inf_397: - xp_397 - t <= 0
- norma_sup_398: xp_398 - t <= 0
- norma_inf_398: - xp_398 - t <= 0
- norma_sup_399: xp_399 - t <= 0
- norma_inf_399: - xp_399 - t <= 0
+ norma_sup_397: xp_397 - t <= 0.3019607961177826
+ norma_inf_397: - xp_397 - t <= -0.3019607961177826
+ norma_sup_398: xp_398 - t <= 0.9921568632125854
+ norma_inf_398: - xp_398 - t <= -0.9921568632125854
+ norma_sup_399: xp_399 - t <= 0.6392157077789307
+ norma_inf_399: - xp_399 - t <= -0.6392157077789307
  norma_sup_400: xp_400 - t <= 0
  norma_inf_400: - xp_400 - t <= 0
  norma_sup_401: xp_401 - t <= 0
  norma_inf_401: - xp_401 - t <= 0
- norma_sup_402: xp_402 - t <= 0.2901960909366608
- norma_inf_402: - xp_402 - t <= -0.2901960909366608
- norma_sup_403: xp_403 - t <= 0.7137255072593689
- norma_inf_403: - xp_403 - t <= -0.7137255072593689
- norma_sup_404: xp_404 - t <= 0.9882352948188782
- norma_inf_404: - xp_404 - t <= -0.9882352948188782
- norma_sup_405: xp_405 - t <= 0.9882352948188782
- norma_inf_405: - xp_405 - t <= -0.9882352948188782
- norma_sup_406: xp_406 - t <= 0.9882352948188782
- norma_inf_406: - xp_406 - t <= -0.9882352948188782
- norma_sup_407: xp_407 - t <= 0.9921568632125854
- norma_inf_407: - xp_407 - t <= -0.9921568632125854
- norma_sup_408: xp_408 - t <= 0.8901960849761963
- norma_inf_408: - xp_408 - t <= -0.8901960849761963
- norma_sup_409: xp_409 - t <= 0.5490196347236633
- norma_inf_409: - xp_409 - t <= -0.5490196347236633
+ norma_sup_402: xp_402 - t <= 0
+ norma_inf_402: - xp_402 - t <= 0
+ norma_sup_403: xp_403 - t <= 0
+ norma_inf_403: - xp_403 - t <= 0
+ norma_sup_404: xp_404 - t <= 0
+ norma_inf_404: - xp_404 - t <= 0
+ norma_sup_405: xp_405 - t <= 0
+ norma_inf_405: - xp_405 - t <= 0
+ norma_sup_406: xp_406 - t <= 0
+ norma_inf_406: - xp_406 - t <= 0
+ norma_sup_407: xp_407 - t <= 0
+ norma_inf_407: - xp_407 - t <= 0
+ norma_sup_408: xp_408 - t <= 0
+ norma_inf_408: - xp_408 - t <= 0
+ norma_sup_409: xp_409 - t <= 0
+ norma_inf_409: - xp_409 - t <= 0
  norma_sup_410: xp_410 - t <= 0
  norma_inf_410: - xp_410 - t <= 0
  norma_sup_411: xp_411 - t <= 0
  norma_inf_411: - xp_411 - t <= 0
  norma_sup_412: xp_412 - t <= 0
  norma_inf_412: - xp_412 - t <= 0
- norma_sup_413: xp_413 - t <= 0
- norma_inf_413: - xp_413 - t <= 0
- norma_sup_414: xp_414 - t <= 0
- norma_inf_414: - xp_414 - t <= 0
- norma_sup_415: xp_415 - t <= 0
- norma_inf_415: - xp_415 - t <= 0
- norma_sup_416: xp_416 - t <= 0
- norma_inf_416: - xp_416 - t <= 0
+ norma_sup_413: xp_413 - t <= 0.2352941185235977
+ norma_inf_413: - xp_413 - t <= -0.2352941185235977
+ norma_sup_414: xp_414 - t <= 0.9882352948188782
+ norma_inf_414: - xp_414 - t <= -0.9882352948188782
+ norma_sup_415: xp_415 - t <= 0.9921568632125854
+ norma_inf_415: - xp_415 - t <= -0.9921568632125854
+ norma_sup_416: xp_416 - t <= 0.4196078479290009
+ norma_inf_416: - xp_416 - t <= -0.4196078479290009
  norma_sup_417: xp_417 - t <= 0
  norma_inf_417: - xp_417 - t <= 0
  norma_sup_418: xp_418 - t <= 0
@@ -854,12 +854,12 @@ Subject To
  norma_inf_423: - xp_423 - t <= 0
  norma_sup_424: xp_424 - t <= 0
  norma_inf_424: - xp_424 - t <= 0
- norma_sup_425: xp_425 - t <= 0
- norma_inf_425: - xp_425 - t <= 0
- norma_sup_426: xp_426 - t <= 0
- norma_inf_426: - xp_426 - t <= 0
- norma_sup_427: xp_427 - t <= 0
- norma_inf_427: - xp_427 - t <= 0
+ norma_sup_425: xp_425 - t <= 0.1490196138620377
+ norma_inf_425: - xp_425 - t <= -0.1490196138620377
+ norma_sup_426: xp_426 - t <= 0.9921568632125854
+ norma_inf_426: - xp_426 - t <= -0.9921568632125854
+ norma_sup_427: xp_427 - t <= 0.7921568751335144
+ norma_inf_427: - xp_427 - t <= -0.7921568751335144
  norma_sup_428: xp_428 - t <= 0
  norma_inf_428: - xp_428 - t <= 0
  norma_sup_429: xp_429 - t <= 0
@@ -868,32 +868,32 @@ Subject To
  norma_inf_430: - xp_430 - t <= 0
  norma_sup_431: xp_431 - t <= 0
  norma_inf_431: - xp_431 - t <= 0
- norma_sup_432: xp_432 - t <= 0.3568627536296844
- norma_inf_432: - xp_432 - t <= -0.3568627536296844
- norma_sup_433: xp_433 - t <= 0.9921568632125854
- norma_inf_433: - xp_433 - t <= -0.9921568632125854
- norma_sup_434: xp_434 - t <= 0.9921568632125854
- norma_inf_434: - xp_434 - t <= -0.9921568632125854
- norma_sup_435: xp_435 - t <= 1
- norma_inf_435: - xp_435 - t <= -1
- norma_sup_436: xp_436 - t <= 0.9921568632125854
- norma_inf_436: - xp_436 - t <= -0.9921568632125854
- norma_sup_437: xp_437 - t <= 0.9921568632125854
- norma_inf_437: - xp_437 - t <= -0.9921568632125854
- norma_sup_438: xp_438 - t <= 0.7137255072593689
- norma_inf_438: - xp_438 - t <= -0.7137255072593689
- norma_sup_439: xp_439 - t <= 0.0470588244497776
- norma_inf_439: - xp_439 - t <= -0.0470588244497776
+ norma_sup_432: xp_432 - t <= 0
+ norma_inf_432: - xp_432 - t <= 0
+ norma_sup_433: xp_433 - t <= 0
+ norma_inf_433: - xp_433 - t <= 0
+ norma_sup_434: xp_434 - t <= 0
+ norma_inf_434: - xp_434 - t <= 0
+ norma_sup_435: xp_435 - t <= 0
+ norma_inf_435: - xp_435 - t <= 0
+ norma_sup_436: xp_436 - t <= 0
+ norma_inf_436: - xp_436 - t <= 0
+ norma_sup_437: xp_437 - t <= 0
+ norma_inf_437: - xp_437 - t <= 0
+ norma_sup_438: xp_438 - t <= 0
+ norma_inf_438: - xp_438 - t <= 0
+ norma_sup_439: xp_439 - t <= 0
+ norma_inf_439: - xp_439 - t <= 0
  norma_sup_440: xp_440 - t <= 0
  norma_inf_440: - xp_440 - t <= 0
- norma_sup_441: xp_441 - t <= 0
- norma_inf_441: - xp_441 - t <= 0
- norma_sup_442: xp_442 - t <= 0
- norma_inf_442: - xp_442 - t <= 0
- norma_sup_443: xp_443 - t <= 0
- norma_inf_443: - xp_443 - t <= 0
- norma_sup_444: xp_444 - t <= 0
- norma_inf_444: - xp_444 - t <= 0
+ norma_sup_441: xp_441 - t <= 0.5568627715110779
+ norma_inf_441: - xp_441 - t <= -0.5568627715110779
+ norma_sup_442: xp_442 - t <= 0.9921568632125854
+ norma_inf_442: - xp_442 - t <= -0.9921568632125854
+ norma_sup_443: xp_443 - t <= 0.9921568632125854
+ norma_inf_443: - xp_443 - t <= -0.9921568632125854
+ norma_sup_444: xp_444 - t <= 0.5686274766921997
+ norma_inf_444: - xp_444 - t <= -0.5686274766921997
  norma_sup_445: xp_445 - t <= 0
  norma_inf_445: - xp_445 - t <= 0
  norma_sup_446: xp_446 - t <= 0
@@ -910,46 +910,46 @@ Subject To
  norma_inf_451: - xp_451 - t <= 0
  norma_sup_452: xp_452 - t <= 0
  norma_inf_452: - xp_452 - t <= 0
- norma_sup_453: xp_453 - t <= 0
- norma_inf_453: - xp_453 - t <= 0
- norma_sup_454: xp_454 - t <= 0
- norma_inf_454: - xp_454 - t <= 0
- norma_sup_455: xp_455 - t <= 0
- norma_inf_455: - xp_455 - t <= 0
- norma_sup_456: xp_456 - t <= 0
- norma_inf_456: - xp_456 - t <= 0
+ norma_sup_453: xp_453 - t <= 0.0862745121121407
+ norma_inf_453: - xp_453 - t <= -0.0862745121121407
+ norma_sup_454: xp_454 - t <= 0.8784313797950745
+ norma_inf_454: - xp_454 - t <= -0.8784313797950745
+ norma_sup_455: xp_455 - t <= 0.9843137264251709
+ norma_inf_455: - xp_455 - t <= -0.9843137264251709
+ norma_sup_456: xp_456 - t <= 0.2078431397676468
+ norma_inf_456: - xp_456 - t <= -0.2078431397676468
  norma_sup_457: xp_457 - t <= 0
  norma_inf_457: - xp_457 - t <= 0
  norma_sup_458: xp_458 - t <= 0
  norma_inf_458: - xp_458 - t <= 0
  norma_sup_459: xp_459 - t <= 0
  norma_inf_459: - xp_459 - t <= 0
- norma_sup_460: xp_460 - t <= 0.062745101749897
- norma_inf_460: - xp_460 - t <= -0.062745101749897
- norma_sup_461: xp_461 - t <= 0.1725490242242813
- norma_inf_461: - xp_461 - t <= -0.1725490242242813
- norma_sup_462: xp_462 - t <= 0.5137255191802979
- norma_inf_462: - xp_462 - t <= -0.5137255191802979
- norma_sup_463: xp_463 - t <= 0.9921568632125854
- norma_inf_463: - xp_463 - t <= -0.9921568632125854
- norma_sup_464: xp_464 - t <= 0.9882352948188782
- norma_inf_464: - xp_464 - t <= -0.9882352948188782
- norma_sup_465: xp_465 - t <= 0.9882352948188782
- norma_inf_465: - xp_465 - t <= -0.9882352948188782
- norma_sup_466: xp_466 - t <= 0.9882352948188782
- norma_inf_466: - xp_466 - t <= -0.9882352948188782
- norma_sup_467: xp_467 - t <= 0.1137254908680916
- norma_inf_467: - xp_467 - t <= -0.1137254908680916
- norma_sup_468: xp_468 - t <= 0
- norma_inf_468: - xp_468 - t <= 0
- norma_sup_469: xp_469 - t <= 0
- norma_inf_469: - xp_469 - t <= 0
- norma_sup_470: xp_470 - t <= 0
- norma_inf_470: - xp_470 - t <= 0
- norma_sup_471: xp_471 - t <= 0
- norma_inf_471: - xp_471 - t <= 0
- norma_sup_472: xp_472 - t <= 0
- norma_inf_472: - xp_472 - t <= 0
+ norma_sup_460: xp_460 - t <= 0
+ norma_inf_460: - xp_460 - t <= 0
+ norma_sup_461: xp_461 - t <= 0
+ norma_inf_461: - xp_461 - t <= 0
+ norma_sup_462: xp_462 - t <= 0
+ norma_inf_462: - xp_462 - t <= 0
+ norma_sup_463: xp_463 - t <= 0
+ norma_inf_463: - xp_463 - t <= 0
+ norma_sup_464: xp_464 - t <= 0
+ norma_inf_464: - xp_464 - t <= 0
+ norma_sup_465: xp_465 - t <= 0
+ norma_inf_465: - xp_465 - t <= 0
+ norma_sup_466: xp_466 - t <= 0
+ norma_inf_466: - xp_466 - t <= 0
+ norma_sup_467: xp_467 - t <= 0
+ norma_inf_467: - xp_467 - t <= 0
+ norma_sup_468: xp_468 - t <= 0.0235294122248888
+ norma_inf_468: - xp_468 - t <= -0.0235294122248888
+ norma_sup_469: xp_469 - t <= 0.843137264251709
+ norma_inf_469: - xp_469 - t <= -0.843137264251709
+ norma_sup_470: xp_470 - t <= 0.9921568632125854
+ norma_inf_470: - xp_470 - t <= -0.9921568632125854
+ norma_sup_471: xp_471 - t <= 0.9921568632125854
+ norma_inf_471: - xp_471 - t <= -0.9921568632125854
+ norma_sup_472: xp_472 - t <= 0.3529411852359772
+ norma_inf_472: - xp_472 - t <= -0.3529411852359772
  norma_sup_473: xp_473 - t <= 0
  norma_inf_473: - xp_473 - t <= 0
  norma_sup_474: xp_474 - t <= 0
@@ -966,14 +966,14 @@ Subject To
  norma_inf_479: - xp_479 - t <= 0
  norma_sup_480: xp_480 - t <= 0
  norma_inf_480: - xp_480 - t <= 0
- norma_sup_481: xp_481 - t <= 0
- norma_inf_481: - xp_481 - t <= 0
- norma_sup_482: xp_482 - t <= 0
- norma_inf_482: - xp_482 - t <= 0
- norma_sup_483: xp_483 - t <= 0
- norma_inf_483: - xp_483 - t <= 0
- norma_sup_484: xp_484 - t <= 0
- norma_inf_484: - xp_484 - t <= 0
+ norma_sup_481: xp_481 - t <= 0.0509803928434849
+ norma_inf_481: - xp_481 - t <= -0.0509803928434849
+ norma_sup_482: xp_482 - t <= 0.8117647171020508
+ norma_inf_482: - xp_482 - t <= -0.8117647171020508
+ norma_sup_483: xp_483 - t <= 0.9921568632125854
+ norma_inf_483: - xp_483 - t <= -0.9921568632125854
+ norma_sup_484: xp_484 - t <= 0.4000000059604645
+ norma_inf_484: - xp_484 - t <= -0.4000000059604645
  norma_sup_485: xp_485 - t <= 0
  norma_inf_485: - xp_485 - t <= 0
  norma_sup_486: xp_486 - t <= 0
@@ -986,26 +986,26 @@ Subject To
  norma_inf_489: - xp_489 - t <= 0
  norma_sup_490: xp_490 - t <= 0
  norma_inf_490: - xp_490 - t <= 0
- norma_sup_491: xp_491 - t <= 0.6470588445663452
- norma_inf_491: - xp_491 - t <= -0.6470588445663452
- norma_sup_492: xp_492 - t <= 0.9882352948188782
- norma_inf_492: - xp_492 - t <= -0.9882352948188782
- norma_sup_493: xp_493 - t <= 0.9882352948188782
- norma_inf_493: - xp_493 - t <= -0.9882352948188782
- norma_sup_494: xp_494 - t <= 0.9882352948188782
- norma_inf_494: - xp_494 - t <= -0.9882352948188782
- norma_sup_495: xp_495 - t <= 0.1137254908680916
- norma_inf_495: - xp_495 - t <= -0.1137254908680916
- norma_sup_496: xp_496 - t <= 0
- norma_inf_496: - xp_496 - t <= 0
- norma_sup_497: xp_497 - t <= 0
- norma_inf_497: - xp_497 - t <= 0
- norma_sup_498: xp_498 - t <= 0
- norma_inf_498: - xp_498 - t <= 0
- norma_sup_499: xp_499 - t <= 0
- norma_inf_499: - xp_499 - t <= 0
- norma_sup_500: xp_500 - t <= 0
- norma_inf_500: - xp_500 - t <= 0
+ norma_sup_491: xp_491 - t <= 0
+ norma_inf_491: - xp_491 - t <= 0
+ norma_sup_492: xp_492 - t <= 0
+ norma_inf_492: - xp_492 - t <= 0
+ norma_sup_493: xp_493 - t <= 0
+ norma_inf_493: - xp_493 - t <= 0
+ norma_sup_494: xp_494 - t <= 0
+ norma_inf_494: - xp_494 - t <= 0
+ norma_sup_495: xp_495 - t <= 0
+ norma_inf_495: - xp_495 - t <= 0
+ norma_sup_496: xp_496 - t <= 0.3568627536296844
+ norma_inf_496: - xp_496 - t <= -0.3568627536296844
+ norma_sup_497: xp_497 - t <= 0.9921568632125854
+ norma_inf_497: - xp_497 - t <= -0.9921568632125854
+ norma_sup_498: xp_498 - t <= 0.9921568632125854
+ norma_inf_498: - xp_498 - t <= -0.9921568632125854
+ norma_sup_499: xp_499 - t <= 0.8117647171020508
+ norma_inf_499: - xp_499 - t <= -0.8117647171020508
+ norma_sup_500: xp_500 - t <= 0.0509803928434849
+ norma_inf_500: - xp_500 - t <= -0.0509803928434849
  norma_sup_501: xp_501 - t <= 0
  norma_inf_501: - xp_501 - t <= 0
  norma_sup_502: xp_502 - t <= 0
@@ -1024,14 +1024,14 @@ Subject To
  norma_inf_508: - xp_508 - t <= 0
  norma_sup_509: xp_509 - t <= 0
  norma_inf_509: - xp_509 - t <= 0
- norma_sup_510: xp_510 - t <= 0
- norma_inf_510: - xp_510 - t <= 0
- norma_sup_511: xp_511 - t <= 0
- norma_inf_511: - xp_511 - t <= 0
- norma_sup_512: xp_512 - t <= 0
- norma_inf_512: - xp_512 - t <= 0
- norma_sup_513: xp_513 - t <= 0
- norma_inf_513: - xp_513 - t <= 0
+ norma_sup_510: xp_510 - t <= 0.2666666805744171
+ norma_inf_510: - xp_510 - t <= -0.2666666805744171
+ norma_sup_511: xp_511 - t <= 0.9450980424880981
+ norma_inf_511: - xp_511 - t <= -0.9450980424880981
+ norma_sup_512: xp_512 - t <= 0.8078431487083435
+ norma_inf_512: - xp_512 - t <= -0.8078431487083435
+ norma_sup_513: xp_513 - t <= 0.0980392172932625
+ norma_inf_513: - xp_513 - t <= -0.0980392172932625
  norma_sup_514: xp_514 - t <= 0
  norma_inf_514: - xp_514 - t <= 0
  norma_sup_515: xp_515 - t <= 0
@@ -1040,26 +1040,26 @@ Subject To
  norma_inf_516: - xp_516 - t <= 0
  norma_sup_517: xp_517 - t <= 0
  norma_inf_517: - xp_517 - t <= 0
- norma_sup_518: xp_518 - t <= 0.2784313857555389
- norma_inf_518: - xp_518 - t <= -0.2784313857555389
- norma_sup_519: xp_519 - t <= 0.9921568632125854
- norma_inf_519: - xp_519 - t <= -0.9921568632125854
- norma_sup_520: xp_520 - t <= 0.9882352948188782
- norma_inf_520: - xp_520 - t <= -0.9882352948188782
- norma_sup_521: xp_521 - t <= 0.9882352948188782
- norma_inf_521: - xp_521 - t <= -0.9882352948188782
- norma_sup_522: xp_522 - t <= 0.9882352948188782
- norma_inf_522: - xp_522 - t <= -0.9882352948188782
- norma_sup_523: xp_523 - t <= 0.1137254908680916
- norma_inf_523: - xp_523 - t <= -0.1137254908680916
- norma_sup_524: xp_524 - t <= 0
- norma_inf_524: - xp_524 - t <= 0
- norma_sup_525: xp_525 - t <= 0
- norma_inf_525: - xp_525 - t <= 0
- norma_sup_526: xp_526 - t <= 0
- norma_inf_526: - xp_526 - t <= 0
- norma_sup_527: xp_527 - t <= 0
- norma_inf_527: - xp_527 - t <= 0
+ norma_sup_518: xp_518 - t <= 0
+ norma_inf_518: - xp_518 - t <= 0
+ norma_sup_519: xp_519 - t <= 0
+ norma_inf_519: - xp_519 - t <= 0
+ norma_sup_520: xp_520 - t <= 0
+ norma_inf_520: - xp_520 - t <= 0
+ norma_sup_521: xp_521 - t <= 0
+ norma_inf_521: - xp_521 - t <= 0
+ norma_sup_522: xp_522 - t <= 0
+ norma_inf_522: - xp_522 - t <= 0
+ norma_sup_523: xp_523 - t <= 0.0901960805058479
+ norma_inf_523: - xp_523 - t <= -0.0901960805058479
+ norma_sup_524: xp_524 - t <= 0.9333333373069763
+ norma_inf_524: - xp_524 - t <= -0.9333333373069763
+ norma_sup_525: xp_525 - t <= 0.9921568632125854
+ norma_inf_525: - xp_525 - t <= -0.9921568632125854
+ norma_sup_526: xp_526 - t <= 0.9921568632125854
+ norma_inf_526: - xp_526 - t <= -0.9921568632125854
+ norma_sup_527: xp_527 - t <= 0.7176470756530762
+ norma_inf_527: - xp_527 - t <= -0.7176470756530762
  norma_sup_528: xp_528 - t <= 0
  norma_inf_528: - xp_528 - t <= 0
  norma_sup_529: xp_529 - t <= 0
@@ -1082,40 +1082,40 @@ Subject To
  norma_inf_537: - xp_537 - t <= 0
  norma_sup_538: xp_538 - t <= 0
  norma_inf_538: - xp_538 - t <= 0
- norma_sup_539: xp_539 - t <= 0
- norma_inf_539: - xp_539 - t <= 0
- norma_sup_540: xp_540 - t <= 0
- norma_inf_540: - xp_540 - t <= 0
- norma_sup_541: xp_541 - t <= 0
- norma_inf_541: - xp_541 - t <= 0
- norma_sup_542: xp_542 - t <= 0
- norma_inf_542: - xp_542 - t <= 0
+ norma_sup_539: xp_539 - t <= 0.5960784554481506
+ norma_inf_539: - xp_539 - t <= -0.5960784554481506
+ norma_sup_540: xp_540 - t <= 0.9921568632125854
+ norma_inf_540: - xp_540 - t <= -0.9921568632125854
+ norma_sup_541: xp_541 - t <= 0.6941176652908325
+ norma_inf_541: - xp_541 - t <= -0.6941176652908325
+ norma_sup_542: xp_542 - t <= 0.0117647061124444
+ norma_inf_542: - xp_542 - t <= -0.0117647061124444
  norma_sup_543: xp_543 - t <= 0
  norma_inf_543: - xp_543 - t <= 0
  norma_sup_544: xp_544 - t <= 0
  norma_inf_544: - xp_544 - t <= 0
- norma_sup_545: xp_545 - t <= 0.2274509817361832
- norma_inf_545: - xp_545 - t <= -0.2274509817361832
- norma_sup_546: xp_546 - t <= 0.7019608020782471
- norma_inf_546: - xp_546 - t <= -0.7019608020782471
- norma_sup_547: xp_547 - t <= 0.9921568632125854
- norma_inf_547: - xp_547 - t <= -0.9921568632125854
- norma_sup_548: xp_548 - t <= 0.9882352948188782
- norma_inf_548: - xp_548 - t <= -0.9882352948188782
- norma_sup_549: xp_549 - t <= 0.9686274528503418
- norma_inf_549: - xp_549 - t <= -0.9686274528503418
- norma_sup_550: xp_550 - t <= 0.4196078479290009
- norma_inf_550: - xp_550 - t <= -0.4196078479290009
- norma_sup_551: xp_551 - t <= 0.0156862754374743
- norma_inf_551: - xp_551 - t <= -0.0156862754374743
- norma_sup_552: xp_552 - t <= 0
- norma_inf_552: - xp_552 - t <= 0
- norma_sup_553: xp_553 - t <= 0
- norma_inf_553: - xp_553 - t <= 0
- norma_sup_554: xp_554 - t <= 0
- norma_inf_554: - xp_554 - t <= 0
- norma_sup_555: xp_555 - t <= 0
- norma_inf_555: - xp_555 - t <= 0
+ norma_sup_545: xp_545 - t <= 0
+ norma_inf_545: - xp_545 - t <= 0
+ norma_sup_546: xp_546 - t <= 0
+ norma_inf_546: - xp_546 - t <= 0
+ norma_sup_547: xp_547 - t <= 0
+ norma_inf_547: - xp_547 - t <= 0
+ norma_sup_548: xp_548 - t <= 0
+ norma_inf_548: - xp_548 - t <= 0
+ norma_sup_549: xp_549 - t <= 0
+ norma_inf_549: - xp_549 - t <= 0
+ norma_sup_550: xp_550 - t <= 0
+ norma_inf_550: - xp_550 - t <= 0
+ norma_sup_551: xp_551 - t <= 0.3803921639919281
+ norma_inf_551: - xp_551 - t <= -0.3803921639919281
+ norma_sup_552: xp_552 - t <= 0.9921568632125854
+ norma_inf_552: - xp_552 - t <= -0.9921568632125854
+ norma_sup_553: xp_553 - t <= 0.9921568632125854
+ norma_inf_553: - xp_553 - t <= -0.9921568632125854
+ norma_sup_554: xp_554 - t <= 0.9803921580314636
+ norma_inf_554: - xp_554 - t <= -0.9803921580314636
+ norma_sup_555: xp_555 - t <= 0.2823529541492462
+ norma_inf_555: - xp_555 - t <= -0.2823529541492462
  norma_sup_556: xp_556 - t <= 0
  norma_inf_556: - xp_556 - t <= 0
  norma_sup_557: xp_557 - t <= 0
@@ -1134,42 +1134,42 @@ Subject To
  norma_inf_563: - xp_563 - t <= 0
  norma_sup_564: xp_564 - t <= 0
  norma_inf_564: - xp_564 - t <= 0
- norma_sup_565: xp_565 - t <= 0.1215686276555061
- norma_inf_565: - xp_565 - t <= -0.1215686276555061
- norma_sup_566: xp_566 - t <= 0.1176470592617989
- norma_inf_566: - xp_566 - t <= -0.1176470592617989
- norma_sup_567: xp_567 - t <= 0.0431372560560703
- norma_inf_567: - xp_567 - t <= -0.0431372560560703
- norma_sup_568: xp_568 - t <= 0
- norma_inf_568: - xp_568 - t <= 0
- norma_sup_569: xp_569 - t <= 0.0352941192686558
- norma_inf_569: - xp_569 - t <= -0.0352941192686558
- norma_sup_570: xp_570 - t <= 0.1176470592617989
- norma_inf_570: - xp_570 - t <= -0.1176470592617989
- norma_sup_571: xp_571 - t <= 0.1176470592617989
- norma_inf_571: - xp_571 - t <= -0.1176470592617989
- norma_sup_572: xp_572 - t <= 0.6666666865348816
- norma_inf_572: - xp_572 - t <= -0.6666666865348816
- norma_sup_573: xp_573 - t <= 0.9215686321258545
- norma_inf_573: - xp_573 - t <= -0.9215686321258545
- norma_sup_574: xp_574 - t <= 0.9882352948188782
- norma_inf_574: - xp_574 - t <= -0.9882352948188782
- norma_sup_575: xp_575 - t <= 0.9921568632125854
- norma_inf_575: - xp_575 - t <= -0.9921568632125854
- norma_sup_576: xp_576 - t <= 0.9882352948188782
- norma_inf_576: - xp_576 - t <= -0.9882352948188782
- norma_sup_577: xp_577 - t <= 0.8588235378265381
- norma_inf_577: - xp_577 - t <= -0.8588235378265381
- norma_sup_578: xp_578 - t <= 0
- norma_inf_578: - xp_578 - t <= 0
- norma_sup_579: xp_579 - t <= 0
- norma_inf_579: - xp_579 - t <= 0
- norma_sup_580: xp_580 - t <= 0
- norma_inf_580: - xp_580 - t <= 0
- norma_sup_581: xp_581 - t <= 0
- norma_inf_581: - xp_581 - t <= 0
- norma_sup_582: xp_582 - t <= 0
- norma_inf_582: - xp_582 - t <= 0
+ norma_sup_565: xp_565 - t <= 0
+ norma_inf_565: - xp_565 - t <= 0
+ norma_sup_566: xp_566 - t <= 0
+ norma_inf_566: - xp_566 - t <= 0
+ norma_sup_567: xp_567 - t <= 0.00784313771873713
+ norma_inf_567: - xp_567 - t <= -0.00784313771873713
+ norma_sup_568: xp_568 - t <= 0.7215686440467834
+ norma_inf_568: - xp_568 - t <= -0.7215686440467834
+ norma_sup_569: xp_569 - t <= 0.9921568632125854
+ norma_inf_569: - xp_569 - t <= -0.9921568632125854
+ norma_sup_570: xp_570 - t <= 0.501960813999176
+ norma_inf_570: - xp_570 - t <= -0.501960813999176
+ norma_sup_571: xp_571 - t <= 0
+ norma_inf_571: - xp_571 - t <= 0
+ norma_sup_572: xp_572 - t <= 0
+ norma_inf_572: - xp_572 - t <= 0
+ norma_sup_573: xp_573 - t <= 0
+ norma_inf_573: - xp_573 - t <= 0
+ norma_sup_574: xp_574 - t <= 0
+ norma_inf_574: - xp_574 - t <= 0
+ norma_sup_575: xp_575 - t <= 0
+ norma_inf_575: - xp_575 - t <= 0
+ norma_sup_576: xp_576 - t <= 0
+ norma_inf_576: - xp_576 - t <= 0
+ norma_sup_577: xp_577 - t <= 0
+ norma_inf_577: - xp_577 - t <= 0
+ norma_sup_578: xp_578 - t <= 0.3725490272045135
+ norma_inf_578: - xp_578 - t <= -0.3725490272045135
+ norma_sup_579: xp_579 - t <= 0.9803921580314636
+ norma_inf_579: - xp_579 - t <= -0.9803921580314636
+ norma_sup_580: xp_580 - t <= 0.9921568632125854
+ norma_inf_580: - xp_580 - t <= -0.9921568632125854
+ norma_sup_581: xp_581 - t <= 0.9921568632125854
+ norma_inf_581: - xp_581 - t <= -0.9921568632125854
+ norma_sup_582: xp_582 - t <= 0.5764706134796143
+ norma_inf_582: - xp_582 - t <= -0.5764706134796143
  norma_sup_583: xp_583 - t <= 0
  norma_inf_583: - xp_583 - t <= 0
  norma_sup_584: xp_584 - t <= 0
@@ -1190,42 +1190,42 @@ Subject To
  norma_inf_591: - xp_591 - t <= 0
  norma_sup_592: xp_592 - t <= 0
  norma_inf_592: - xp_592 - t <= 0
- norma_sup_593: xp_593 - t <= 0.9921568632125854
- norma_inf_593: - xp_593 - t <= -0.9921568632125854
- norma_sup_594: xp_594 - t <= 0.9882352948188782
- norma_inf_594: - xp_594 - t <= -0.9882352948188782
- norma_sup_595: xp_595 - t <= 0.686274528503418
- norma_inf_595: - xp_595 - t <= -0.686274528503418
- norma_sup_596: xp_596 - t <= 0.5254902243614197
- norma_inf_596: - xp_596 - t <= -0.5254902243614197
- norma_sup_597: xp_597 - t <= 0.6627451181411743
- norma_inf_597: - xp_597 - t <= -0.6627451181411743
+ norma_sup_593: xp_593 - t <= 0
+ norma_inf_593: - xp_593 - t <= 0
+ norma_sup_594: xp_594 - t <= 0
+ norma_inf_594: - xp_594 - t <= 0
+ norma_sup_595: xp_595 - t <= 0
+ norma_inf_595: - xp_595 - t <= 0
+ norma_sup_596: xp_596 - t <= 0.1019607856869698
+ norma_inf_596: - xp_596 - t <= -0.1019607856869698
+ norma_sup_597: xp_597 - t <= 0.6117647290229797
+ norma_inf_597: - xp_597 - t <= -0.6117647290229797
  norma_sup_598: xp_598 - t <= 0.9882352948188782
  norma_inf_598: - xp_598 - t <= -0.9882352948188782
- norma_sup_599: xp_599 - t <= 0.9882352948188782
- norma_inf_599: - xp_599 - t <= -0.9882352948188782
- norma_sup_600: xp_600 - t <= 0.9882352948188782
- norma_inf_600: - xp_600 - t <= -0.9882352948188782
- norma_sup_601: xp_601 - t <= 0.9882352948188782
- norma_inf_601: - xp_601 - t <= -0.9882352948188782
- norma_sup_602: xp_602 - t <= 0.9882352948188782
- norma_inf_602: - xp_602 - t <= -0.9882352948188782
- norma_sup_603: xp_603 - t <= 0.9921568632125854
- norma_inf_603: - xp_603 - t <= -0.9921568632125854
- norma_sup_604: xp_604 - t <= 0.8627451062202454
- norma_inf_604: - xp_604 - t <= -0.8627451062202454
- norma_sup_605: xp_605 - t <= 0.1647058874368668
- norma_inf_605: - xp_605 - t <= -0.1647058874368668
- norma_sup_606: xp_606 - t <= 0
- norma_inf_606: - xp_606 - t <= 0
- norma_sup_607: xp_607 - t <= 0
- norma_inf_607: - xp_607 - t <= 0
- norma_sup_608: xp_608 - t <= 0
- norma_inf_608: - xp_608 - t <= 0
- norma_sup_609: xp_609 - t <= 0
- norma_inf_609: - xp_609 - t <= 0
- norma_sup_610: xp_610 - t <= 0
- norma_inf_610: - xp_610 - t <= 0
+ norma_sup_599: xp_599 - t <= 0.5647059082984924
+ norma_inf_599: - xp_599 - t <= -0.5647059082984924
+ norma_sup_600: xp_600 - t <= 0.0941176488995552
+ norma_inf_600: - xp_600 - t <= -0.0941176488995552
+ norma_sup_601: xp_601 - t <= 0
+ norma_inf_601: - xp_601 - t <= 0
+ norma_sup_602: xp_602 - t <= 0
+ norma_inf_602: - xp_602 - t <= 0
+ norma_sup_603: xp_603 - t <= 0
+ norma_inf_603: - xp_603 - t <= 0
+ norma_sup_604: xp_604 - t <= 0.0352941192686558
+ norma_inf_604: - xp_604 - t <= -0.0352941192686558
+ norma_sup_605: xp_605 - t <= 0.6823529601097107
+ norma_inf_605: - xp_605 - t <= -0.6823529601097107
+ norma_sup_606: xp_606 - t <= 0.9607843160629272
+ norma_inf_606: - xp_606 - t <= -0.9607843160629272
+ norma_sup_607: xp_607 - t <= 0.9921568632125854
+ norma_inf_607: - xp_607 - t <= -0.9921568632125854
+ norma_sup_608: xp_608 - t <= 0.9921568632125854
+ norma_inf_608: - xp_608 - t <= -0.9921568632125854
+ norma_sup_609: xp_609 - t <= 0.658823549747467
+ norma_inf_609: - xp_609 - t <= -0.658823549747467
+ norma_sup_610: xp_610 - t <= 0.0823529437184334
+ norma_inf_610: - xp_610 - t <= -0.0823529437184334
  norma_sup_611: xp_611 - t <= 0
  norma_inf_611: - xp_611 - t <= 0
  norma_sup_612: xp_612 - t <= 0
@@ -1246,40 +1246,40 @@ Subject To
  norma_inf_619: - xp_619 - t <= 0
  norma_sup_620: xp_620 - t <= 0
  norma_inf_620: - xp_620 - t <= 0
- norma_sup_621: xp_621 - t <= 0.7843137383460999
- norma_inf_621: - xp_621 - t <= -0.7843137383460999
- norma_sup_622: xp_622 - t <= 0.9882352948188782
- norma_inf_622: - xp_622 - t <= -0.9882352948188782
- norma_sup_623: xp_623 - t <= 0.9882352948188782
- norma_inf_623: - xp_623 - t <= -0.9882352948188782
- norma_sup_624: xp_624 - t <= 0.9882352948188782
- norma_inf_624: - xp_624 - t <= -0.9882352948188782
- norma_sup_625: xp_625 - t <= 0.9882352948188782
- norma_inf_625: - xp_625 - t <= -0.9882352948188782
- norma_sup_626: xp_626 - t <= 0.9882352948188782
- norma_inf_626: - xp_626 - t <= -0.9882352948188782
- norma_sup_627: xp_627 - t <= 0.9882352948188782
- norma_inf_627: - xp_627 - t <= -0.9882352948188782
- norma_sup_628: xp_628 - t <= 0.9882352948188782
- norma_inf_628: - xp_628 - t <= -0.9882352948188782
- norma_sup_629: xp_629 - t <= 0.9882352948188782
- norma_inf_629: - xp_629 - t <= -0.9882352948188782
- norma_sup_630: xp_630 - t <= 0.9882352948188782
- norma_inf_630: - xp_630 - t <= -0.9882352948188782
- norma_sup_631: xp_631 - t <= 0.6392157077789307
- norma_inf_631: - xp_631 - t <= -0.6392157077789307
- norma_sup_632: xp_632 - t <= 0.1411764770746231
- norma_inf_632: - xp_632 - t <= -0.1411764770746231
- norma_sup_633: xp_633 - t <= 0
- norma_inf_633: - xp_633 - t <= 0
- norma_sup_634: xp_634 - t <= 0
- norma_inf_634: - xp_634 - t <= 0
- norma_sup_635: xp_635 - t <= 0
- norma_inf_635: - xp_635 - t <= 0
- norma_sup_636: xp_636 - t <= 0
- norma_inf_636: - xp_636 - t <= 0
- norma_sup_637: xp_637 - t <= 0
- norma_inf_637: - xp_637 - t <= 0
+ norma_sup_621: xp_621 - t <= 0
+ norma_inf_621: - xp_621 - t <= 0
+ norma_sup_622: xp_622 - t <= 0
+ norma_inf_622: - xp_622 - t <= 0
+ norma_sup_623: xp_623 - t <= 0
+ norma_inf_623: - xp_623 - t <= 0
+ norma_sup_624: xp_624 - t <= 0
+ norma_inf_624: - xp_624 - t <= 0
+ norma_sup_625: xp_625 - t <= 0.1450980454683304
+ norma_inf_625: - xp_625 - t <= -0.1450980454683304
+ norma_sup_626: xp_626 - t <= 0.8274509906768799
+ norma_inf_626: - xp_626 - t <= -0.8274509906768799
+ norma_sup_627: xp_627 - t <= 0.9921568632125854
+ norma_inf_627: - xp_627 - t <= -0.9921568632125854
+ norma_sup_628: xp_628 - t <= 0.6549019813537598
+ norma_inf_628: - xp_628 - t <= -0.6549019813537598
+ norma_sup_629: xp_629 - t <= 0.3450980484485626
+ norma_inf_629: - xp_629 - t <= -0.3450980484485626
+ norma_sup_630: xp_630 - t <= 0.1294117718935013
+ norma_inf_630: - xp_630 - t <= -0.1294117718935013
+ norma_sup_631: xp_631 - t <= 0.2823529541492462
+ norma_inf_631: - xp_631 - t <= -0.2823529541492462
+ norma_sup_632: xp_632 - t <= 0.9529411792755127
+ norma_inf_632: - xp_632 - t <= -0.9529411792755127
+ norma_sup_633: xp_633 - t <= 0.9921568632125854
+ norma_inf_633: - xp_633 - t <= -0.9921568632125854
+ norma_sup_634: xp_634 - t <= 0.9921568632125854
+ norma_inf_634: - xp_634 - t <= -0.9921568632125854
+ norma_sup_635: xp_635 - t <= 0.9921568632125854
+ norma_inf_635: - xp_635 - t <= -0.9921568632125854
+ norma_sup_636: xp_636 - t <= 0.9607843160629272
+ norma_inf_636: - xp_636 - t <= -0.9607843160629272
+ norma_sup_637: xp_637 - t <= 0.1450980454683304
+ norma_inf_637: - xp_637 - t <= -0.1450980454683304
  norma_sup_638: xp_638 - t <= 0
  norma_inf_638: - xp_638 - t <= 0
  norma_sup_639: xp_639 - t <= 0
@@ -1302,38 +1302,38 @@ Subject To
  norma_inf_647: - xp_647 - t <= 0
  norma_sup_648: xp_648 - t <= 0
  norma_inf_648: - xp_648 - t <= 0
- norma_sup_649: xp_649 - t <= 0.0980392172932625
- norma_inf_649: - xp_649 - t <= -0.0980392172932625
- norma_sup_650: xp_650 - t <= 0.3686274588108063
- norma_inf_650: - xp_650 - t <= -0.3686274588108063
- norma_sup_651: xp_651 - t <= 0.8117647171020508
- norma_inf_651: - xp_651 - t <= -0.8117647171020508
- norma_sup_652: xp_652 - t <= 0.8117647171020508
- norma_inf_652: - xp_652 - t <= -0.8117647171020508
- norma_sup_653: xp_653 - t <= 0.8117647171020508
- norma_inf_653: - xp_653 - t <= -0.8117647171020508
- norma_sup_654: xp_654 - t <= 0.8117647171020508
- norma_inf_654: - xp_654 - t <= -0.8117647171020508
- norma_sup_655: xp_655 - t <= 0.8117647171020508
- norma_inf_655: - xp_655 - t <= -0.8117647171020508
- norma_sup_656: xp_656 - t <= 0.8117647171020508
- norma_inf_656: - xp_656 - t <= -0.8117647171020508
- norma_sup_657: xp_657 - t <= 0.7058823704719543
- norma_inf_657: - xp_657 - t <= -0.7058823704719543
- norma_sup_658: xp_658 - t <= 0.2313725501298904
- norma_inf_658: - xp_658 - t <= -0.2313725501298904
- norma_sup_659: xp_659 - t <= 0
- norma_inf_659: - xp_659 - t <= 0
- norma_sup_660: xp_660 - t <= 0
- norma_inf_660: - xp_660 - t <= 0
- norma_sup_661: xp_661 - t <= 0
- norma_inf_661: - xp_661 - t <= 0
- norma_sup_662: xp_662 - t <= 0
- norma_inf_662: - xp_662 - t <= 0
- norma_sup_663: xp_663 - t <= 0
- norma_inf_663: - xp_663 - t <= 0
- norma_sup_664: xp_664 - t <= 0
- norma_inf_664: - xp_664 - t <= 0
+ norma_sup_649: xp_649 - t <= 0
+ norma_inf_649: - xp_649 - t <= 0
+ norma_sup_650: xp_650 - t <= 0
+ norma_inf_650: - xp_650 - t <= 0
+ norma_sup_651: xp_651 - t <= 0
+ norma_inf_651: - xp_651 - t <= 0
+ norma_sup_652: xp_652 - t <= 0
+ norma_inf_652: - xp_652 - t <= 0
+ norma_sup_653: xp_653 - t <= 0
+ norma_inf_653: - xp_653 - t <= 0
+ norma_sup_654: xp_654 - t <= 0.0313725508749485
+ norma_inf_654: - xp_654 - t <= -0.0313725508749485
+ norma_sup_655: xp_655 - t <= 0.8901960849761963
+ norma_inf_655: - xp_655 - t <= -0.8901960849761963
+ norma_sup_656: xp_656 - t <= 0.9921568632125854
+ norma_inf_656: - xp_656 - t <= -0.9921568632125854
+ norma_sup_657: xp_657 - t <= 0.9921568632125854
+ norma_inf_657: - xp_657 - t <= -0.9921568632125854
+ norma_sup_658: xp_658 - t <= 0.9921568632125854
+ norma_inf_658: - xp_658 - t <= -0.9921568632125854
+ norma_sup_659: xp_659 - t <= 0.9921568632125854
+ norma_inf_659: - xp_659 - t <= -0.9921568632125854
+ norma_sup_660: xp_660 - t <= 0.9921568632125854
+ norma_inf_660: - xp_660 - t <= -0.9921568632125854
+ norma_sup_661: xp_661 - t <= 0.9921568632125854
+ norma_inf_661: - xp_661 - t <= -0.9921568632125854
+ norma_sup_662: xp_662 - t <= 0.9921568632125854
+ norma_inf_662: - xp_662 - t <= -0.9921568632125854
+ norma_sup_663: xp_663 - t <= 0.800000011920929
+ norma_inf_663: - xp_663 - t <= -0.800000011920929
+ norma_sup_664: xp_664 - t <= 0.2196078449487686
+ norma_inf_664: - xp_664 - t <= -0.2196078449487686
  norma_sup_665: xp_665 - t <= 0
  norma_inf_665: - xp_665 - t <= 0
  norma_sup_666: xp_666 - t <= 0
@@ -1370,24 +1370,24 @@ Subject To
  norma_inf_681: - xp_681 - t <= 0
  norma_sup_682: xp_682 - t <= 0
  norma_inf_682: - xp_682 - t <= 0
- norma_sup_683: xp_683 - t <= 0
- norma_inf_683: - xp_683 - t <= 0
- norma_sup_684: xp_684 - t <= 0
- norma_inf_684: - xp_684 - t <= 0
- norma_sup_685: xp_685 - t <= 0
- norma_inf_685: - xp_685 - t <= 0
- norma_sup_686: xp_686 - t <= 0
- norma_inf_686: - xp_686 - t <= 0
- norma_sup_687: xp_687 - t <= 0
- norma_inf_687: - xp_687 - t <= 0
- norma_sup_688: xp_688 - t <= 0
- norma_inf_688: - xp_688 - t <= 0
- norma_sup_689: xp_689 - t <= 0
- norma_inf_689: - xp_689 - t <= 0
- norma_sup_690: xp_690 - t <= 0
- norma_inf_690: - xp_690 - t <= 0
- norma_sup_691: xp_691 - t <= 0
- norma_inf_691: - xp_691 - t <= 0
+ norma_sup_683: xp_683 - t <= 0.0901960805058479
+ norma_inf_683: - xp_683 - t <= -0.0901960805058479
+ norma_sup_684: xp_684 - t <= 0.615686297416687
+ norma_inf_684: - xp_684 - t <= -0.615686297416687
+ norma_sup_685: xp_685 - t <= 0.9921568632125854
+ norma_inf_685: - xp_685 - t <= -0.9921568632125854
+ norma_sup_686: xp_686 - t <= 0.9921568632125854
+ norma_inf_686: - xp_686 - t <= -0.9921568632125854
+ norma_sup_687: xp_687 - t <= 0.9921568632125854
+ norma_inf_687: - xp_687 - t <= -0.9921568632125854
+ norma_sup_688: xp_688 - t <= 0.9921568632125854
+ norma_inf_688: - xp_688 - t <= -0.9921568632125854
+ norma_sup_689: xp_689 - t <= 0.9921568632125854
+ norma_inf_689: - xp_689 - t <= -0.9921568632125854
+ norma_sup_690: xp_690 - t <= 0.8313725590705872
+ norma_inf_690: - xp_690 - t <= -0.8313725590705872
+ norma_sup_691: xp_691 - t <= 0.0862745121121407
+ norma_inf_691: - xp_691 - t <= -0.0862745121121407
  norma_sup_692: xp_692 - t <= 0
  norma_inf_692: - xp_692 - t <= 0
  norma_sup_693: xp_693 - t <= 0
@@ -2592,7 +2592,7 @@ Subject To
    - 0.173933669924736 xp_462 - 0.1854139715433121 xp_463
    - 0.2700629234313965 xp_464 - 0.1616713106632233 xp_465
    - 0.0305363219231367 xp_466 + 0.0497935935854912 xp_467
-   + 0.1441726684570313 xp_468 + 0.094152957201004 xp_469
+   + 0.1441726684570312 xp_468 + 0.094152957201004 xp_469
    + 0.1480278372764587 xp_470 + 0.0183384045958519 xp_471
    + 0.1013201177120209 xp_472 + 0.0812379717826843 xp_473
    + 0.019958533346653 xp_474 - 0.2257336229085922 xp_475
@@ -5129,7 +5129,7 @@ Subject To
    + 0.1218711733818054 xp_38 + 0.1236569285392761 xp_39
    + 0.1452314257621765 xp_40 + 0.1951951831579208 xp_41
    + 0.0862373188138008 xp_42 + 0.1811276376247406 xp_43
-   + 0.1907110512256622 xp_44 + 0.1634292602539063 xp_45
+   + 0.1907110512256622 xp_44 + 0.1634292602539062 xp_45
    + 0.1990752220153809 xp_46 + 0.0988620966672897 xp_47
    + 0.1258089244365692 xp_48 + 0.0993495732545853 xp_49
    + 0.088447742164135 xp_50 + 0.0976226478815079 xp_51
@@ -8419,7 +8419,7 @@ Subject To
    - 0.049466460943222 xp_342 - 0.0841894820332527 xp_343
    - 0.0329359285533428 xp_344 - 3.62543e-05 xp_345
    - 0.1214958056807518 xp_346 - 0.1236241012811661 xp_347
-   - 0.153750479221344 xp_348 - 0.1306228637695313 xp_349
+   - 0.153750479221344 xp_348 - 0.1306228637695312 xp_349
    - 0.0272686593234539 xp_350 - 0.028059858828783 xp_351
    + 0.0628226101398468 xp_352 + 0.080413781106472 xp_353
    - 0.0289270803332329 xp_354 + 0.0430535152554512 xp_355
@@ -8618,7 +8618,7 @@ Subject To
    + 0.0404163338243961 xp_740 - 0.00166572630405426 xp_741
    - 0.0302477590739727 xp_742 - 0.1393218785524368 xp_743
    + 0.0171245783567429 xp_744 + 0.00392955681309104 xp_745
-   - 0.0273492224514484 xp_746 - 0.1452407836914063 xp_747
+   - 0.0273492224514484 xp_746 - 0.1452407836914062 xp_747
    + 0.00193558179307729 xp_748 + 0.00406223349273205 xp_749
    + 5.61746e-05 xp_750 + 0.0445950850844383 xp_751
    + 0.1773904412984848 xp_752 - 0.0778377428650856 xp_753
@@ -10212,7 +10212,7 @@ Subject To
    + 0.00548332929611206 xp_4 - 0.00825223699212074 xp_5
    - 0.00646810978651047 xp_6 + 0.0159059315919876 xp_7
    - 0.0123891159892082 xp_8 - 0.0293656848371029 xp_9
-   - 0.0104141235351563 xp_10 - 0.0355074107646942 xp_11
+   - 0.0104141235351562 xp_10 - 0.0355074107646942 xp_11
    + 0.0963469445705414 xp_12 + 0.0855378434062004 xp_13
    - 0.1145302876830101 xp_14 - 0.0667593479156494 xp_15
    + 0.0312706343829632 xp_16 + 0.00165948644280434 xp_17
@@ -13141,7 +13141,7 @@ Subject To
    - 0.1253695636987686 xp_369 - 0.0960421785712242 xp_370
    - 0.010373929515481 xp_371 - 0.0094579653814435 xp_372
    + 0.0704269856214523 xp_373 + 0.045708354562521 xp_374
-   + 0.2091751098632813 xp_375 + 0.2055473029613495 xp_376
+   + 0.2091751098632812 xp_375 + 0.2055473029613495 xp_376
    + 0.2352217435836792 xp_377 + 0.1798169910907745 xp_378
    + 0.0632608607411385 xp_379 + 0.0576825514435768 xp_380
    + 0.014828491024673 xp_381 + 0.0353396311402321 xp_382
@@ -13603,7 +13603,7 @@ Subject To
    - 0.1092822477221489 xp_508 - 0.00700583076104522 xp_509
    + 0.0447120480239391 xp_510 + 0.0122229792177677 xp_511
    + 0.0584998317062855 xp_512 + 0.00872895121574402 xp_513
-   - 0.0485847182571888 xp_514 + 0.0452346801757813 xp_515
+   - 0.0485847182571888 xp_514 + 0.0452346801757812 xp_515
    - 0.00943586509674788 xp_516 + 0.0212546326220036 xp_517
    + 0.0566680878400803 xp_518 + 0.0692582055926323 xp_519
    + 0.0379118770360947 xp_520 - 0.0307181868702173 xp_521
@@ -15052,7 +15052,7 @@ Subject To
    + 0.103118434548378 xp_267 + 0.1764214783906937 xp_268
    + 0.1608878374099731 xp_269 + 0.0958855226635933 xp_270
    + 0.0243294760584831 xp_271 - 0.0765779614448547 xp_272
-   - 0.1135940551757813 xp_273 - 0.1787051558494568 xp_274
+   - 0.1135940551757812 xp_273 - 0.1787051558494568 xp_274
    - 0.1134954616427422 xp_275 - 0.343732625246048 xp_276
    - 0.160765677690506 xp_277 + 0.1391198635101318 xp_278
    + 0.189060851931572 xp_279 + 0.00770250707864761 xp_280
@@ -16391,7 +16391,7 @@ Subject To
    + 0.0875875130295753 xp_592 + 0.0528916791081429 xp_593
    - 0.0253496989607811 xp_594 - 0.0881656780838966 xp_595
    - 0.0661940202116966 xp_596 - 0.1140714585781097 xp_597
-   - 0.1175607740879059 xp_598 - 0.0947036743164063 xp_599
+   - 0.1175607740879059 xp_598 - 0.0947036743164062 xp_599
    - 0.0926746726036072 xp_600 - 0.1396256685256958 xp_601
    - 0.1541168540716171 xp_602 - 0.0191235654056072 xp_603
    + 0.0154221598058939 xp_604 - 0.0147745925933123 xp_605
@@ -17228,7 +17228,7 @@ Subject To
    - 0.075352318584919 xp_697 - 0.1106058359146118 xp_698
    + 0.0250737071037292 xp_699 + 0.0111624598503113 xp_700
    + 0.0128738433122635 xp_701 + 0.0117031875997782 xp_702
-   - 0.1032342687249184 xp_703 - 0.1340408325195313 xp_704
+   - 0.1032342687249184 xp_703 - 0.1340408325195312 xp_704
    - 0.2632195055484772 xp_705 - 0.0722119361162186 xp_706
    - 0.1500653326511383 xp_707 - 0.1017405614256859 xp_708
    - 0.0531415194272995 xp_709 + 0.108663834631443 xp_710
@@ -21096,7 +21096,7 @@ Subject To
    + 0.1754354536533356 xp_584 - 0.0510222315788269 xp_585
    + 0.1187109500169754 xp_586 - 0.0181038416922092 xp_587
    + 0.0893040969967842 xp_588 + 0.0473947152495384 xp_589
-   - 0.0154115054756403 xp_590 - 0.0593948364257813 xp_591
+   - 0.0154115054756403 xp_590 - 0.0593948364257812 xp_591
    - 0.2386242896318436 xp_592 - 0.2153446674346924 xp_593
    - 0.2196975648403168 xp_594 - 0.2655913233757019 xp_595
    - 0.1817105263471603 xp_596 - 0.2692636251449585 xp_597
@@ -23490,7 +23490,7 @@ Subject To
    + 0.0104617699980736 xp_661 + 0.0436918400228024 xp_662
    + 0.1155091896653175 xp_663 + 0.0546190738677979 xp_664
    + 0.0406592562794685 xp_665 + 0.0677627548575401 xp_666
-   + 0.0538711547851563 xp_667 + 0.1517901420593262 xp_668
+   + 0.0538711547851562 xp_667 + 0.1517901420593262 xp_668
    + 0.0539833679795265 xp_669 - 0.0516693629324436 xp_670
    + 0.0209114849567413 xp_671 + 0.00161906704306602 xp_672
    - 0.021789500489831 xp_673 + 0.0175721142441034 xp_674
@@ -24800,7 +24800,7 @@ Subject To
    - 0.00528451753780246 xp_145 + 0.0629618391394615 xp_146
    + 0.0745129957795143 xp_147 - 0.0655580386519432 xp_148
    + 0.0445171631872654 xp_149 + 0.0252449661493301 xp_150
-   - 0.0160293579101563 xp_151 + 0.0378264859318733 xp_152
+   - 0.0160293579101562 xp_151 + 0.0378264859318733 xp_152
    - 0.0277929492294788 xp_153 + 0.00861060526221991 xp_154
    - 5.2265566773712635e-04 xp_155 + 0.1266920566558838 xp_156
    + 0.144683450460434 xp_157 + 0.0486691854894161 xp_158
@@ -28831,7 +28831,7 @@ Subject To
    + 0.129836842417717 y2_12 + 0.1623577475547791 y2_13
    + 0.2925445139408112 y2_14 - 0.2921372652053833 y2_15
    - 0.3096298575401306 y2_16 - 0.2383603006601334 y2_17
-   - 0.3845460712909698 y2_18 + 0.1070022583007813 y2_19
+   - 0.3845460712909698 y2_18 + 0.1070022583007812 y2_19
    + 0.1952489614486694 y2_20 - 0.4445654153823853 y2_21
    - 0.4466184675693512 y2_22 - 0.48891282081604 y2_23
    - 0.3197076916694641 y2_24 - 0.1040088832378387 y2_25
@@ -29117,1664 +29117,1556 @@ Subject To
    + 0.1130629256367683 y2_60 - 0.00565050868317485 y2_61
    + 0.1375408321619034 y2_62 - 0.0469898283481598 y2_63 - z_9
    = 0.037736039608717
- relu_inf1_0: - s1_0 + y1_0 >= 0
- relu_no_neg1_0: y1_0 >= 0
- relu_sup_activa1_0: - s1_0 + y1_0 + 0.9305153393616052 a1_0
-   <= 0.9305153393616052
- relu_sup_inactiva1_0: y1_0 - 4.952105171368101 a1_0 <= 0
- relu_inf1_3: - s1_3 + y1_3 >= 0
- relu_no_neg1_3: y1_3 >= 0
- relu_sup_activa1_3: - s1_3 + y1_3 + 2.596127892587179 a1_3
-   <= 2.596127892587179
- relu_sup_inactiva1_3: y1_3 - 3.984848757339471 a1_3 <= 0
- relu_inf1_4: - s1_4 + y1_4 >= 0
- relu_no_neg1_4: y1_4 >= 0
- relu_sup_activa1_4: - s1_4 + y1_4 + 4.101008481312999 a1_4
-   <= 4.101008481312999
- relu_sup_inactiva1_4: y1_4 - 2.596337052507442 a1_4 <= 0
- relu_inf1_5: - s1_5 + y1_5 >= 0
- relu_no_neg1_5: y1_5 >= 0
- relu_sup_activa1_5: - s1_5 + y1_5 + 1.850440657715795 a1_5
-   <= 1.850440657715795
- relu_sup_inactiva1_5: y1_5 - 6.005280154463163 a1_5 <= 0
+ relu_identidad1_0: - s1_0 + y1_0 = 0
+ relu_inf1_1: - s1_1 + y1_1 >= 0
+ relu_no_neg1_1: y1_1 >= 0
+ relu_sup_activa1_1: - s1_1 + y1_1 + 0.130796865908045 a1_1
+   <= 0.130796865908045
+ relu_sup_inactiva1_1: y1_1 - 3.55523009689538 a1_1 <= 0
+ relu_identidad1_2: - s1_2 + y1_2 = 0
+ relu_identidad1_3: - s1_3 + y1_3 = 0
+ relu_identidad1_4: - s1_4 + y1_4 = 0
+ relu_identidad1_5: - s1_5 + y1_5 = 0
  relu_inf1_6: - s1_6 + y1_6 >= 0
  relu_no_neg1_6: y1_6 >= 0
- relu_sup_activa1_6: - s1_6 + y1_6 + 3.947805652215487 a1_6
-   <= 3.947805652215487
- relu_sup_inactiva1_6: y1_6 - 3.152810271785474 a1_6 <= 0
- relu_inf1_7: - s1_7 + y1_7 >= 0
- relu_no_neg1_7: y1_7 >= 0
- relu_sup_activa1_7: - s1_7 + y1_7 + 2.714565502456149 a1_7
-   <= 2.714565502456149
- relu_sup_inactiva1_7: y1_7 - 3.378848453275372 a1_7 <= 0
- relu_identidad1_8: - s1_8 + y1_8 = 0
- relu_inf1_9: - s1_9 + y1_9 >= 0
- relu_no_neg1_9: y1_9 >= 0
- relu_sup_activa1_9: - s1_9 + y1_9 + 0.5697700182370928 a1_9
-   <= 0.5697700182370928
- relu_sup_inactiva1_9: y1_9 - 7.398471960151199 a1_9 <= 0
+ relu_sup_activa1_6: - s1_6 + y1_6 + 3.094268958117481 a1_6
+   <= 3.094268958117481
+ relu_sup_inactiva1_6: y1_6 - 0.6024830231258749 a1_6 <= 0
+ relu_inf1_8: - s1_8 + y1_8 >= 0
+ relu_no_neg1_8: y1_8 >= 0
+ relu_sup_activa1_8: - s1_8 + y1_8 + 0.1386110449480285 a1_8
+   <= 0.1386110449480285
+ relu_sup_inactiva1_8: y1_8 - 3.243236713864758 a1_8 <= 0
+ relu_identidad1_9: - s1_9 + y1_9 = 0
  relu_inf1_10: - s1_10 + y1_10 >= 0
  relu_no_neg1_10: y1_10 >= 0
- relu_sup_activa1_10: - s1_10 + y1_10 + 1.237193469326746 a1_10
-   <= 1.237193469326746
- relu_sup_inactiva1_10: y1_10 - 6.602944830937984 a1_10 <= 0
+ relu_sup_activa1_10: - s1_10 + y1_10 + 4.110320357225574 a1_10
+   <= 4.110320357225574
+ relu_sup_inactiva1_10: y1_10 - 0.00495110546463007 a1_10 <= 0
  relu_inf1_11: - s1_11 + y1_11 >= 0
  relu_no_neg1_11: y1_11 >= 0
- relu_sup_activa1_11: - s1_11 + y1_11 + 1.778624906953897 a1_11
-   <= 1.778624906953897
- relu_sup_inactiva1_11: y1_11 - 4.617389373022588 a1_11 <= 0
+ relu_sup_activa1_11: - s1_11 + y1_11 + 1.688949803017057 a1_11
+   <= 1.688949803017057
+ relu_sup_inactiva1_11: y1_11 - 1.630666672740919 a1_11 <= 0
  relu_inf1_12: - s1_12 + y1_12 >= 0
  relu_no_neg1_12: y1_12 >= 0
- relu_sup_activa1_12: - s1_12 + y1_12 + 1.7339746193802 a1_12
-   <= 1.7339746193802
- relu_sup_inactiva1_12: y1_12 - 5.385704824842327 a1_12 <= 0
- relu_inf1_13: - s1_13 + y1_13 >= 0
- relu_no_neg1_13: y1_13 >= 0
- relu_sup_activa1_13: - s1_13 + y1_13 + 2.166300002109033 a1_13
-   <= 2.166300002109033
- relu_sup_inactiva1_13: y1_13 - 4.33848062145497 a1_13 <= 0
+ relu_sup_activa1_12: - s1_12 + y1_12 + 1.007059243607752 a1_12
+   <= 1.007059243607752
+ relu_sup_inactiva1_12: y1_12 - 2.809428749769249 a1_12 <= 0
+ relu_identidad1_13: - s1_13 + y1_13 = 0
  relu_inf1_14: - s1_14 + y1_14 >= 0
  relu_no_neg1_14: y1_14 >= 0
- relu_sup_activa1_14: - s1_14 + y1_14 + 1.575987271763188 a1_14
-   <= 1.575987271763188
- relu_sup_inactiva1_14: y1_14 - 6.264503407368865 a1_14 <= 0
- relu_identidad1_15: - s1_15 + y1_15 = 0
- relu_inf1_17: - s1_17 + y1_17 >= 0
- relu_no_neg1_17: y1_17 >= 0
- relu_sup_activa1_17: - s1_17 + y1_17 + 1.247826257783958 a1_17
-   <= 1.247826257783958
- relu_sup_inactiva1_17: y1_17 - 5.323132023912136 a1_17 <= 0
+ relu_sup_activa1_14: - s1_14 + y1_14 + 2.497652234565694 a1_14
+   <= 2.497652234565694
+ relu_sup_inactiva1_14: y1_14 - 1.53221120932267 a1_14 <= 0
+ relu_identidad1_17: - s1_17 + y1_17 = 0
  relu_inf1_18: - s1_18 + y1_18 >= 0
  relu_no_neg1_18: y1_18 >= 0
- relu_sup_activa1_18: - s1_18 + y1_18 + 5.411512248003358 a1_18
-   <= 5.411512248003358
- relu_sup_inactiva1_18: y1_18 - 3.312025882309645 a1_18 <= 0
+ relu_sup_activa1_18: - s1_18 + y1_18 + 4.44526705564139 a1_18
+   <= 4.44526705564139
+ relu_sup_inactiva1_18: y1_18 - 0.1176445456742936 a1_18 <= 0
  relu_inf1_20: - s1_20 + y1_20 >= 0
  relu_no_neg1_20: y1_20 >= 0
- relu_sup_activa1_20: - s1_20 + y1_20 + 7.080370751633643 a1_20
-   <= 7.080370751633643
- relu_sup_inactiva1_20: y1_20 - 0.8333176086110292 a1_20 <= 0
+ relu_sup_activa1_20: - s1_20 + y1_20 + 2.714470004075539 a1_20
+   <= 2.714470004075539
+ relu_sup_inactiva1_20: y1_20 - 1.533387286146477 a1_20 <= 0
  relu_inf1_21: - s1_21 + y1_21 >= 0
  relu_no_neg1_21: y1_21 >= 0
- relu_sup_activa1_21: - s1_21 + y1_21 + 1.092114891201435 a1_21
-   <= 1.092114891201435
- relu_sup_inactiva1_21: y1_21 - 5.449601488048602 a1_21 <= 0
- relu_inf1_22: - s1_22 + y1_22 >= 0
- relu_no_neg1_22: y1_22 >= 0
- relu_sup_activa1_22: - s1_22 + y1_22 + 2.967265885563592 a1_22
-   <= 2.967265885563592
- relu_sup_inactiva1_22: y1_22 - 3.86085162349653 a1_22 <= 0
- relu_inf1_23: - s1_23 + y1_23 >= 0
- relu_no_neg1_23: y1_23 >= 0
- relu_sup_activa1_23: - s1_23 + y1_23 + 3.769580728154082 a1_23
-   <= 3.769580728154082
- relu_sup_inactiva1_23: y1_23 - 6.234242770248631 a1_23 <= 0
+ relu_sup_activa1_21: - s1_21 + y1_21 + 0.4883717347500731 a1_21
+   <= 0.4883717347500731
+ relu_sup_inactiva1_21: y1_21 - 2.902496026009845 a1_21 <= 0
  relu_inf1_24: - s1_24 + y1_24 >= 0
  relu_no_neg1_24: y1_24 >= 0
- relu_sup_activa1_24: - s1_24 + y1_24 + 4.927509879931796 a1_24
-   <= 4.927509879931796
- relu_sup_inactiva1_24: y1_24 - 3.232131551484228 a1_24 <= 0
- relu_inf1_25: - s1_25 + y1_25 >= 0
- relu_no_neg1_25: y1_25 >= 0
- relu_sup_activa1_25: - s1_25 + y1_25 + 0.7329701434700144 a1_25
-   <= 0.7329701434700144
- relu_sup_inactiva1_25: y1_25 - 6.805226600683936 a1_25 <= 0
- relu_inf1_26: - s1_26 + y1_26 >= 0
- relu_no_neg1_26: y1_26 >= 0
- relu_sup_activa1_26: - s1_26 + y1_26 + 3.089411449215859 a1_26
-   <= 3.089411449215859
- relu_sup_inactiva1_26: y1_26 - 4.482667361202519 a1_26 <= 0
- relu_identidad1_27: - s1_27 + y1_27 = 0
+ relu_sup_activa1_24: - s1_24 + y1_24 + 2.554659710821931 a1_24
+   <= 2.554659710821931
+ relu_sup_inactiva1_24: y1_24 - 1.643801450158166 a1_24 <= 0
+ relu_identidad1_25: - s1_25 + y1_25 = 0
+ relu_inf1_27: - s1_27 + y1_27 >= 0
+ relu_no_neg1_27: y1_27 >= 0
+ relu_sup_activa1_27: - s1_27 + y1_27 + 0.6988649576117512 a1_27
+   <= 0.6988649576117512
+ relu_sup_inactiva1_27: y1_27 - 2.670215304722834 a1_27 <= 0
  relu_inf1_28: - s1_28 + y1_28 >= 0
  relu_no_neg1_28: y1_28 >= 0
- relu_sup_activa1_28: - s1_28 + y1_28 + 0.2941078489600777 a1_28
-   <= 0.2941078489600777
- relu_sup_inactiva1_28: y1_28 - 7.540239605776253 a1_28 <= 0
+ relu_sup_activa1_28: - s1_28 + y1_28 + 3.311557669137646 a1_28
+   <= 3.311557669137646
+ relu_sup_inactiva1_28: y1_28 - 0.8254617741806509 a1_28 <= 0
  relu_inf1_29: - s1_29 + y1_29 >= 0
  relu_no_neg1_29: y1_29 >= 0
- relu_sup_activa1_29: - s1_29 + y1_29 + 1.367534508062901 a1_29
-   <= 1.367534508062901
- relu_sup_inactiva1_29: y1_29 - 5.794646073660028 a1_29 <= 0
+ relu_sup_activa1_29: - s1_29 + y1_29 + 0.5783697771736938 a1_29
+   <= 0.5783697771736938
+ relu_sup_inactiva1_29: y1_29 - 3.211723923737465 a1_29 <= 0
  relu_inf1_30: - s1_30 + y1_30 >= 0
  relu_no_neg1_30: y1_30 >= 0
- relu_sup_activa1_30: - s1_30 + y1_30 + 0.7958616619256533 a1_30
-   <= 0.7958616619256533
- relu_sup_inactiva1_30: y1_30 - 6.378612054171911 a1_30 <= 0
- relu_inf1_31: - s1_31 + y1_31 >= 0
- relu_no_neg1_31: y1_31 >= 0
- relu_sup_activa1_31: - s1_31 + y1_31 + 0.7028020091519522 a1_31
-   <= 0.7028020091519522
- relu_sup_inactiva1_31: y1_31 - 7.545233323431829 a1_31 <= 0
- relu_identidad1_32: - s1_32 + y1_32 = 0
+ relu_sup_activa1_30: - s1_30 + y1_30 + 2.731480515278525 a1_30
+   <= 2.731480515278525
+ relu_sup_inactiva1_30: y1_30 - 1.039616557876066 a1_30 <= 0
+ relu_inf1_32: - s1_32 + y1_32 >= 0
+ relu_no_neg1_32: y1_32 >= 0
+ relu_sup_activa1_32: - s1_32 + y1_32 + 1.267035939735017 a1_32
+   <= 1.267035939735017
+ relu_sup_inactiva1_32: y1_32 - 1.861875837608397 a1_32 <= 0
  relu_inf1_33: - s1_33 + y1_33 >= 0
  relu_no_neg1_33: y1_33 >= 0
- relu_sup_activa1_33: - s1_33 + y1_33 + 4.570380712339898 a1_33
-   <= 4.570380712339898
- relu_sup_inactiva1_33: y1_33 - 3.660527190652182 a1_33 <= 0
+ relu_sup_activa1_33: - s1_33 + y1_33 + 4.265350668385472 a1_33
+   <= 4.265350668385472
+ relu_sup_inactiva1_33: y1_33 - 0.0569710395001852 a1_33 <= 0
  relu_inf1_34: - s1_34 + y1_34 >= 0
  relu_no_neg1_34: y1_34 >= 0
- relu_sup_activa1_34: - s1_34 + y1_34 + 3.004064529828803 a1_34
-   <= 3.004064529828803
- relu_sup_inactiva1_34: y1_34 - 3.9250995838897 a1_34 <= 0
- relu_inf1_35: - s1_35 + y1_35 >= 0
- relu_no_neg1_35: y1_35 >= 0
- relu_sup_activa1_35: - s1_35 + y1_35 + 3.887347810178793 a1_35
-   <= 3.887347810178793
- relu_sup_inactiva1_35: y1_35 - 2.667337125460493 a1_35 <= 0
- relu_identidad1_36: - s1_36 + y1_36 = 0
- relu_inf1_37: - s1_37 + y1_37 >= 0
- relu_no_neg1_37: y1_37 >= 0
- relu_sup_activa1_37: - s1_37 + y1_37 + 2.39456965793488 a1_37
-   <= 2.39456965793488
- relu_sup_inactiva1_37: y1_37 - 4.631337844899891 a1_37 <= 0
- relu_inf1_38: - s1_38 + y1_38 >= 0
- relu_no_neg1_38: y1_38 >= 0
- relu_sup_activa1_38: - s1_38 + y1_38 + 0.1624217166885753 a1_38
-   <= 0.1624217166885753
- relu_sup_inactiva1_38: y1_38 - 7.581298546536718 a1_38 <= 0
+ relu_sup_activa1_34: - s1_34 + y1_34 + 3.009052944577599 a1_34
+   <= 3.009052944577599
+ relu_sup_inactiva1_34: y1_34 - 0.5923184677210021 a1_34 <= 0
+ relu_inf1_36: - s1_36 + y1_36 >= 0
+ relu_no_neg1_36: y1_36 >= 0
+ relu_sup_activa1_36: - s1_36 + y1_36 + 4.302795762110237 a1_36
+   <= 4.302795762110237
+ relu_sup_inactiva1_36: y1_36 - 0.4423334642579508 a1_36 <= 0
+ relu_identidad1_37: - s1_37 + y1_37 = 0
  relu_inf1_39: - s1_39 + y1_39 >= 0
  relu_no_neg1_39: y1_39 >= 0
- relu_sup_activa1_39: - s1_39 + y1_39 + 2.203688320573804 a1_39
-   <= 2.203688320573804
- relu_sup_inactiva1_39: y1_39 - 4.731288078004597 a1_39 <= 0
+ relu_sup_activa1_39: - s1_39 + y1_39 + 0.4227214599142517 a1_39
+   <= 0.4227214599142517
+ relu_sup_inactiva1_39: y1_39 - 3.099280790391747 a1_39 <= 0
  relu_inf1_40: - s1_40 + y1_40 >= 0
  relu_no_neg1_40: y1_40 >= 0
- relu_sup_activa1_40: - s1_40 + y1_40 + 0.8480669428653247 a1_40
-   <= 0.8480669428653247
- relu_sup_inactiva1_40: y1_40 - 6.016990431957126 a1_40 <= 0
- relu_inf1_41: - s1_41 + y1_41 >= 0
- relu_no_neg1_41: y1_41 >= 0
- relu_sup_activa1_41: - s1_41 + y1_41 + 1.091005174489893 a1_41
-   <= 1.091005174489893
- relu_sup_inactiva1_41: y1_41 - 5.250234239934813 a1_41 <= 0
- relu_inf1_42: - s1_42 + y1_42 >= 0
- relu_no_neg1_42: y1_42 >= 0
- relu_sup_activa1_42: - s1_42 + y1_42 + 0.855601904837421 a1_42
-   <= 0.855601904837421
- relu_sup_inactiva1_42: y1_42 - 6.488349003272334 a1_42 <= 0
- relu_inf1_43: - s1_43 + y1_43 >= 0
- relu_no_neg1_43: y1_43 >= 0
- relu_sup_activa1_43: - s1_43 + y1_43 + 2.721037057807663 a1_43
-   <= 2.721037057807663
- relu_sup_inactiva1_43: y1_43 - 4.918857919345798 a1_43 <= 0
+ relu_sup_activa1_40: - s1_40 + y1_40 + 1.116642443866972 a1_40
+   <= 1.116642443866972
+ relu_sup_inactiva1_40: y1_40 - 2.486523237539986 a1_40 <= 0
+ relu_identidad1_41: - s1_41 + y1_41 = 0
  relu_inf1_44: - s1_44 + y1_44 >= 0
  relu_no_neg1_44: y1_44 >= 0
- relu_sup_activa1_44: - s1_44 + y1_44 + 0.629217 a1_44 <= 0.629217
- relu_sup_inactiva1_44: y1_44 - 5.841010686385213 a1_44 <= 0
+ relu_sup_activa1_44: - s1_44 + y1_44 + 1.290741980277319 a1_44
+   <= 1.290741980277319
+ relu_sup_inactiva1_44: y1_44 - 2.117484134361217 a1_44 <= 0
  relu_inf1_45: - s1_45 + y1_45 >= 0
  relu_no_neg1_45: y1_45 >= 0
- relu_sup_activa1_45: - s1_45 + y1_45 + 0.2304773130538758 a1_45
-   <= 0.2304773130538758
- relu_sup_inactiva1_45: y1_45 - 5.749310572949723 a1_45 <= 0
- relu_inf1_46: - s1_46 + y1_46 >= 0
- relu_no_neg1_46: y1_46 >= 0
- relu_sup_activa1_46: - s1_46 + y1_46 + 2.480738498410809 a1_46
-   <= 2.480738498410809
- relu_sup_inactiva1_46: y1_46 - 4.393299931175216 a1_46 <= 0
- relu_identidad1_47: - s1_47 + y1_47 = 0
+ relu_sup_activa1_45: - s1_45 + y1_45 + 1.347412548008372 a1_45
+   <= 1.347412548008372
+ relu_sup_inactiva1_45: y1_45 - 1.718280484164201 a1_45 <= 0
+ relu_inf1_47: - s1_47 + y1_47 >= 0
+ relu_no_neg1_47: y1_47 >= 0
+ relu_sup_activa1_47: - s1_47 + y1_47 + 2.456389208235827 a1_47
+   <= 2.456389208235827
+ relu_sup_inactiva1_47: y1_47 - 0.5388892102859333 a1_47 <= 0
  relu_inf1_48: - s1_48 + y1_48 >= 0
  relu_no_neg1_48: y1_48 >= 0
- relu_sup_activa1_48: - s1_48 + y1_48 + 4.266025033154288 a1_48
-   <= 4.266025033154288
- relu_sup_inactiva1_48: y1_48 - 3.944439273144219 a1_48 <= 0
+ relu_sup_activa1_48: - s1_48 + y1_48 + 4.173022455675603 a1_48
+   <= 4.173022455675603
+ relu_sup_inactiva1_48: y1_48 - 0.1790862202392693 a1_48 <= 0
  relu_inf1_49: - s1_49 + y1_49 >= 0
  relu_no_neg1_49: y1_49 >= 0
- relu_sup_activa1_49: - s1_49 + y1_49 + 4.424037454696768 a1_49
-   <= 4.424037454696768
- relu_sup_inactiva1_49: y1_49 - 4.122251826961245 a1_49 <= 0
+ relu_sup_activa1_49: - s1_49 + y1_49 + 2.670029411944418 a1_49
+   <= 2.670029411944418
+ relu_sup_inactiva1_49: y1_49 - 1.666919479539363 a1_49 <= 0
  relu_inf1_50: - s1_50 + y1_50 >= 0
  relu_no_neg1_50: y1_50 >= 0
- relu_sup_activa1_50: - s1_50 + y1_50 + 2.666753812194755 a1_50
-   <= 2.666753812194755
- relu_sup_inactiva1_50: y1_50 - 3.825703185579451 a1_50 <= 0
- relu_inf1_51: - s1_51 + y1_51 >= 0
- relu_no_neg1_51: y1_51 >= 0
- relu_sup_activa1_51: - s1_51 + y1_51 + 7.025052745771181 a1_51
-   <= 7.025052745771181
- relu_sup_inactiva1_51: y1_51 - 1.40930445686637 a1_51 <= 0
+ relu_sup_activa1_50: - s1_50 + y1_50 + 2.96647917242845 a1_50
+   <= 2.96647917242845
+ relu_sup_inactiva1_50: y1_50 - 0.3750192040450893 a1_50 <= 0
  relu_inf1_52: - s1_52 + y1_52 >= 0
  relu_no_neg1_52: y1_52 >= 0
- relu_sup_activa1_52: - s1_52 + y1_52 + 3.153731057645631 a1_52
-   <= 3.153731057645631
- relu_sup_inactiva1_52: y1_52 - 4.148952598516429 a1_52 <= 0
- relu_inf1_53: - s1_53 + y1_53 >= 0
- relu_no_neg1_53: y1_53 >= 0
- relu_sup_activa1_53: - s1_53 + y1_53 + 0.9724404688970294 a1_53
-   <= 0.9724404688970294
- relu_sup_inactiva1_53: y1_53 - 5.895039742304522 a1_53 <= 0
- relu_inf1_54: - s1_54 + y1_54 >= 0
- relu_no_neg1_54: y1_54 >= 0
- relu_sup_activa1_54: - s1_54 + y1_54 + 2.130287653354792 a1_54
-   <= 2.130287653354792
- relu_sup_inactiva1_54: y1_54 - 5.139539164818538 a1_54 <= 0
+ relu_sup_activa1_52: - s1_52 + y1_52 + 1.648867281921259 a1_52
+   <= 1.648867281921259
+ relu_sup_inactiva1_52: y1_52 - 2.201792638101754 a1_52 <= 0
+ relu_identidad1_53: - s1_53 + y1_53 = 0
+ relu_identidad1_54: - s1_54 + y1_54 = 0
  relu_inf1_55: - s1_55 + y1_55 >= 0
  relu_no_neg1_55: y1_55 >= 0
- relu_sup_activa1_55: - s1_55 + y1_55 + 1.848858469230528 a1_55
-   <= 1.848858469230528
- relu_sup_inactiva1_55: y1_55 - 5.850085565495949 a1_55 <= 0
- relu_identidad1_56: - s1_56 + y1_56 = 0
+ relu_sup_activa1_55: - s1_55 + y1_55 + 0.743620105546368 a1_55
+   <= 0.743620105546368
+ relu_sup_inactiva1_55: y1_55 - 3.301274013204969 a1_55 <= 0
+ relu_inf1_56: - s1_56 + y1_56 >= 0
+ relu_no_neg1_56: y1_56 >= 0
+ relu_sup_activa1_56: - s1_56 + y1_56 + 0.4201437385313387 a1_56
+   <= 0.4201437385313387
+ relu_sup_inactiva1_56: y1_56 - 3.154071459761395 a1_56 <= 0
  relu_inf1_57: - s1_57 + y1_57 >= 0
  relu_no_neg1_57: y1_57 >= 0
- relu_sup_activa1_57: - s1_57 + y1_57 + 3.19513405476522 a1_57
-   <= 3.19513405476522
- relu_sup_inactiva1_57: y1_57 - 3.86200872057979 a1_57 <= 0
+ relu_sup_activa1_57: - s1_57 + y1_57 + 3.23995955232764 a1_57
+   <= 3.23995955232764
+ relu_sup_inactiva1_57: y1_57 - 0.4471844680155641 a1_57 <= 0
  relu_inf1_59: - s1_59 + y1_59 >= 0
  relu_no_neg1_59: y1_59 >= 0
- relu_sup_activa1_59: - s1_59 + y1_59 + 3.62170011502979 a1_59
-   <= 3.62170011502979
- relu_sup_inactiva1_59: y1_59 - 3.366983856843856 a1_59 <= 0
+ relu_sup_activa1_59: - s1_59 + y1_59 + 2.494007894983145 a1_59
+   <= 2.494007894983145
+ relu_sup_inactiva1_59: y1_59 - 1.147468493529054 a1_59 <= 0
  relu_inf1_60: - s1_60 + y1_60 >= 0
  relu_no_neg1_60: y1_60 >= 0
- relu_sup_activa1_60: - s1_60 + y1_60 + 0.7215960262096308 a1_60
-   <= 0.7215960262096308
- relu_sup_inactiva1_60: y1_60 - 6.592911485286402 a1_60 <= 0
- relu_inf1_61: - s1_61 + y1_61 >= 0
- relu_no_neg1_61: y1_61 >= 0
- relu_sup_activa1_61: - s1_61 + y1_61 + 7.518392858639587 a1_61
-   <= 7.518392858639587
- relu_sup_inactiva1_61: y1_61 - 0.0443335336644113 a1_61 <= 0
- relu_inf1_62: - s1_62 + y1_62 >= 0
- relu_no_neg1_62: y1_62 >= 0
- relu_sup_activa1_62: - s1_62 + y1_62 + 0.5456530651874392 a1_62
-   <= 0.5456530651874392
- relu_sup_inactiva1_62: y1_62 - 6.242643227918838 a1_62 <= 0
+ relu_sup_activa1_60: - s1_60 + y1_60 + 0.5258822056513015 a1_60
+   <= 0.5258822056513015
+ relu_sup_inactiva1_60: y1_60 - 3.334918743495958 a1_60 <= 0
+ relu_identidad1_62: - s1_62 + y1_62 = 0
  relu_inf1_63: - s1_63 + y1_63 >= 0
  relu_no_neg1_63: y1_63 >= 0
- relu_sup_activa1_63: - s1_63 + y1_63 + 2.328379014710364 a1_63
-   <= 2.328379014710364
- relu_sup_inactiva1_63: y1_63 - 4.457641089981976 a1_63 <= 0
+ relu_sup_activa1_63: - s1_63 + y1_63 + 1.383308280391086 a1_63
+   <= 1.383308280391086
+ relu_sup_inactiva1_63: y1_63 - 2.159627572525829 a1_63 <= 0
  relu_inf2_0: - s2_0 + y2_0 >= 0
  relu_no_neg2_0: y2_0 >= 0
- relu_sup_activa2_0: - s2_0 + y2_0 + 13.34040383904419 a2_0
-   <= 13.34040383904419
- relu_sup_inactiva2_0: y2_0 - 25.1294253069166 a2_0 <= 0
+ relu_sup_activa2_0: - s2_0 + y2_0 + 1.772069403105123 a2_0
+   <= 1.772069403105123
+ relu_sup_inactiva2_0: y2_0 - 11.29247686032507 a2_0 <= 0
  relu_inf2_1: - s2_1 + y2_1 >= 0
  relu_no_neg2_1: y2_1 >= 0
- relu_sup_activa2_1: - s2_1 + y2_1 + 12.13819562969097 a2_1
-   <= 12.13819562969097
- relu_sup_inactiva2_1: y2_1 - 24.65851606183109 a2_1 <= 0
- relu_inf2_2: - s2_2 + y2_2 >= 0
- relu_no_neg2_2: y2_2 >= 0
- relu_sup_activa2_2: - s2_2 + y2_2 + 16.19896892253377 a2_2
-   <= 16.19896892253377
- relu_sup_inactiva2_2: y2_2 - 4.17609121317931 a2_2 <= 0
- relu_inf2_3: - s2_3 + y2_3 >= 0
- relu_no_neg2_3: y2_3 >= 0
- relu_sup_activa2_3: - s2_3 + y2_3 + 14.08589389011588 a2_3
-   <= 14.08589389011588
- relu_sup_inactiva2_3: y2_3 - 5.211735074913306 a2_3 <= 0
+ relu_sup_activa2_1: - s2_1 + y2_1 + 2.368285721020937 a2_1
+   <= 2.368285721020937
+ relu_sup_inactiva2_1: y2_1 - 9.680665382752716 a2_1 <= 0
  relu_inf2_4: - s2_4 + y2_4 >= 0
  relu_no_neg2_4: y2_4 >= 0
- relu_sup_activa2_4: - s2_4 + y2_4 + 18.47182864716958 a2_4
-   <= 18.47182864716958
- relu_sup_inactiva2_4: y2_4 - 21.46528070419397 a2_4 <= 0
+ relu_sup_activa2_4: - s2_4 + y2_4 + 9.731537211602886 a2_4
+   <= 9.731537211602886
+ relu_sup_inactiva2_4: y2_4 - 4.53207884349494 a2_4 <= 0
  relu_inf2_5: - s2_5 + y2_5 >= 0
  relu_no_neg2_5: y2_5 >= 0
- relu_sup_activa2_5: - s2_5 + y2_5 + 18.53848734052048 a2_5
-   <= 18.53848734052048
- relu_sup_inactiva2_5: y2_5 - 24.18162155174294 a2_5 <= 0
+ relu_sup_activa2_5: - s2_5 + y2_5 + 6.788324755962365 a2_5
+   <= 6.788324755962365
+ relu_sup_inactiva2_5: y2_5 - 8.267947061444602 a2_5 <= 0
  relu_inf2_6: - s2_6 + y2_6 >= 0
  relu_no_neg2_6: y2_6 >= 0
- relu_sup_activa2_6: - s2_6 + y2_6 + 14.74459778739217 a2_6
-   <= 14.74459778739217
- relu_sup_inactiva2_6: y2_6 - 23.80194284142751 a2_6 <= 0
+ relu_sup_activa2_6: - s2_6 + y2_6 + 3.338692132563978 a2_6
+   <= 3.338692132563978
+ relu_sup_inactiva2_6: y2_6 - 8.16005482989342 a2_6 <= 0
  relu_inf2_7: - s2_7 + y2_7 >= 0
  relu_no_neg2_7: y2_7 >= 0
- relu_sup_activa2_7: - s2_7 + y2_7 + 12.34209326048396 a2_7
-   <= 12.34209326048396
- relu_sup_inactiva2_7: y2_7 - 19.66271834737137 a2_7 <= 0
+ relu_sup_activa2_7: - s2_7 + y2_7 + 0.2445040887323118 a2_7
+   <= 0.2445040887323118
+ relu_sup_inactiva2_7: y2_7 - 11.62552295525642 a2_7 <= 0
  relu_inf2_8: - s2_8 + y2_8 >= 0
  relu_no_neg2_8: y2_8 >= 0
- relu_sup_activa2_8: - s2_8 + y2_8 + 16.87193727036019 a2_8
-   <= 16.87193727036019
- relu_sup_inactiva2_8: y2_8 - 21.58749796559547 a2_8 <= 0
+ relu_sup_activa2_8: - s2_8 + y2_8 + 9.618652073448102 a2_8
+   <= 9.618652073448102
+ relu_sup_inactiva2_8: y2_8 - 3.888114198248826 a2_8 <= 0
  relu_inf2_9: - s2_9 + y2_9 >= 0
  relu_no_neg2_9: y2_9 >= 0
- relu_sup_activa2_9: - s2_9 + y2_9 + 13.03834804967202 a2_9
-   <= 13.03834804967202
- relu_sup_inactiva2_9: y2_9 - 22.9723851237708 a2_9 <= 0
+ relu_sup_activa2_9: - s2_9 + y2_9 + 1.687697052192296 a2_9
+   <= 1.687697052192296
+ relu_sup_inactiva2_9: y2_9 - 11.62138806671657 a2_9 <= 0
  relu_inf2_10: - s2_10 + y2_10 >= 0
  relu_no_neg2_10: y2_10 >= 0
- relu_sup_activa2_10: - s2_10 + y2_10 + 12.17363928974083 a2_10
-   <= 12.17363928974083
- relu_sup_inactiva2_10: y2_10 - 28.2340943713442 a2_10 <= 0
+ relu_sup_activa2_10: - s2_10 + y2_10 + 6.258666699008275 a2_10
+   <= 6.258666699008275
+ relu_sup_inactiva2_10: y2_10 - 8.194331365013102 a2_10 <= 0
  relu_inf2_11: - s2_11 + y2_11 >= 0
  relu_no_neg2_11: y2_11 >= 0
- relu_sup_activa2_11: - s2_11 + y2_11 + 13.43198941634713 a2_11
-   <= 13.43198941634713
- relu_sup_inactiva2_11: y2_11 - 20.31031532389492 a2_11 <= 0
+ relu_sup_activa2_11: - s2_11 + y2_11 + 2.723150124934579 a2_11
+   <= 2.723150124934579
+ relu_sup_inactiva2_11: y2_11 - 8.137378783723879 a2_11 <= 0
  relu_inf2_12: - s2_12 + y2_12 >= 0
  relu_no_neg2_12: y2_12 >= 0
- relu_sup_activa2_12: - s2_12 + y2_12 + 17.13468130909114 a2_12
-   <= 17.13468130909114
- relu_sup_inactiva2_12: y2_12 - 20.19325486316682 a2_12 <= 0
+ relu_sup_activa2_12: - s2_12 + y2_12 + 7.768904106511749 a2_12
+   <= 7.768904106511749
+ relu_sup_inactiva2_12: y2_12 - 4.657219727970021 a2_12 <= 0
  relu_inf2_13: - s2_13 + y2_13 >= 0
  relu_no_neg2_13: y2_13 >= 0
- relu_sup_activa2_13: - s2_13 + y2_13 + 12.27469118516819 a2_13
-   <= 12.27469118516819
- relu_sup_inactiva2_13: y2_13 - 26.64929650885735 a2_13 <= 0
+ relu_sup_activa2_13: - s2_13 + y2_13 + 5.865400313767546 a2_13
+   <= 5.865400313767546
+ relu_sup_inactiva2_13: y2_13 - 8.290544541348819 a2_13 <= 0
  relu_inf2_14: - s2_14 + y2_14 >= 0
  relu_no_neg2_14: y2_14 >= 0
- relu_sup_activa2_14: - s2_14 + y2_14 + 10.85039185567788 a2_14
-   <= 10.85039185567788
- relu_sup_inactiva2_14: y2_14 - 23.94225446602536 a2_14 <= 0
+ relu_sup_activa2_14: - s2_14 + y2_14 + 0.4442330789624505 a2_14
+   <= 0.4442330789624505
+ relu_sup_inactiva2_14: y2_14 - 10.79813796317165 a2_14 <= 0
  relu_inf2_15: - s2_15 + y2_15 >= 0
  relu_no_neg2_15: y2_15 >= 0
- relu_sup_activa2_15: - s2_15 + y2_15 + 25.03109664684617 a2_15
-   <= 25.03109664684617
- relu_sup_inactiva2_15: y2_15 - 16.38144548176055 a2_15 <= 0
- relu_inf2_16: - s2_16 + y2_16 >= 0
- relu_no_neg2_16: y2_16 >= 0
- relu_sup_activa2_16: - s2_16 + y2_16 + 29.93300933256136 a2_16
-   <= 29.93300933256136
- relu_sup_inactiva2_16: y2_16 - 19.6121126178446 a2_16 <= 0
+ relu_sup_activa2_15: - s2_15 + y2_15 + 3.994523152017951 a2_15
+   <= 3.994523152017951
+ relu_sup_inactiva2_15: y2_15 - 10.08401831303437 a2_15 <= 0
  relu_inf2_17: - s2_17 + y2_17 >= 0
  relu_no_neg2_17: y2_17 >= 0
- relu_sup_activa2_17: - s2_17 + y2_17 + 15.45545703844651 a2_17
-   <= 15.45545703844651
- relu_sup_inactiva2_17: y2_17 - 22.72294695583097 a2_17 <= 0
+ relu_sup_activa2_17: - s2_17 + y2_17 + 7.981078047195939 a2_17
+   <= 7.981078047195939
+ relu_sup_inactiva2_17: y2_17 - 7.071583137887106 a2_17 <= 0
  relu_inf2_18: - s2_18 + y2_18 >= 0
  relu_no_neg2_18: y2_18 >= 0
- relu_sup_activa2_18: - s2_18 + y2_18 + 17.73749424698068 a2_18
-   <= 17.73749424698068
- relu_sup_inactiva2_18: y2_18 - 20.39976390139327 a2_18 <= 0
+ relu_sup_activa2_18: - s2_18 + y2_18 + 5.419254919185493 a2_18
+   <= 5.419254919185493
+ relu_sup_inactiva2_18: y2_18 - 9.242702232817404 a2_18 <= 0
  relu_inf2_19: - s2_19 + y2_19 >= 0
  relu_no_neg2_19: y2_19 >= 0
- relu_sup_activa2_19: - s2_19 + y2_19 + 13.52672374024816 a2_19
-   <= 13.52672374024816
- relu_sup_inactiva2_19: y2_19 - 18.91782042113521 a2_19 <= 0
+ relu_sup_activa2_19: - s2_19 + y2_19 + 4.110533389039688 a2_19
+   <= 4.110533389039688
+ relu_sup_inactiva2_19: y2_19 - 6.968643198053115 a2_19 <= 0
  relu_inf2_20: - s2_20 + y2_20 >= 0
  relu_no_neg2_20: y2_20 >= 0
- relu_sup_activa2_20: - s2_20 + y2_20 + 17.85724597916382 a2_20
-   <= 17.85724597916382
- relu_sup_inactiva2_20: y2_20 - 11.91504365767377 a2_20 <= 0
+ relu_sup_activa2_20: - s2_20 + y2_20 + 4.363081559975579 a2_20
+   <= 4.363081559975579
+ relu_sup_inactiva2_20: y2_20 - 6.216537582576956 a2_20 <= 0
  relu_inf2_21: - s2_21 + y2_21 >= 0
  relu_no_neg2_21: y2_21 >= 0
- relu_sup_activa2_21: - s2_21 + y2_21 + 16.98319843615357 a2_21
-   <= 16.98319843615357
- relu_sup_inactiva2_21: y2_21 - 20.32532498910454 a2_21 <= 0
+ relu_sup_activa2_21: - s2_21 + y2_21 + 4.037940168849689 a2_21
+   <= 4.037940168849689
+ relu_sup_inactiva2_21: y2_21 - 9.200993489538085 a2_21 <= 0
  relu_inf2_22: - s2_22 + y2_22 >= 0
  relu_no_neg2_22: y2_22 >= 0
- relu_sup_activa2_22: - s2_22 + y2_22 + 19.39515800563879 a2_22
-   <= 19.39515800563879
- relu_sup_inactiva2_22: y2_22 - 22.63276806532486 a2_22 <= 0
+ relu_sup_activa2_22: - s2_22 + y2_22 + 7.421052269779703 a2_22
+   <= 7.421052269779703
+ relu_sup_inactiva2_22: y2_22 - 8.319027197061994 a2_22 <= 0
  relu_inf2_23: - s2_23 + y2_23 >= 0
  relu_no_neg2_23: y2_23 >= 0
- relu_sup_activa2_23: - s2_23 + y2_23 + 20.59368964774366 a2_23
-   <= 20.59368964774366
- relu_sup_inactiva2_23: y2_23 - 17.37303558292964 a2_23 <= 0
+ relu_sup_activa2_23: - s2_23 + y2_23 + 7.353512071244521 a2_23
+   <= 7.353512071244521
+ relu_sup_inactiva2_23: y2_23 - 4.132230155007829 a2_23 <= 0
  relu_inf2_24: - s2_24 + y2_24 >= 0
  relu_no_neg2_24: y2_24 >= 0
- relu_sup_activa2_24: - s2_24 + y2_24 + 14.50932101628202 a2_24
-   <= 14.50932101628202
- relu_sup_inactiva2_24: y2_24 - 18.10309055792798 a2_24 <= 0
+ relu_sup_activa2_24: - s2_24 + y2_24 + 5.018627202990979 a2_24
+   <= 5.018627202990979
+ relu_sup_inactiva2_24: y2_24 - 5.402940513667845 a2_24 <= 0
  relu_inf2_25: - s2_25 + y2_25 >= 0
  relu_no_neg2_25: y2_25 >= 0
- relu_sup_activa2_25: - s2_25 + y2_25 + 15.65485016273795 a2_25
-   <= 15.65485016273795
- relu_sup_inactiva2_25: y2_25 - 22.27913216349043 a2_25 <= 0
+ relu_sup_activa2_25: - s2_25 + y2_25 + 7.498248677045288 a2_25
+   <= 7.498248677045288
+ relu_sup_inactiva2_25: y2_25 - 4.518477524574943 a2_25 <= 0
  relu_inf2_26: - s2_26 + y2_26 >= 0
  relu_no_neg2_26: y2_26 >= 0
- relu_sup_activa2_26: - s2_26 + y2_26 + 19.65981732609523 a2_26
-   <= 19.65981732609523
- relu_sup_inactiva2_26: y2_26 - 14.22713618470078 a2_26 <= 0
- relu_inf2_27: - s2_27 + y2_27 >= 0
- relu_no_neg2_27: y2_27 >= 0
- relu_sup_activa2_27: - s2_27 + y2_27 + 13.02715632425754 a2_27
-   <= 13.02715632425754
- relu_sup_inactiva2_27: y2_27 - 3.39259523052287 a2_27 <= 0
+ relu_sup_activa2_26: - s2_26 + y2_26 + 9.860186678895928 a2_26
+   <= 9.860186678895928
+ relu_sup_inactiva2_26: y2_26 - 1.993720279803814 a2_26 <= 0
  relu_inf2_28: - s2_28 + y2_28 >= 0
  relu_no_neg2_28: y2_28 >= 0
- relu_sup_activa2_28: - s2_28 + y2_28 + 16.06280738923674 a2_28
-   <= 16.06280738923674
- relu_sup_inactiva2_28: y2_28 - 29.70507114419462 a2_28 <= 0
+ relu_sup_activa2_28: - s2_28 + y2_28 + 5.192672019586649 a2_28
+   <= 5.192672019586649
+ relu_sup_inactiva2_28: y2_28 - 8.160001899021463 a2_28 <= 0
  relu_inf2_29: - s2_29 + y2_29 >= 0
  relu_no_neg2_29: y2_29 >= 0
- relu_sup_activa2_29: - s2_29 + y2_29 + 12.74423489103068 a2_29
-   <= 12.74423489103068
- relu_sup_inactiva2_29: y2_29 - 24.51332316181806 a2_29 <= 0
+ relu_sup_activa2_29: - s2_29 + y2_29 + 0.5722390867245526 a2_29
+   <= 0.5722390867245526
+ relu_sup_inactiva2_29: y2_29 - 13.15005308190726 a2_29 <= 0
  relu_inf2_30: - s2_30 + y2_30 >= 0
  relu_no_neg2_30: y2_30 >= 0
- relu_sup_activa2_30: - s2_30 + y2_30 + 17.32017155321574 a2_30
-   <= 17.32017155321574
- relu_sup_inactiva2_30: y2_30 - 23.82730882381642 a2_30 <= 0
+ relu_sup_activa2_30: - s2_30 + y2_30 + 3.179543835357666 a2_30
+   <= 3.179543835357666
+ relu_sup_inactiva2_30: y2_30 - 11.21656390373432 a2_30 <= 0
  relu_inf2_31: - s2_31 + y2_31 >= 0
  relu_no_neg2_31: y2_31 >= 0
- relu_sup_activa2_31: - s2_31 + y2_31 + 14.74493007835403 a2_31
-   <= 14.74493007835403
- relu_sup_inactiva2_31: y2_31 - 18.5087423159287 a2_31 <= 0
+ relu_sup_activa2_31: - s2_31 + y2_31 + 6.026746124068525 a2_31
+   <= 6.026746124068525
+ relu_sup_inactiva2_31: y2_31 - 5.372864018729963 a2_31 <= 0
  relu_inf2_32: - s2_32 + y2_32 >= 0
  relu_no_neg2_32: y2_32 >= 0
- relu_sup_activa2_32: - s2_32 + y2_32 + 18.14991649466324 a2_32
-   <= 18.14991649466324
- relu_sup_inactiva2_32: y2_32 - 21.25382490917825 a2_32 <= 0
+ relu_sup_activa2_32: - s2_32 + y2_32 + 5.25128200318541 a2_32
+   <= 5.25128200318541
+ relu_sup_inactiva2_32: y2_32 - 6.494147101535468 a2_32 <= 0
  relu_inf2_33: - s2_33 + y2_33 >= 0
  relu_no_neg2_33: y2_33 >= 0
- relu_sup_activa2_33: - s2_33 + y2_33 + 11.07097119892618 a2_33
-   <= 11.07097119892618
- relu_sup_inactiva2_33: y2_33 - 19.54240247649152 a2_33 <= 0
+ relu_sup_activa2_33: - s2_33 + y2_33 + 1.277917554197101 a2_33
+   <= 1.277917554197101
+ relu_sup_inactiva2_33: y2_33 - 9.810448374664274 a2_33 <= 0
  relu_inf2_34: - s2_34 + y2_34 >= 0
  relu_no_neg2_34: y2_34 >= 0
- relu_sup_activa2_34: - s2_34 + y2_34 + 10.35716242696434 a2_34
-   <= 10.35716242696434
- relu_sup_inactiva2_34: y2_34 - 18.79059337844836 a2_34 <= 0
+ relu_sup_activa2_34: - s2_34 + y2_34 + 6.630811361254064 a2_34
+   <= 6.630811361254064
+ relu_sup_inactiva2_34: y2_34 - 5.148039226688734 a2_34 <= 0
  relu_inf2_35: - s2_35 + y2_35 >= 0
  relu_no_neg2_35: y2_35 >= 0
- relu_sup_activa2_35: - s2_35 + y2_35 + 13.36550167589659 a2_35
-   <= 13.36550167589659
- relu_sup_inactiva2_35: y2_35 - 26.05663167199416 a2_35 <= 0
+ relu_sup_activa2_35: - s2_35 + y2_35 + 8.87613016027451 a2_35
+   <= 8.87613016027451
+ relu_sup_inactiva2_35: y2_35 - 6.250436587719186 a2_35 <= 0
  relu_inf2_36: - s2_36 + y2_36 >= 0
  relu_no_neg2_36: y2_36 >= 0
- relu_sup_activa2_36: - s2_36 + y2_36 + 13.36131283581588 a2_36
-   <= 13.36131283581588
- relu_sup_inactiva2_36: y2_36 - 19.03390046829986 a2_36 <= 0
+ relu_sup_activa2_36: - s2_36 + y2_36 + 7.762140023832961 a2_36
+   <= 7.762140023832961
+ relu_sup_inactiva2_36: y2_36 - 4.285997417805789 a2_36 <= 0
  relu_inf2_37: - s2_37 + y2_37 >= 0
  relu_no_neg2_37: y2_37 >= 0
- relu_sup_activa2_37: - s2_37 + y2_37 + 10.88248365518629 a2_37
-   <= 10.88248365518629
- relu_sup_inactiva2_37: y2_37 - 24.16054369418493 a2_37 <= 0
+ relu_sup_activa2_37: - s2_37 + y2_37 + 0.2353144947993644 a2_37
+   <= 0.2353144947993644
+ relu_sup_inactiva2_37: y2_37 - 11.97477550577025 a2_37 <= 0
  relu_inf2_38: - s2_38 + y2_38 >= 0
  relu_no_neg2_38: y2_38 >= 0
- relu_sup_activa2_38: - s2_38 + y2_38 + 8.353660109940124 a2_38
-   <= 8.353660109940124
- relu_sup_inactiva2_38: y2_38 - 29.09327417020294 a2_38 <= 0
+ relu_sup_activa2_38: - s2_38 + y2_38 + 0.038425570686603 a2_38
+   <= 0.038425570686603
+ relu_sup_inactiva2_38: y2_38 - 13.02049949015379 a2_38 <= 0
  relu_inf2_39: - s2_39 + y2_39 >= 0
  relu_no_neg2_39: y2_39 >= 0
- relu_sup_activa2_39: - s2_39 + y2_39 + 23.89885102832296 a2_39
-   <= 23.89885102832296
- relu_sup_inactiva2_39: y2_39 - 17.46017436511318 a2_39 <= 0
+ relu_sup_activa2_39: - s2_39 + y2_39 + 6.882665148387269 a2_39
+   <= 6.882665148387269
+ relu_sup_inactiva2_39: y2_39 - 6.787162367737801 a2_39 <= 0
  relu_inf2_40: - s2_40 + y2_40 >= 0
  relu_no_neg2_40: y2_40 >= 0
- relu_sup_activa2_40: - s2_40 + y2_40 + 15.88682837411007 a2_40
-   <= 15.88682837411007
- relu_sup_inactiva2_40: y2_40 - 24.01693164209373 a2_40 <= 0
+ relu_sup_activa2_40: - s2_40 + y2_40 + 7.690355752748771 a2_40
+   <= 7.690355752748771
+ relu_sup_inactiva2_40: y2_40 - 5.796266273674334 a2_40 <= 0
  relu_inf2_41: - s2_41 + y2_41 >= 0
  relu_no_neg2_41: y2_41 >= 0
- relu_sup_activa2_41: - s2_41 + y2_41 + 18.85185360102713 a2_41
-   <= 18.85185360102713
- relu_sup_inactiva2_41: y2_41 - 18.53941996738196 a2_41 <= 0
+ relu_sup_activa2_41: - s2_41 + y2_41 + 6.71633231376563 a2_41
+   <= 6.71633231376563
+ relu_sup_inactiva2_41: y2_41 - 5.929568845774895 a2_41 <= 0
  relu_inf2_42: - s2_42 + y2_42 >= 0
  relu_no_neg2_42: y2_42 >= 0
- relu_sup_activa2_42: - s2_42 + y2_42 + 21.48700660833627 a2_42
-   <= 21.48700660833627
- relu_sup_inactiva2_42: y2_42 - 18.61334124443896 a2_42 <= 0
+ relu_sup_activa2_42: - s2_42 + y2_42 + 11.79570691360853 a2_42
+   <= 11.79570691360853
+ relu_sup_inactiva2_42: y2_42 - 5.213420495963756 a2_42 <= 0
  relu_inf2_43: - s2_43 + y2_43 >= 0
  relu_no_neg2_43: y2_43 >= 0
- relu_sup_activa2_43: - s2_43 + y2_43 + 11.56091176701897 a2_43
-   <= 11.56091176701897
- relu_sup_inactiva2_43: y2_43 - 20.03097769836779 a2_43 <= 0
+ relu_sup_activa2_43: - s2_43 + y2_43 + 1.723544244950133 a2_43
+   <= 1.723544244950133
+ relu_sup_inactiva2_43: y2_43 - 11.47382266793457 a2_43 <= 0
  relu_inf2_44: - s2_44 + y2_44 >= 0
  relu_no_neg2_44: y2_44 >= 0
- relu_sup_activa2_44: - s2_44 + y2_44 + 19.96278751620893 a2_44
-   <= 19.96278751620893
- relu_sup_inactiva2_44: y2_44 - 20.62316182578241 a2_44 <= 0
+ relu_sup_activa2_44: - s2_44 + y2_44 + 7.412591740145523 a2_44
+   <= 7.412591740145523
+ relu_sup_inactiva2_44: y2_44 - 7.221962846318821 a2_44 <= 0
  relu_inf2_45: - s2_45 + y2_45 >= 0
  relu_no_neg2_45: y2_45 >= 0
- relu_sup_activa2_45: - s2_45 + y2_45 + 15.39386054618176 a2_45
-   <= 15.39386054618176
- relu_sup_inactiva2_45: y2_45 - 14.72644812262965 a2_45 <= 0
+ relu_sup_activa2_45: - s2_45 + y2_45 + 2.452606643578348 a2_45
+   <= 2.452606643578348
+ relu_sup_inactiva2_45: y2_45 - 5.93612412853362 a2_45 <= 0
  relu_inf2_46: - s2_46 + y2_46 >= 0
  relu_no_neg2_46: y2_46 >= 0
- relu_sup_activa2_46: - s2_46 + y2_46 + 14.99265449987276 a2_46
-   <= 14.99265449987276
- relu_sup_inactiva2_46: y2_46 - 21.70309523063203 a2_46 <= 0
+ relu_sup_activa2_46: - s2_46 + y2_46 + 6.163062166290967 a2_46
+   <= 6.163062166290967
+ relu_sup_inactiva2_46: y2_46 - 8.090966227816939 a2_46 <= 0
  relu_inf2_47: - s2_47 + y2_47 >= 0
  relu_no_neg2_47: y2_47 >= 0
- relu_sup_activa2_47: - s2_47 + y2_47 + 13.64833270567888 a2_47
-   <= 13.64833270567888
- relu_sup_inactiva2_47: y2_47 - 28.30321146275794 a2_47 <= 0
+ relu_sup_activa2_47: - s2_47 + y2_47 + 3.961286522571447 a2_47
+   <= 3.961286522571447
+ relu_sup_inactiva2_47: y2_47 - 10.2825714328308 a2_47 <= 0
  relu_inf2_48: - s2_48 + y2_48 >= 0
  relu_no_neg2_48: y2_48 >= 0
- relu_sup_activa2_48: - s2_48 + y2_48 + 14.46955233949843 a2_48
-   <= 14.46955233949843
- relu_sup_inactiva2_48: y2_48 - 23.19179105690349 a2_48 <= 0
- relu_inf2_49: - s2_49 + y2_49 >= 0
- relu_no_neg2_49: y2_49 >= 0
- relu_sup_activa2_49: - s2_49 + y2_49 + 14.17063752538207 a2_49
-   <= 14.17063752538207
- relu_sup_inactiva2_49: y2_49 - 7.117867718589209 a2_49 <= 0
+ relu_sup_activa2_48: - s2_48 + y2_48 + 0.8645602323532806 a2_48
+   <= 0.8645602323532806
+ relu_sup_inactiva2_48: y2_48 - 13.32837043559124 a2_48 <= 0
  relu_inf2_50: - s2_50 + y2_50 >= 0
  relu_no_neg2_50: y2_50 >= 0
- relu_sup_activa2_50: - s2_50 + y2_50 + 16.47512378797233 a2_50
-   <= 16.47512378797233
- relu_sup_inactiva2_50: y2_50 - 23.50057418331354 a2_50 <= 0
+ relu_sup_activa2_50: - s2_50 + y2_50 + 8.198936885321295 a2_50
+   <= 8.198936885321295
+ relu_sup_inactiva2_50: y2_50 - 6.626039245048396 a2_50 <= 0
  relu_inf2_51: - s2_51 + y2_51 >= 0
  relu_no_neg2_51: y2_51 >= 0
- relu_sup_activa2_51: - s2_51 + y2_51 + 12.52188116821209 a2_51
-   <= 12.52188116821209
- relu_sup_inactiva2_51: y2_51 - 19.39911535293266 a2_51 <= 0
+ relu_sup_activa2_51: - s2_51 + y2_51 + 5.359672620178674 a2_51
+   <= 5.359672620178674
+ relu_sup_inactiva2_51: y2_51 - 4.503453302846802 a2_51 <= 0
  relu_inf2_52: - s2_52 + y2_52 >= 0
  relu_no_neg2_52: y2_52 >= 0
- relu_sup_activa2_52: - s2_52 + y2_52 + 15.80347336444993 a2_52
-   <= 15.80347336444993
- relu_sup_inactiva2_52: y2_52 - 22.05760878380332 a2_52 <= 0
+ relu_sup_activa2_52: - s2_52 + y2_52 + 6.417335875936815 a2_52
+   <= 6.417335875936815
+ relu_sup_inactiva2_52: y2_52 - 5.232075785684789 a2_52 <= 0
  relu_inf2_53: - s2_53 + y2_53 >= 0
  relu_no_neg2_53: y2_53 >= 0
- relu_sup_activa2_53: - s2_53 + y2_53 + 19.01887994543836 a2_53
-   <= 19.01887994543836
- relu_sup_inactiva2_53: y2_53 - 29.59331695303413 a2_53 <= 0
+ relu_sup_activa2_53: - s2_53 + y2_53 + 7.40363676026239 a2_53
+   <= 7.40363676026239
+ relu_sup_inactiva2_53: y2_53 - 8.438906757067882 a2_53 <= 0
  relu_inf2_54: - s2_54 + y2_54 >= 0
  relu_no_neg2_54: y2_54 >= 0
- relu_sup_activa2_54: - s2_54 + y2_54 + 20.70806943945654 a2_54
-   <= 20.70806943945654
- relu_sup_inactiva2_54: y2_54 - 22.48155098985011 a2_54 <= 0
+ relu_sup_activa2_54: - s2_54 + y2_54 + 4.375188577897386 a2_54
+   <= 4.375188577897386
+ relu_sup_inactiva2_54: y2_54 - 8.726714077281116 a2_54 <= 0
  relu_inf2_55: - s2_55 + y2_55 >= 0
  relu_no_neg2_55: y2_55 >= 0
- relu_sup_activa2_55: - s2_55 + y2_55 + 15.61417136972564 a2_55
-   <= 15.61417136972564
- relu_sup_inactiva2_55: y2_55 - 22.80359659769328 a2_55 <= 0
+ relu_sup_activa2_55: - s2_55 + y2_55 + 9.503011955792926 a2_55
+   <= 9.503011955792926
+ relu_sup_inactiva2_55: y2_55 - 3.937868600334579 a2_55 <= 0
  relu_inf2_56: - s2_56 + y2_56 >= 0
  relu_no_neg2_56: y2_56 >= 0
- relu_sup_activa2_56: - s2_56 + y2_56 + 14.50419682113366 a2_56
-   <= 14.50419682113366
- relu_sup_inactiva2_56: y2_56 - 18.28633247932723 a2_56 <= 0
+ relu_sup_activa2_56: - s2_56 + y2_56 + 4.388755129148931 a2_56
+   <= 4.388755129148931
+ relu_sup_inactiva2_56: y2_56 - 6.384843190966605 a2_56 <= 0
  relu_inf2_57: - s2_57 + y2_57 >= 0
  relu_no_neg2_57: y2_57 >= 0
- relu_sup_activa2_57: - s2_57 + y2_57 + 15.37726942175292 a2_57
-   <= 15.37726942175292
- relu_sup_inactiva2_57: y2_57 - 22.50068738684502 a2_57 <= 0
+ relu_sup_activa2_57: - s2_57 + y2_57 + 7.71634441001728 a2_57
+   <= 7.71634441001728
+ relu_sup_inactiva2_57: y2_57 - 6.133223850001926 a2_57 <= 0
  relu_inf2_58: - s2_58 + y2_58 >= 0
  relu_no_neg2_58: y2_58 >= 0
- relu_sup_activa2_58: - s2_58 + y2_58 + 12.88574329749232 a2_58
-   <= 12.88574329749232
- relu_sup_inactiva2_58: y2_58 - 19.89104847887907 a2_58 <= 0
+ relu_sup_activa2_58: - s2_58 + y2_58 + 1.390850784626259 a2_58
+   <= 1.390850784626259
+ relu_sup_inactiva2_58: y2_58 - 11.00526052078663 a2_58 <= 0
  relu_inf2_59: - s2_59 + y2_59 >= 0
  relu_no_neg2_59: y2_59 >= 0
- relu_sup_activa2_59: - s2_59 + y2_59 + 16.95892739852338 a2_59
-   <= 16.95892739852338
- relu_sup_inactiva2_59: y2_59 - 20.92385468327194 a2_59 <= 0
+ relu_sup_activa2_59: - s2_59 + y2_59 + 0.0718468747029055 a2_59
+   <= 0.0718468747029055
+ relu_sup_inactiva2_59: y2_59 - 13.58979262352342 a2_59 <= 0
  relu_inf2_60: - s2_60 + y2_60 >= 0
  relu_no_neg2_60: y2_60 >= 0
- relu_sup_activa2_60: - s2_60 + y2_60 + 15.84136181627666 a2_60
-   <= 15.84136181627666
- relu_sup_inactiva2_60: y2_60 - 24.76451606561533 a2_60 <= 0
+ relu_sup_activa2_60: - s2_60 + y2_60 + 5.731787539948916 a2_60
+   <= 5.731787539948916
+ relu_sup_inactiva2_60: y2_60 - 7.210977338585266 a2_60 <= 0
  relu_inf2_61: - s2_61 + y2_61 >= 0
  relu_no_neg2_61: y2_61 >= 0
- relu_sup_activa2_61: - s2_61 + y2_61 + 16.06331465562068 a2_61
-   <= 16.06331465562068
- relu_sup_inactiva2_61: y2_61 - 21.37993443482536 a2_61 <= 0
+ relu_sup_activa2_61: - s2_61 + y2_61 + 7.789463311145179 a2_61
+   <= 7.789463311145179
+ relu_sup_inactiva2_61: y2_61 - 5.992113763039287 a2_61 <= 0
  relu_inf2_62: - s2_62 + y2_62 >= 0
  relu_no_neg2_62: y2_62 >= 0
- relu_sup_activa2_62: - s2_62 + y2_62 + 23.47999595827021 a2_62
-   <= 23.47999595827021
- relu_sup_inactiva2_62: y2_62 - 17.30471529869347 a2_62 <= 0
+ relu_sup_activa2_62: - s2_62 + y2_62 + 4.150025032089392 a2_62
+   <= 4.150025032089392
+ relu_sup_inactiva2_62: y2_62 - 11.67432120639674 a2_62 <= 0
  relu_inf2_63: - s2_63 + y2_63 >= 0
  relu_no_neg2_63: y2_63 >= 0
- relu_sup_activa2_63: - s2_63 + y2_63 + 14.27023042616338 a2_63
-   <= 14.27023042616338
- relu_sup_inactiva2_63: y2_63 - 21.58610122053706 a2_63 <= 0
- una_clase_adversarial: c_0 + c_1 + c_2 + c_3 + c_4 + c_6 + c_7 + c_8 + c_9
+ relu_sup_activa2_63: - s2_63 + y2_63 + 3.988328090729095 a2_63
+   <= 3.988328090729095
+ relu_sup_inactiva2_63: y2_63 - 7.865988233660505 a2_63 <= 0
+ una_clase_adversarial: c_1 + c_2 + c_3 + c_4 + c_5 + c_6 + c_7 + c_8 + c_9
    = 1
- cambio_0: z_0 - z_5 - 232.2920274024052 c_0 >= -232.2920274024052
- cambio_1: z_1 - z_5 - 245.76295774701 c_1 >= -245.76295774701
- cambio_2: z_2 - z_5 - 212.2979083699479 c_2 >= -212.2979083699479
- cambio_3: z_3 - z_5 - 225.5288321086021 c_3 >= -225.5288321086021
- cambio_4: z_4 - z_5 - 232.6789648082774 c_4 >= -232.6789648082774
- cambio_6: - z_5 + z_6 - 281.5994477392139 c_6 >= -281.5994477392139
- cambio_7: - z_5 + z_7 - 244.269616980994 c_7 >= -244.269616980994
- cambio_8: - z_5 + z_8 - 214.1360928331251 c_8 >= -214.1360928331251
- cambio_9: - z_5 + z_9 - 215.879122109965 c_9 >= -215.879122109965
+ cambio_1: - z_0 + z_1 - 88.57547087569107 c_1 >= -88.57547087569107
+ cambio_2: - z_0 + z_2 - 73.76956093257728 c_2 >= -73.76956093257728
+ cambio_3: - z_0 + z_3 - 80.37327910395305 c_3 >= -80.37327910395305
+ cambio_4: - z_0 + z_4 - 86.01438515254218 c_4 >= -86.01438515254218
+ cambio_5: - z_0 + z_5 - 80.78978561242931 c_5 >= -80.78978561242931
+ cambio_6: - z_0 + z_6 - 99.36568036637868 c_6 >= -99.36568036637868
+ cambio_7: - z_0 + z_7 - 83.80975281226533 c_7 >= -83.80975281226533
+ cambio_8: - z_0 + z_8 - 74.20034363660925 c_8 >= -74.20034363660925
+ cambio_9: - z_0 + z_9 - 74.26147862638378 c_9 >= -74.26147862638378
 Bounds
- xp_0 <= 0.1
- xp_1 <= 0.1
- xp_2 <= 0.1
- xp_3 <= 0.1
- xp_4 <= 0.1
- xp_5 <= 0.1
- xp_6 <= 0.1
- xp_7 <= 0.1
- xp_8 <= 0.1
- xp_9 <= 0.1
- xp_10 <= 0.1
- xp_11 <= 0.1
- xp_12 <= 0.1
- xp_13 <= 0.1
- xp_14 <= 0.1
- xp_15 <= 0.1
- xp_16 <= 0.1
- xp_17 <= 0.1
- xp_18 <= 0.1
- xp_19 <= 0.1
- xp_20 <= 0.1
- xp_21 <= 0.1
- xp_22 <= 0.1
- xp_23 <= 0.1
- xp_24 <= 0.1
- xp_25 <= 0.1
- xp_26 <= 0.1
- xp_27 <= 0.1
- xp_28 <= 0.1
- xp_29 <= 0.1
- xp_30 <= 0.1
- xp_31 <= 0.1
- xp_32 <= 0.1
- xp_33 <= 0.1
- xp_34 <= 0.1
- xp_35 <= 0.1
- xp_36 <= 0.1
- xp_37 <= 0.1
- xp_38 <= 0.1
- xp_39 <= 0.1
- xp_40 <= 0.1
- xp_41 <= 0.1
- xp_42 <= 0.1
- xp_43 <= 0.1
- xp_44 <= 0.1
- xp_45 <= 0.1
- xp_46 <= 0.1
- xp_47 <= 0.1
- xp_48 <= 0.1
- xp_49 <= 0.1
- xp_50 <= 0.1
- xp_51 <= 0.1
- xp_52 <= 0.1
- xp_53 <= 0.1
- xp_54 <= 0.1
- xp_55 <= 0.1
- xp_56 <= 0.1
- xp_57 <= 0.1
- xp_58 <= 0.1
- xp_59 <= 0.1
- xp_60 <= 0.1
- xp_61 <= 0.1
- xp_62 <= 0.1
- xp_63 <= 0.1
- xp_64 <= 0.1
- xp_65 <= 0.1
- xp_66 <= 0.1
- xp_67 <= 0.1
- xp_68 <= 0.1
- xp_69 <= 0.1
- xp_70 <= 0.1
- xp_71 <= 0.1
- xp_72 <= 0.1
- xp_73 <= 0.1
- xp_74 <= 0.1
- xp_75 <= 0.1
- xp_76 <= 0.1
- xp_77 <= 0.1
- xp_78 <= 0.1
- xp_79 <= 0.1
- xp_80 <= 0.1
- xp_81 <= 0.1
- xp_82 <= 0.1
- xp_83 <= 0.1
- xp_84 <= 0.1
- xp_85 <= 0.1
- xp_86 <= 0.1
- xp_87 <= 0.1
- xp_88 <= 0.1
- xp_89 <= 0.1
- xp_90 <= 0.1
- xp_91 <= 0.1
- xp_92 <= 0.1
- xp_93 <= 0.1
- xp_94 <= 0.1
- xp_95 <= 0.1
- xp_96 <= 0.1
- xp_97 <= 0.1
- xp_98 <= 0.1
- xp_99 <= 0.1
- xp_100 <= 0.1
- xp_101 <= 0.1
- xp_102 <= 0.1
- xp_103 <= 0.1
- xp_104 <= 0.1
- xp_105 <= 0.1
- xp_106 <= 0.1
- xp_107 <= 0.1
- xp_108 <= 0.1
- xp_109 <= 0.1
- xp_110 <= 0.1
- xp_111 <= 0.1
- xp_112 <= 0.1
- xp_113 <= 0.1
- xp_114 <= 0.1
- xp_115 <= 0.1
- xp_116 <= 0.1
- xp_117 <= 0.1
- xp_118 <= 0.1
- xp_119 <= 0.1
- xp_120 <= 0.1
- xp_121 <= 0.1
- xp_122 <= 0.1
- xp_123 <= 0.1
- xp_124 <= 0.1
- xp_125 <= 0.1
- xp_126 <= 0.1
- xp_127 <= 0.1
- xp_128 <= 0.1
- xp_129 <= 0.1
- xp_130 <= 0.1
- xp_131 <= 0.1
- xp_132 <= 0.1
- xp_133 <= 0.1
- xp_134 <= 0.1
- xp_135 <= 0.1
- xp_136 <= 0.1
- xp_137 <= 0.1
- xp_138 <= 0.1
- xp_139 <= 0.1
- xp_140 <= 0.1
- xp_141 <= 0.1
- xp_142 <= 0.1
- xp_143 <= 0.1
- xp_144 <= 0.1
- xp_145 <= 0.1
- xp_146 <= 0.1
- xp_147 <= 0.1
- xp_148 <= 0.1
- xp_149 <= 0.1
- xp_150 <= 0.1
- xp_151 <= 0.1
- xp_152 <= 0.1
- xp_153 <= 0.1
- xp_154 <= 0.1
- xp_155 <= 0.1
- xp_156 <= 0.1
- xp_157 <= 0.1
- xp_158 <= 0.1
- 0.264705890417099 <= xp_159 <= 0.464705890417099
- 0.3117647111415863 <= xp_160 <= 0.5117647111415863
- 0.3117647111415863 <= xp_161 <= 0.5117647111415863
- 0.3117647111415863 <= xp_162 <= 0.5117647111415863
- 0.3117647111415863 <= xp_163 <= 0.5117647111415863
- 0.068627455830574 <= xp_164 <= 0.268627455830574
- xp_165 <= 0.1
- xp_166 <= 0.1
- xp_167 <= 0.1
- xp_168 <= 0.1
- xp_169 <= 0.1
- xp_170 <= 0.1
- xp_171 <= 0.1
- xp_172 <= 0.1
- xp_173 <= 0.1
- xp_174 <= 0.1
- xp_175 <= 0.1
- xp_176 <= 0.1
- xp_177 <= 0.1
- xp_178 <= 0.1
- xp_179 <= 0.1
- xp_180 <= 0.1
- xp_181 <= 0.1
- xp_182 <= 0.1
- xp_183 <= 0.1
- 0.096078434586525 <= xp_184 <= 0.2960784345865249
- 0.5117647290229798 <= xp_185 <= 0.7117647290229797
- 0.7156862854957581 <= xp_186 <= 0.915686285495758
- 0.8686274528503418 <= xp_187 <= 1
- 0.8882352948188782 <= xp_188 <= 1
- 0.8882352948188782 <= xp_189 <= 1
- 0.8882352948188782 <= xp_190 <= 1
- 0.8882352948188782 <= xp_191 <= 1
- 0.786274516582489 <= xp_192 <= 0.986274516582489
- xp_193 <= 0.1
- xp_194 <= 0.1
- xp_195 <= 0.1
- xp_196 <= 0.1
- xp_197 <= 0.1
- xp_198 <= 0.1
- xp_199 <= 0.1
- xp_200 <= 0.1
- xp_201 <= 0.1
- xp_202 <= 0.1
- xp_203 <= 0.1
- xp_204 <= 0.1
- xp_205 <= 0.1
- xp_206 <= 0.1
- xp_207 <= 0.1
- xp_208 <= 0.1588235296308994
- xp_209 <= 0.1588235296308994
- xp_210 <= 0.1588235296308994
- xp_211 <= 0.162745101749897
- 0.7274509906768799 <= xp_212 <= 0.9274509906768799
- 0.8882352948188782 <= xp_213 <= 1
- 0.8882352948188782 <= xp_214 <= 1
- 0.8882352948188782 <= xp_215 <= 1
- 0.8882352948188782 <= xp_216 <= 1
- 0.85686274766922 <= xp_217 <= 1
- 0.8294117689132691 <= xp_218 <= 1
- 0.8725490212440491 <= xp_219 <= 1
- 0.8529411792755127 <= xp_220 <= 1
- xp_221 <= 0.1
- xp_222 <= 0.1
- xp_223 <= 0.1
- xp_224 <= 0.1
- xp_225 <= 0.1
- xp_226 <= 0.1
- xp_227 <= 0.1
- xp_228 <= 0.1
- xp_229 <= 0.1
- xp_230 <= 0.1
- xp_231 <= 0.1
- xp_232 <= 0.1
- 0.0411764770746231 <= xp_233 <= 0.2411764770746231
- 0.3705882370471955 <= xp_234 <= 0.5705882370471954
- 0.3705882370471955 <= xp_235 <= 0.5705882370471954
- 0.85686274766922 <= xp_236 <= 1
- 0.8882352948188782 <= xp_237 <= 1
- 0.8882352948188782 <= xp_238 <= 1
- 0.8921568632125855 <= xp_239 <= 1
- 0.8882352948188782 <= xp_240 <= 1
- 0.8882352948188782 <= xp_241 <= 1
- 0.6647058963775635 <= xp_242 <= 0.8647058963775635
- 0.4176470875740051 <= xp_243 <= 0.6176470875740051
- 0.4176470875740051 <= xp_244 <= 0.6176470875740051
- 0.1470588237047195 <= xp_245 <= 0.3470588237047195
- xp_246 <= 0.1
- 0.3039215743541718 <= xp_247 <= 0.5039215743541717
- 0.1156862765550613 <= xp_248 <= 0.3156862765550613
- xp_249 <= 0.1
- xp_250 <= 0.1
- xp_251 <= 0.1
- xp_252 <= 0.1
- xp_253 <= 0.1
- xp_254 <= 0.1
- xp_255 <= 0.1
- xp_256 <= 0.1
- xp_257 <= 0.1
- xp_258 <= 0.1
- xp_259 <= 0.1196078438311815
- 0.4686274766921997 <= xp_260 <= 0.6686274766921997
- 0.8098039269447327 <= xp_261 <= 1
- 0.8882352948188782 <= xp_262 <= 1
- 0.8882352948188782 <= xp_263 <= 1
- 0.8882352948188782 <= xp_264 <= 1
- 0.8882352948188782 <= xp_265 <= 1
- 0.8882352948188782 <= xp_266 <= 1
- 0.8921568632125855 <= xp_267 <= 1
- 0.6450980544090271 <= xp_268 <= 0.8450980544090271
- 0.5588235497474671 <= xp_269 <= 0.758823549747467
- xp_270 <= 0.1588235296308994
- xp_271 <= 0.1
- xp_272 <= 0.1
- xp_273 <= 0.1
- xp_274 <= 0.1
- xp_275 <= 0.1
- xp_276 <= 0.1
- xp_277 <= 0.1
- xp_278 <= 0.1
- xp_279 <= 0.1
- xp_280 <= 0.1
- xp_281 <= 0.1
- xp_282 <= 0.1
- xp_283 <= 0.1
- xp_284 <= 0.1
- xp_285 <= 0.1
- xp_286 <= 0.1
- 0.3745098054409027 <= xp_287 <= 0.5745098054409027
- 0.8882352948188782 <= xp_288 <= 1
- 0.8882352948188782 <= xp_289 <= 1
- 0.8882352948188782 <= xp_290 <= 1
- 0.8882352948188782 <= xp_291 <= 1
- 0.8882352948188782 <= xp_292 <= 1
- 0.8882352948188782 <= xp_293 <= 1
- 0.8882352948188782 <= xp_294 <= 1
- 0.5313725709915161 <= xp_295 <= 0.7313725709915161
- xp_296 <= 0.1509803928434849
- xp_297 <= 0.1
- xp_298 <= 0.1
- xp_299 <= 0.1
- xp_300 <= 0.1
- xp_301 <= 0.1
- xp_302 <= 0.1
- xp_303 <= 0.1
- xp_304 <= 0.1
- xp_305 <= 0.1
- xp_306 <= 0.1
- xp_307 <= 0.1
- xp_308 <= 0.1
- xp_309 <= 0.1
- xp_310 <= 0.1
- xp_311 <= 0.1
- xp_312 <= 0.1
- xp_313 <= 0.1
- xp_314 <= 0.1
- 0.543137276172638 <= xp_315 <= 0.7431372761726379
- 0.8882352948188782 <= xp_316 <= 1
- 0.8882352948188782 <= xp_317 <= 1
- 0.8882352948188782 <= xp_318 <= 1
- 0.8882352948188782 <= xp_319 <= 1
- 0.8882352948188782 <= xp_320 <= 1
- 0.8882352948188782 <= xp_321 <= 1
- 0.5745098233222962 <= xp_322 <= 0.7745098233222961
- xp_323 <= 0.1
- xp_324 <= 0.1
- xp_325 <= 0.1
- xp_326 <= 0.1
- xp_327 <= 0.1
- xp_328 <= 0.1
- xp_329 <= 0.1
- xp_330 <= 0.1
- xp_331 <= 0.1
- xp_332 <= 0.1
- xp_333 <= 0.1
- xp_334 <= 0.1
- xp_335 <= 0.1
- xp_336 <= 0.1
- xp_337 <= 0.1
- xp_338 <= 0.1
- xp_339 <= 0.1
- xp_340 <= 0.1
- xp_341 <= 0.1
- xp_342 <= 0.1
- xp_343 <= 0.1705882385373116
- 0.700000011920929 <= xp_344 <= 0.9000000119209289
- 0.8882352948188782 <= xp_345 <= 1
- 0.8882352948188782 <= xp_346 <= 1
- 0.8882352948188782 <= xp_347 <= 1
- 0.8882352948188782 <= xp_348 <= 1
- 0.8882352948188782 <= xp_349 <= 1
- 0.3039215743541718 <= xp_350 <= 0.5039215743541717
- xp_351 <= 0.1
- xp_352 <= 0.1
- xp_353 <= 0.1
- xp_354 <= 0.1
- xp_355 <= 0.1
- xp_356 <= 0.1
- xp_357 <= 0.1
- xp_358 <= 0.1
- xp_359 <= 0.1
- xp_360 <= 0.1
- xp_361 <= 0.1
- xp_362 <= 0.1
- xp_363 <= 0.1
- xp_364 <= 0.1
- xp_365 <= 0.1
- xp_366 <= 0.1
- xp_367 <= 0.1
- xp_368 <= 0.1
- xp_369 <= 0.1
- xp_370 <= 0.1
- xp_371 <= 0.1
- 0.0098039224743843 <= xp_372 <= 0.2098039224743843
- 0.6450980544090271 <= xp_373 <= 0.8450980544090271
- 0.8372549057006836 <= xp_374 <= 1
- 0.8882352948188782 <= xp_375 <= 1
- 0.8882352948188782 <= xp_376 <= 1
- 0.8882352948188782 <= xp_377 <= 1
- 0.7509804010391236 <= xp_378 <= 0.9509804010391235
- 0.4215686559677124 <= xp_379 <= 0.6215686559677124
- 0.0372549086809158 <= xp_380 <= 0.2372549086809158
- xp_381 <= 0.1
- xp_382 <= 0.1
- xp_383 <= 0.1
- xp_384 <= 0.1
- xp_385 <= 0.1
- xp_386 <= 0.1
- xp_387 <= 0.1
- xp_388 <= 0.1
- xp_389 <= 0.1
- xp_390 <= 0.1
- xp_391 <= 0.1
- xp_392 <= 0.1
- xp_393 <= 0.1
- xp_394 <= 0.1
- xp_395 <= 0.1
- xp_396 <= 0.1
- xp_397 <= 0.1
- xp_398 <= 0.1
- xp_399 <= 0.1
- xp_400 <= 0.1
- xp_401 <= 0.1
- 0.1901960909366608 <= xp_402 <= 0.3901960909366607
- 0.6137255072593689 <= xp_403 <= 0.8137255072593689
- 0.8882352948188782 <= xp_404 <= 1
- 0.8882352948188782 <= xp_405 <= 1
- 0.8882352948188782 <= xp_406 <= 1
- 0.8921568632125855 <= xp_407 <= 1
- 0.7901960849761963 <= xp_408 <= 0.9901960849761963
- 0.4490196347236634 <= xp_409 <= 0.6490196347236633
- xp_410 <= 0.1
- xp_411 <= 0.1
- xp_412 <= 0.1
- xp_413 <= 0.1
- xp_414 <= 0.1
- xp_415 <= 0.1
- xp_416 <= 0.1
- xp_417 <= 0.1
- xp_418 <= 0.1
- xp_419 <= 0.1
- xp_420 <= 0.1
- xp_421 <= 0.1
- xp_422 <= 0.1
- xp_423 <= 0.1
- xp_424 <= 0.1
- xp_425 <= 0.1
- xp_426 <= 0.1
- xp_427 <= 0.1
- xp_428 <= 0.1
- xp_429 <= 0.1
- xp_430 <= 0.1
- xp_431 <= 0.1
- 0.2568627536296845 <= xp_432 <= 0.4568627536296844
- 0.8921568632125855 <= xp_433 <= 1
- 0.8921568632125855 <= xp_434 <= 1
- 0.9 <= xp_435 <= 1
- 0.8921568632125855 <= xp_436 <= 1
- 0.8921568632125855 <= xp_437 <= 1
- 0.6137255072593689 <= xp_438 <= 0.8137255072593689
- xp_439 <= 0.1470588244497776
- xp_440 <= 0.1
- xp_441 <= 0.1
- xp_442 <= 0.1
- xp_443 <= 0.1
- xp_444 <= 0.1
- xp_445 <= 0.1
- xp_446 <= 0.1
- xp_447 <= 0.1
- xp_448 <= 0.1
- xp_449 <= 0.1
- xp_450 <= 0.1
- xp_451 <= 0.1
- xp_452 <= 0.1
- xp_453 <= 0.1
- xp_454 <= 0.1
- xp_455 <= 0.1
- xp_456 <= 0.1
- xp_457 <= 0.1
- xp_458 <= 0.1
- xp_459 <= 0.1
- xp_460 <= 0.162745101749897
- 0.0725490242242813 <= xp_461 <= 0.2725490242242813
- 0.4137255191802979 <= xp_462 <= 0.6137255191802978
- 0.8921568632125855 <= xp_463 <= 1
- 0.8882352948188782 <= xp_464 <= 1
- 0.8882352948188782 <= xp_465 <= 1
- 0.8882352948188782 <= xp_466 <= 1
- 0.0137254908680916 <= xp_467 <= 0.2137254908680916
- xp_468 <= 0.1
- xp_469 <= 0.1
- xp_470 <= 0.1
- xp_471 <= 0.1
- xp_472 <= 0.1
- xp_473 <= 0.1
- xp_474 <= 0.1
- xp_475 <= 0.1
- xp_476 <= 0.1
- xp_477 <= 0.1
- xp_478 <= 0.1
- xp_479 <= 0.1
- xp_480 <= 0.1
- xp_481 <= 0.1
- xp_482 <= 0.1
- xp_483 <= 0.1
- xp_484 <= 0.1
- xp_485 <= 0.1
- xp_486 <= 0.1
- xp_487 <= 0.1
- xp_488 <= 0.1
- xp_489 <= 0.1
- xp_490 <= 0.1
- 0.5470588445663452 <= xp_491 <= 0.7470588445663452
- 0.8882352948188782 <= xp_492 <= 1
- 0.8882352948188782 <= xp_493 <= 1
- 0.8882352948188782 <= xp_494 <= 1
- 0.0137254908680916 <= xp_495 <= 0.2137254908680916
- xp_496 <= 0.1
- xp_497 <= 0.1
- xp_498 <= 0.1
- xp_499 <= 0.1
- xp_500 <= 0.1
- xp_501 <= 0.1
- xp_502 <= 0.1
- xp_503 <= 0.1
- xp_504 <= 0.1
- xp_505 <= 0.1
- xp_506 <= 0.1
- xp_507 <= 0.1
- xp_508 <= 0.1
- xp_509 <= 0.1
- xp_510 <= 0.1
- xp_511 <= 0.1
- xp_512 <= 0.1
- xp_513 <= 0.1
- xp_514 <= 0.1
- xp_515 <= 0.1
- xp_516 <= 0.1
- xp_517 <= 0.1
- 0.1784313857555389 <= xp_518 <= 0.3784313857555389
- 0.8921568632125855 <= xp_519 <= 1
- 0.8882352948188782 <= xp_520 <= 1
- 0.8882352948188782 <= xp_521 <= 1
- 0.8882352948188782 <= xp_522 <= 1
- 0.0137254908680916 <= xp_523 <= 0.2137254908680916
- xp_524 <= 0.1
- xp_525 <= 0.1
- xp_526 <= 0.1
- xp_527 <= 0.1
- xp_528 <= 0.1
- xp_529 <= 0.1
- xp_530 <= 0.1
- xp_531 <= 0.1
- xp_532 <= 0.1
- xp_533 <= 0.1
- xp_534 <= 0.1
- xp_535 <= 0.1
- xp_536 <= 0.1
- xp_537 <= 0.1
- xp_538 <= 0.1
- xp_539 <= 0.1
- xp_540 <= 0.1
- xp_541 <= 0.1
- xp_542 <= 0.1
- xp_543 <= 0.1
- xp_544 <= 0.1
- 0.1274509817361832 <= xp_545 <= 0.3274509817361831
- 0.6019608020782471 <= xp_546 <= 0.801960802078247
- 0.8921568632125855 <= xp_547 <= 1
- 0.8882352948188782 <= xp_548 <= 1
- 0.8686274528503418 <= xp_549 <= 1
- 0.3196078479290009 <= xp_550 <= 0.5196078479290008
- xp_551 <= 0.1156862754374743
- xp_552 <= 0.1
- xp_553 <= 0.1
- xp_554 <= 0.1
- xp_555 <= 0.1
- xp_556 <= 0.1
- xp_557 <= 0.1
- xp_558 <= 0.1
- xp_559 <= 0.1
- xp_560 <= 0.1
- xp_561 <= 0.1
- xp_562 <= 0.1
- xp_563 <= 0.1
- xp_564 <= 0.1
- 0.0215686276555061 <= xp_565 <= 0.2215686276555061
- 0.0176470592617989 <= xp_566 <= 0.2176470592617989
- xp_567 <= 0.1431372560560703
- xp_568 <= 0.1
- xp_569 <= 0.1352941192686558
- 0.0176470592617989 <= xp_570 <= 0.2176470592617989
- 0.0176470592617989 <= xp_571 <= 0.2176470592617989
- 0.5666666865348816 <= xp_572 <= 0.7666666865348816
- 0.8215686321258545 <= xp_573 <= 1
- 0.8882352948188782 <= xp_574 <= 1
- 0.8921568632125855 <= xp_575 <= 1
- 0.8882352948188782 <= xp_576 <= 1
- 0.7588235378265381 <= xp_577 <= 0.9588235378265381
- xp_578 <= 0.1
- xp_579 <= 0.1
- xp_580 <= 0.1
- xp_581 <= 0.1
- xp_582 <= 0.1
- xp_583 <= 0.1
- xp_584 <= 0.1
- xp_585 <= 0.1
- xp_586 <= 0.1
- xp_587 <= 0.1
- xp_588 <= 0.1
- xp_589 <= 0.1
- xp_590 <= 0.1
- xp_591 <= 0.1
- xp_592 <= 0.1
- 0.8921568632125855 <= xp_593 <= 1
- 0.8882352948188782 <= xp_594 <= 1
- 0.586274528503418 <= xp_595 <= 0.7862745285034179
- 0.4254902243614197 <= xp_596 <= 0.6254902243614197
- 0.5627451181411743 <= xp_597 <= 0.7627451181411743
- 0.8882352948188782 <= xp_598 <= 1
- 0.8882352948188782 <= xp_599 <= 1
- 0.8882352948188782 <= xp_600 <= 1
- 0.8882352948188782 <= xp_601 <= 1
- 0.8882352948188782 <= xp_602 <= 1
- 0.8921568632125855 <= xp_603 <= 1
- 0.7627451062202454 <= xp_604 <= 0.9627451062202453
- 0.0647058874368668 <= xp_605 <= 0.2647058874368667
- xp_606 <= 0.1
- xp_607 <= 0.1
- xp_608 <= 0.1
- xp_609 <= 0.1
- xp_610 <= 0.1
- xp_611 <= 0.1
- xp_612 <= 0.1
- xp_613 <= 0.1
- xp_614 <= 0.1
- xp_615 <= 0.1
- xp_616 <= 0.1
- xp_617 <= 0.1
- xp_618 <= 0.1
- xp_619 <= 0.1
- xp_620 <= 0.1
- 0.6843137383460999 <= xp_621 <= 0.8843137383460998
- 0.8882352948188782 <= xp_622 <= 1
- 0.8882352948188782 <= xp_623 <= 1
- 0.8882352948188782 <= xp_624 <= 1
- 0.8882352948188782 <= xp_625 <= 1
- 0.8882352948188782 <= xp_626 <= 1
- 0.8882352948188782 <= xp_627 <= 1
- 0.8882352948188782 <= xp_628 <= 1
- 0.8882352948188782 <= xp_629 <= 1
- 0.8882352948188782 <= xp_630 <= 1
- 0.5392157077789307 <= xp_631 <= 0.7392157077789306
- 0.0411764770746231 <= xp_632 <= 0.2411764770746231
- xp_633 <= 0.1
- xp_634 <= 0.1
- xp_635 <= 0.1
- xp_636 <= 0.1
- xp_637 <= 0.1
- xp_638 <= 0.1
- xp_639 <= 0.1
- xp_640 <= 0.1
- xp_641 <= 0.1
- xp_642 <= 0.1
- xp_643 <= 0.1
- xp_644 <= 0.1
- xp_645 <= 0.1
- xp_646 <= 0.1
- xp_647 <= 0.1
- xp_648 <= 0.1
- xp_649 <= 0.1980392172932625
- 0.2686274588108063 <= xp_650 <= 0.4686274588108063
- 0.7117647171020508 <= xp_651 <= 0.9117647171020508
- 0.7117647171020508 <= xp_652 <= 0.9117647171020508
- 0.7117647171020508 <= xp_653 <= 0.9117647171020508
- 0.7117647171020508 <= xp_654 <= 0.9117647171020508
- 0.7117647171020508 <= xp_655 <= 0.9117647171020508
- 0.7117647171020508 <= xp_656 <= 0.9117647171020508
- 0.6058823704719544 <= xp_657 <= 0.8058823704719543
- 0.1313725501298904 <= xp_658 <= 0.3313725501298904
- xp_659 <= 0.1
- xp_660 <= 0.1
- xp_661 <= 0.1
- xp_662 <= 0.1
- xp_663 <= 0.1
- xp_664 <= 0.1
- xp_665 <= 0.1
- xp_666 <= 0.1
- xp_667 <= 0.1
- xp_668 <= 0.1
- xp_669 <= 0.1
- xp_670 <= 0.1
- xp_671 <= 0.1
- xp_672 <= 0.1
- xp_673 <= 0.1
- xp_674 <= 0.1
- xp_675 <= 0.1
- xp_676 <= 0.1
- xp_677 <= 0.1
- xp_678 <= 0.1
- xp_679 <= 0.1
- xp_680 <= 0.1
- xp_681 <= 0.1
- xp_682 <= 0.1
- xp_683 <= 0.1
- xp_684 <= 0.1
- xp_685 <= 0.1
- xp_686 <= 0.1
- xp_687 <= 0.1
- xp_688 <= 0.1
- xp_689 <= 0.1
- xp_690 <= 0.1
- xp_691 <= 0.1
- xp_692 <= 0.1
- xp_693 <= 0.1
- xp_694 <= 0.1
- xp_695 <= 0.1
- xp_696 <= 0.1
- xp_697 <= 0.1
- xp_698 <= 0.1
- xp_699 <= 0.1
- xp_700 <= 0.1
- xp_701 <= 0.1
- xp_702 <= 0.1
- xp_703 <= 0.1
- xp_704 <= 0.1
- xp_705 <= 0.1
- xp_706 <= 0.1
- xp_707 <= 0.1
- xp_708 <= 0.1
- xp_709 <= 0.1
- xp_710 <= 0.1
- xp_711 <= 0.1
- xp_712 <= 0.1
- xp_713 <= 0.1
- xp_714 <= 0.1
- xp_715 <= 0.1
- xp_716 <= 0.1
- xp_717 <= 0.1
- xp_718 <= 0.1
- xp_719 <= 0.1
- xp_720 <= 0.1
- xp_721 <= 0.1
- xp_722 <= 0.1
- xp_723 <= 0.1
- xp_724 <= 0.1
- xp_725 <= 0.1
- xp_726 <= 0.1
- xp_727 <= 0.1
- xp_728 <= 0.1
- xp_729 <= 0.1
- xp_730 <= 0.1
- xp_731 <= 0.1
- xp_732 <= 0.1
- xp_733 <= 0.1
- xp_734 <= 0.1
- xp_735 <= 0.1
- xp_736 <= 0.1
- xp_737 <= 0.1
- xp_738 <= 0.1
- xp_739 <= 0.1
- xp_740 <= 0.1
- xp_741 <= 0.1
- xp_742 <= 0.1
- xp_743 <= 0.1
- xp_744 <= 0.1
- xp_745 <= 0.1
- xp_746 <= 0.1
- xp_747 <= 0.1
- xp_748 <= 0.1
- xp_749 <= 0.1
- xp_750 <= 0.1
- xp_751 <= 0.1
- xp_752 <= 0.1
- xp_753 <= 0.1
- xp_754 <= 0.1
- xp_755 <= 0.1
- xp_756 <= 0.1
- xp_757 <= 0.1
- xp_758 <= 0.1
- xp_759 <= 0.1
- xp_760 <= 0.1
- xp_761 <= 0.1
- xp_762 <= 0.1
- xp_763 <= 0.1
- xp_764 <= 0.1
- xp_765 <= 0.1
- xp_766 <= 0.1
- xp_767 <= 0.1
- xp_768 <= 0.1
- xp_769 <= 0.1
- xp_770 <= 0.1
- xp_771 <= 0.1
- xp_772 <= 0.1
- xp_773 <= 0.1
- xp_774 <= 0.1
- xp_775 <= 0.1
- xp_776 <= 0.1
- xp_777 <= 0.1
- xp_778 <= 0.1
- xp_779 <= 0.1
- xp_780 <= 0.1
- xp_781 <= 0.1
- xp_782 <= 0.1
- xp_783 <= 0.1
- t <= 0.1
- -0.9305153393616052 <= s1_0 <= 4.952105171368101
- -8.195464910447004 <= s1_1 <= -1.135150040297733
- -9.681272795587159 <= s1_2 <= -1.934954029322062
- -2.596127892587179 <= s1_3 <= 3.984848757339471
- -4.101008481312999 <= s1_4 <= 2.596337052507442
- -1.850440657715795 <= s1_5 <= 6.005280154463163
- -3.947805652215487 <= s1_6 <= 3.152810271785474
- -2.714565502456149 <= s1_7 <= 3.378848453275372
- 0.0340665486166678 <= s1_8 <= 6.441565967605835
- -0.5697700182370928 <= s1_9 <= 7.398471960151199
- -1.237193469326746 <= s1_10 <= 6.602944830937984
- -1.778624906953897 <= s1_11 <= 4.617389373022588
- -1.7339746193802 <= s1_12 <= 5.385704824842327
- -2.166300002109033 <= s1_13 <= 4.33848062145497
- -1.575987271763188 <= s1_14 <= 6.264503407368865
- 0.1533335228847674 <= s1_15 <= 7.250481186003077
- -7.991254851533638 <= s1_16 <= -0.2130316713339013
- -1.247826257783958 <= s1_17 <= 5.323132023912136
- -5.411512248003358 <= s1_18 <= 3.312025882309645
- -1.884141306472028 <= s1_19 <= -0.274463400409658
- -7.080370751633643 <= s1_20 <= 0.8333176086110292
- -1.092114891201435 <= s1_21 <= 5.449601488048602
- -2.967265885563592 <= s1_22 <= 3.86085162349653
- -3.769580728154082 <= s1_23 <= 6.234242770248631
- -4.927509879931796 <= s1_24 <= 3.232131551484228
- -0.7329701434700144 <= s1_25 <= 6.805226600683936
- -3.089411449215859 <= s1_26 <= 4.482667361202519
- 0.4060132443547948 <= s1_27 <= 6.822774596968741
- -0.2941078489600777 <= s1_28 <= 7.540239605776253
- -1.367534508062901 <= s1_29 <= 5.794646073660028
- -0.7958616619256533 <= s1_30 <= 6.378612054171911
- -0.7028020091519522 <= s1_31 <= 7.545233323431829
- 0.0139888345917019 <= s1_32 <= 6.126104874376955
- -4.570380712339898 <= s1_33 <= 3.660527190652182
- -3.004064529828803 <= s1_34 <= 3.9250995838897
- -3.887347810178793 <= s1_35 <= 2.667337125460493
- 0.140391749268014 <= s1_36 <= 8.704550570997725
- -2.39456965793488 <= s1_37 <= 4.631337844899891
- -0.1624217166885753 <= s1_38 <= 7.581298546536718
- -2.203688320573804 <= s1_39 <= 4.731288078004597
- -0.8480669428653247 <= s1_40 <= 6.016990431957126
- -1.091005174489893 <= s1_41 <= 5.250234239934813
- -0.855601904837421 <= s1_42 <= 6.488349003272334
- -2.721037057807663 <= s1_43 <= 4.918857919345798
- -0.629217 <= s1_44 <= 5.841010686385213
- -0.2304773130538758 <= s1_45 <= 5.749310572949723
- -2.480738498410809 <= s1_46 <= 4.393299931175216
- 0.0476676354464791 <= s1_47 <= 5.860400373950847
- -4.266025033154288 <= s1_48 <= 3.944439273144219
- -4.424037454696768 <= s1_49 <= 4.122251826961245
- -2.666753812194755 <= s1_50 <= 3.825703185579451
- -7.025052745771181 <= s1_51 <= 1.40930445686637
- -3.153731057645631 <= s1_52 <= 4.148952598516429
- -0.9724404688970294 <= s1_53 <= 5.895039742304522
- -2.130287653354792 <= s1_54 <= 5.139539164818538
- -1.848858469230528 <= s1_55 <= 5.850085565495949
- 0.5615539098442719 <= s1_56 <= 7.393535250123797
- -3.19513405476522 <= s1_57 <= 3.86200872057979
- -1.929861459062506 <= s1_58 <= -0.2929604577235039
- -3.62170011502979 <= s1_59 <= 3.366983856843856
- -0.7215960262096308 <= s1_60 <= 6.592911485286402
- -7.518392858639587 <= s1_61 <= 0.0443335336644113
- -0.5456530651874392 <= s1_62 <= 6.242643227918838
- -2.328379014710364 <= s1_63 <= 4.457641089981976
- y1_0 <= 4.952105171368101
- y1_1 = 0
- y1_2 = 0
- y1_3 <= 3.984848757339471
- y1_4 <= 2.596337052507442
- y1_5 <= 6.005280154463163
- y1_6 <= 3.152810271785474
- y1_7 <= 3.378848453275372
- 0.0340665486166678 <= y1_8 <= 6.441565967605835
- y1_9 <= 7.398471960151199
- y1_10 <= 6.602944830937984
- y1_11 <= 4.617389373022588
- y1_12 <= 5.385704824842327
- y1_13 <= 4.33848062145497
- y1_14 <= 6.264503407368865
- 0.1533335228847674 <= y1_15 <= 7.250481186003077
+\ Note: variable lower bounds are 0 unless specified otherwise
+ xp_0 <= 0.05
+ xp_1 <= 0.05
+ xp_2 <= 0.05
+ xp_3 <= 0.05
+ xp_4 <= 0.05
+ xp_5 <= 0.05
+ xp_6 <= 0.05
+ xp_7 <= 0.05
+ xp_8 <= 0.05
+ xp_9 <= 0.05
+ xp_10 <= 0.05
+ xp_11 <= 0.05
+ xp_12 <= 0.05
+ xp_13 <= 0.05
+ xp_14 <= 0.05
+ xp_15 <= 0.05
+ xp_16 <= 0.05
+ xp_17 <= 0.05
+ xp_18 <= 0.05
+ xp_19 <= 0.05
+ xp_20 <= 0.05
+ xp_21 <= 0.05
+ xp_22 <= 0.05
+ xp_23 <= 0.05
+ xp_24 <= 0.05
+ xp_25 <= 0.05
+ xp_26 <= 0.05
+ xp_27 <= 0.05
+ xp_28 <= 0.05
+ xp_29 <= 0.05
+ xp_30 <= 0.05
+ xp_31 <= 0.05
+ xp_32 <= 0.05
+ xp_33 <= 0.05
+ xp_34 <= 0.05
+ xp_35 <= 0.05
+ xp_36 <= 0.05
+ xp_37 <= 0.05
+ xp_38 <= 0.05
+ xp_39 <= 0.05
+ xp_40 <= 0.05
+ xp_41 <= 0.05
+ xp_42 <= 0.05
+ xp_43 <= 0.05
+ xp_44 <= 0.05
+ xp_45 <= 0.05
+ xp_46 <= 0.05
+ xp_47 <= 0.05
+ xp_48 <= 0.05
+ xp_49 <= 0.05
+ xp_50 <= 0.05
+ xp_51 <= 0.05
+ xp_52 <= 0.05
+ xp_53 <= 0.05
+ xp_54 <= 0.05
+ xp_55 <= 0.05
+ xp_56 <= 0.05
+ xp_57 <= 0.05
+ xp_58 <= 0.05
+ xp_59 <= 0.05
+ xp_60 <= 0.05
+ xp_61 <= 0.05
+ xp_62 <= 0.05
+ xp_63 <= 0.05
+ xp_64 <= 0.05
+ xp_65 <= 0.05
+ xp_66 <= 0.05
+ xp_67 <= 0.05
+ xp_68 <= 0.05
+ xp_69 <= 0.05
+ xp_70 <= 0.05
+ xp_71 <= 0.05
+ xp_72 <= 0.05
+ xp_73 <= 0.05
+ xp_74 <= 0.05
+ xp_75 <= 0.05
+ xp_76 <= 0.05
+ xp_77 <= 0.05
+ xp_78 <= 0.05
+ xp_79 <= 0.05
+ xp_80 <= 0.05
+ xp_81 <= 0.05
+ xp_82 <= 0.05
+ xp_83 <= 0.05
+ xp_84 <= 0.05
+ xp_85 <= 0.05
+ xp_86 <= 0.05
+ xp_87 <= 0.05
+ xp_88 <= 0.05
+ xp_89 <= 0.05
+ xp_90 <= 0.05
+ xp_91 <= 0.05
+ xp_92 <= 0.05
+ xp_93 <= 0.05
+ xp_94 <= 0.05
+ xp_95 <= 0.05
+ xp_96 <= 0.05
+ xp_97 <= 0.05
+ xp_98 <= 0.05
+ xp_99 <= 0.05
+ xp_100 <= 0.05
+ xp_101 <= 0.05
+ xp_102 <= 0.05
+ xp_103 <= 0.05
+ xp_104 <= 0.05
+ xp_105 <= 0.05
+ xp_106 <= 0.05
+ xp_107 <= 0.05
+ xp_108 <= 0.05
+ xp_109 <= 0.05
+ xp_110 <= 0.05
+ xp_111 <= 0.05
+ xp_112 <= 0.05
+ xp_113 <= 0.05
+ xp_114 <= 0.05
+ xp_115 <= 0.05
+ xp_116 <= 0.05
+ xp_117 <= 0.05
+ xp_118 <= 0.05
+ xp_119 <= 0.05
+ xp_120 <= 0.05
+ xp_121 <= 0.05
+ xp_122 <= 0.05
+ xp_123 <= 0.05
+ xp_124 <= 0.05
+ xp_125 <= 0.05
+ xp_126 <= 0.05
+ xp_127 <= 0.05
+ xp_128 <= 0.05
+ xp_129 <= 0.05
+ xp_130 <= 0.05
+ xp_131 <= 0.05
+ xp_132 <= 0.05
+ xp_133 <= 0.05
+ xp_134 <= 0.05
+ xp_135 <= 0.05
+ xp_136 <= 0.05
+ xp_137 <= 0.05
+ xp_138 <= 0.05
+ xp_139 <= 0.05
+ xp_140 <= 0.05
+ xp_141 <= 0.05
+ xp_142 <= 0.05
+ xp_143 <= 0.05
+ xp_144 <= 0.05
+ xp_145 <= 0.05
+ xp_146 <= 0.05
+ xp_147 <= 0.0539215688593686
+ 0.1735294133424759 <= xp_148 <= 0.2735294133424759
+ 0.8401960849761962 <= xp_149 <= 0.9401960849761963
+ 0.95 <= xp_150 <= 1
+ 0.8676470637321472 <= xp_151 <= 0.9676470637321473
+ 0.5225490450859069 <= xp_152 <= 0.622549045085907
+ 0.5225490450859069 <= xp_153 <= 0.622549045085907
+ 0.5225490450859069 <= xp_154 <= 0.622549045085907
+ 0.5225490450859069 <= xp_155 <= 0.622549045085907
+ 0.1147058874368668 <= xp_156 <= 0.2147058874368667
+ xp_157 <= 0.05
+ xp_158 <= 0.05
+ xp_159 <= 0.05
+ xp_160 <= 0.05
+ xp_161 <= 0.05
+ xp_162 <= 0.05
+ xp_163 <= 0.05
+ xp_164 <= 0.05
+ xp_165 <= 0.05
+ xp_166 <= 0.05
+ xp_167 <= 0.05
+ xp_168 <= 0.05
+ xp_169 <= 0.05
+ xp_170 <= 0.05
+ xp_171 <= 0.05
+ xp_172 <= 0.05
+ xp_173 <= 0.05
+ xp_174 <= 0.05
+ 0.0990196138620377 <= xp_175 <= 0.1990196138620376
+ 0.9421568632125854 <= xp_176 <= 1
+ 0.9421568632125854 <= xp_177 <= 1
+ 0.9421568632125854 <= xp_178 <= 1
+ 0.9421568632125854 <= xp_179 <= 1
+ 0.9421568632125854 <= xp_180 <= 1
+ 0.9421568632125854 <= xp_181 <= 1
+ 0.9421568632125854 <= xp_182 <= 1
+ 0.9421568632125854 <= xp_183 <= 1
+ 0.9186274528503418 <= xp_184 <= 1
+ 0.6715686440467834 <= xp_185 <= 0.7715686440467835
+ 0.2166666805744171 <= xp_186 <= 0.3166666805744171
+ xp_187 <= 0.05
+ xp_188 <= 0.05
+ xp_189 <= 0.05
+ xp_190 <= 0.05
+ xp_191 <= 0.05
+ xp_192 <= 0.05
+ xp_193 <= 0.05
+ xp_194 <= 0.05
+ xp_195 <= 0.05
+ xp_196 <= 0.05
+ xp_197 <= 0.05
+ xp_198 <= 0.05
+ xp_199 <= 0.05
+ xp_200 <= 0.05
+ xp_201 <= 0.05
+ 0.0872549086809158 <= xp_202 <= 0.1872549086809158
+ 0.6401960968971252 <= xp_203 <= 0.7401960968971253
+ 0.9421568632125854 <= xp_204 <= 1
+ 0.9421568632125854 <= xp_205 <= 1
+ 0.7068627595901489 <= xp_206 <= 0.806862759590149
+ 0.1578431397676468 <= xp_207 <= 0.2578431397676468
+ 0.8323529481887817 <= xp_208 <= 0.9323529481887818
+ 0.9421568632125854 <= xp_209 <= 1
+ 0.9303921580314636 <= xp_210 <= 1
+ 0.7421568751335144 <= xp_211 <= 0.8421568751335144
+ 0.922549021244049 <= xp_212 <= 1
+ 0.9382352948188781 <= xp_213 <= 1
+ 0.8950980424880981 <= xp_214 <= 0.9950980424880982
+ 0.5931372761726379 <= xp_215 <= 0.693137276172638
+ 0.1029411822557449 <= xp_216 <= 0.2029411822557449
+ xp_217 <= 0.05
+ xp_218 <= 0.05
+ xp_219 <= 0.05
+ xp_220 <= 0.05
+ xp_221 <= 0.05
+ xp_222 <= 0.05
+ xp_223 <= 0.05
+ xp_224 <= 0.05
+ xp_225 <= 0.05
+ xp_226 <= 0.05
+ xp_227 <= 0.05
+ xp_228 <= 0.05
+ xp_229 <= 0.0774509806185961
+ 0.5460784554481506 <= xp_230 <= 0.6460784554481507
+ 0.9421568632125854 <= xp_231 <= 1
+ 0.9421568632125854 <= xp_232 <= 1
+ 0.679411780834198 <= xp_233 <= 0.779411780834198
+ xp_234 <= 0.0931372560560703
+ xp_235 <= 0.05
+ 0.2323529541492462 <= xp_236 <= 0.3323529541492462
+ 0.9303921580314636 <= xp_237 <= 1
+ 0.3813725531101227 <= xp_238 <= 0.4813725531101227
+ xp_239 <= 0.05
+ xp_240 <= 0.05
+ 0.2166666805744171 <= xp_241 <= 0.3166666805744171
+ 0.7578431487083435 <= xp_242 <= 0.8578431487083436
+ 0.9421568632125854 <= xp_243 <= 1
+ 0.8401960849761962 <= xp_244 <= 0.9401960849761963
+ 0.1931372553110123 <= xp_245 <= 0.2931372553110123
+ xp_246 <= 0.0539215688593686
+ xp_247 <= 0.05
+ xp_248 <= 0.05
+ xp_249 <= 0.05
+ xp_250 <= 0.05
+ xp_251 <= 0.05
+ xp_252 <= 0.05
+ xp_253 <= 0.05
+ xp_254 <= 0.05
+ xp_255 <= 0.05
+ xp_256 <= 0.05
+ 0.4205882370471954 <= xp_257 <= 0.5205882370471955
+ 0.9421568632125854 <= xp_258 <= 1
+ 0.9421568632125854 <= xp_259 <= 1
+ 0.8911764740943908 <= xp_260 <= 0.9911764740943909
+ 0.1225490242242813 <= xp_261 <= 0.2225490242242813
+ xp_262 <= 0.05
+ xp_263 <= 0.05
+ xp_264 <= 0.05
+ 0.7264706015586853 <= xp_265 <= 0.8264706015586853
+ 0.8009804010391235 <= xp_266 <= 0.9009804010391236
+ 0.0205882385373116 <= xp_267 <= 0.1205882385373116
+ xp_268 <= 0.05
+ xp_269 <= 0.05
+ 0.0480392172932625 <= xp_270 <= 0.1480392172932625
+ 0.4598039507865906 <= xp_271 <= 0.5598039507865906
+ 0.9421568632125854 <= xp_272 <= 1
+ 0.9421568632125854 <= xp_273 <= 1
+ 0.2401960909366608 <= xp_274 <= 0.3401960909366608
+ xp_275 <= 0.05
+ xp_276 <= 0.05
+ xp_277 <= 0.05
+ xp_278 <= 0.05
+ xp_279 <= 0.05
+ xp_280 <= 0.05
+ xp_281 <= 0.05
+ xp_282 <= 0.05
+ xp_283 <= 0.05
+ xp_284 <= 0.05
+ 0.5225490450859069 <= xp_285 <= 0.622549045085907
+ 0.9421568632125854 <= xp_286 <= 1
+ 0.9421568632125854 <= xp_287 <= 1
+ 0.3970588266849518 <= xp_288 <= 0.4970588266849518
+ xp_289 <= 0.05
+ xp_290 <= 0.05
+ xp_291 <= 0.05
+ xp_292 <= 0.05
+ 0.0284313753247261 <= xp_293 <= 0.1284313753247261
+ 0.7774509906768798 <= xp_294 <= 0.8774509906768799
+ 0.538235318660736 <= xp_295 <= 0.6382353186607361
+ xp_296 <= 0.05
+ xp_297 <= 0.05
+ xp_298 <= 0.05
+ xp_299 <= 0.0617647061124444
+ 0.271568638086319 <= xp_300 <= 0.371568638086319
+ 0.9382352948188781 <= xp_301 <= 1
+ 0.8754902005195617 <= xp_302 <= 0.9754902005195618
+ 0.0911764770746231 <= xp_303 <= 0.1911764770746231
+ xp_304 <= 0.05
+ xp_305 <= 0.05
+ xp_306 <= 0.05
+ xp_307 <= 0.05
+ xp_308 <= 0.05
+ xp_309 <= 0.05
+ xp_310 <= 0.05
+ xp_311 <= 0.05
+ xp_312 <= 0.05
+ 0.5225490450859069 <= xp_313 <= 0.622549045085907
+ 0.9421568632125854 <= xp_314 <= 1
+ 0.9303921580314636 <= xp_315 <= 1
+ 0.1029411822557449 <= xp_316 <= 0.2029411822557449
+ xp_317 <= 0.05
+ xp_318 <= 0.05
+ xp_319 <= 0.05
+ xp_320 <= 0.05
+ xp_321 <= 0.05
+ 0.1931372553110123 <= xp_322 <= 0.2931372553110123
+ 0.1931372553110123 <= xp_323 <= 0.2931372553110123
+ xp_324 <= 0.05
+ xp_325 <= 0.05
+ xp_326 <= 0.05
+ xp_327 <= 0.05
+ xp_328 <= 0.05
+ 0.5147059082984924 <= xp_329 <= 0.6147059082984925
+ 0.9421568632125854 <= xp_330 <= 1
+ 0.2441176593303681 <= xp_331 <= 0.344117659330368
+ xp_332 <= 0.05
+ xp_333 <= 0.05
+ xp_334 <= 0.05
+ xp_335 <= 0.05
+ xp_336 <= 0.05
+ xp_337 <= 0.05
+ xp_338 <= 0.05
+ xp_339 <= 0.05
+ xp_340 <= 0.05
+ 0.5225490450859069 <= xp_341 <= 0.622549045085907
+ 0.9421568632125854 <= xp_342 <= 1
+ 0.922549021244049 <= xp_343 <= 1
+ xp_344 <= 0.05
+ xp_345 <= 0.05
+ xp_346 <= 0.05
+ xp_347 <= 0.05
+ xp_348 <= 0.05
+ xp_349 <= 0.05
+ xp_350 <= 0.05
+ xp_351 <= 0.05
+ xp_352 <= 0.05
+ xp_353 <= 0.05
+ xp_354 <= 0.05
+ xp_355 <= 0.05
+ xp_356 <= 0.05
+ 0.357843142747879 <= xp_357 <= 0.457843142747879
+ 0.9421568632125854 <= xp_358 <= 1
+ 0.3892156898975372 <= xp_359 <= 0.4892156898975372
+ xp_360 <= 0.05
+ xp_361 <= 0.05
+ xp_362 <= 0.05
+ xp_363 <= 0.05
+ xp_364 <= 0.05
+ xp_365 <= 0.05
+ xp_366 <= 0.05
+ xp_367 <= 0.05
+ xp_368 <= 0.05
+ 0.5225490450859069 <= xp_369 <= 0.622549045085907
+ 0.9421568632125854 <= xp_370 <= 1
+ 0.5303921818733215 <= xp_371 <= 0.6303921818733216
+ xp_372 <= 0.05
+ xp_373 <= 0.05
+ xp_374 <= 0.05
+ xp_375 <= 0.05
+ xp_376 <= 0.05
+ xp_377 <= 0.05
+ xp_378 <= 0.05
+ xp_379 <= 0.05
+ xp_380 <= 0.05
+ xp_381 <= 0.05
+ xp_382 <= 0.05
+ xp_383 <= 0.05
+ xp_384 <= 0.05
+ 0.1852941185235977 <= xp_385 <= 0.2852941185235977
+ 0.9382352948188781 <= xp_386 <= 1
+ 0.8049019694328308 <= xp_387 <= 0.9049019694328309
+ 0.0245098069310188 <= xp_388 <= 0.1245098069310188
+ xp_389 <= 0.05
+ xp_390 <= 0.05
+ xp_391 <= 0.05
+ xp_392 <= 0.05
+ xp_393 <= 0.05
+ xp_394 <= 0.05
+ xp_395 <= 0.05
+ xp_396 <= 0.05
+ 0.2519607961177826 <= xp_397 <= 0.3519607961177826
+ 0.9421568632125854 <= xp_398 <= 1
+ 0.5892157077789306 <= xp_399 <= 0.6892157077789307
+ xp_400 <= 0.05
+ xp_401 <= 0.05
+ xp_402 <= 0.05
+ xp_403 <= 0.05
+ xp_404 <= 0.05
+ xp_405 <= 0.05
+ xp_406 <= 0.05
+ xp_407 <= 0.05
+ xp_408 <= 0.05
+ xp_409 <= 0.05
+ xp_410 <= 0.05
+ xp_411 <= 0.05
+ xp_412 <= 0.05
+ 0.1852941185235977 <= xp_413 <= 0.2852941185235977
+ 0.9382352948188781 <= xp_414 <= 1
+ 0.9421568632125854 <= xp_415 <= 1
+ 0.3696078479290009 <= xp_416 <= 0.4696078479290008
+ xp_417 <= 0.05
+ xp_418 <= 0.05
+ xp_419 <= 0.05
+ xp_420 <= 0.05
+ xp_421 <= 0.05
+ xp_422 <= 0.05
+ xp_423 <= 0.05
+ xp_424 <= 0.05
+ 0.0990196138620377 <= xp_425 <= 0.1990196138620376
+ 0.9421568632125854 <= xp_426 <= 1
+ 0.7421568751335144 <= xp_427 <= 0.8421568751335144
+ xp_428 <= 0.05
+ xp_429 <= 0.05
+ xp_430 <= 0.05
+ xp_431 <= 0.05
+ xp_432 <= 0.05
+ xp_433 <= 0.05
+ xp_434 <= 0.05
+ xp_435 <= 0.05
+ xp_436 <= 0.05
+ xp_437 <= 0.05
+ xp_438 <= 0.05
+ xp_439 <= 0.05
+ xp_440 <= 0.05
+ 0.5068627715110778 <= xp_441 <= 0.6068627715110779
+ 0.9421568632125854 <= xp_442 <= 1
+ 0.9421568632125854 <= xp_443 <= 1
+ 0.5186274766921997 <= xp_444 <= 0.6186274766921998
+ xp_445 <= 0.05
+ xp_446 <= 0.05
+ xp_447 <= 0.05
+ xp_448 <= 0.05
+ xp_449 <= 0.05
+ xp_450 <= 0.05
+ xp_451 <= 0.05
+ xp_452 <= 0.05
+ 0.0362745121121407 <= xp_453 <= 0.1362745121121406
+ 0.8284313797950744 <= xp_454 <= 0.9284313797950745
+ 0.9343137264251709 <= xp_455 <= 1
+ 0.1578431397676468 <= xp_456 <= 0.2578431397676468
+ xp_457 <= 0.05
+ xp_458 <= 0.05
+ xp_459 <= 0.05
+ xp_460 <= 0.05
+ xp_461 <= 0.05
+ xp_462 <= 0.05
+ xp_463 <= 0.05
+ xp_464 <= 0.05
+ xp_465 <= 0.05
+ xp_466 <= 0.05
+ xp_467 <= 0.05
+ xp_468 <= 0.0735294122248888
+ 0.7931372642517089 <= xp_469 <= 0.893137264251709
+ 0.9421568632125854 <= xp_470 <= 1
+ 0.9421568632125854 <= xp_471 <= 1
+ 0.3029411852359772 <= xp_472 <= 0.4029411852359772
+ xp_473 <= 0.05
+ xp_474 <= 0.05
+ xp_475 <= 0.05
+ xp_476 <= 0.05
+ xp_477 <= 0.05
+ xp_478 <= 0.05
+ xp_479 <= 0.05
+ xp_480 <= 0.05
+ 9.8039284348487576e-04 <= xp_481 <= 0.1009803928434849
+ 0.7617647171020507 <= xp_482 <= 0.8617647171020508
+ 0.9421568632125854 <= xp_483 <= 1
+ 0.3500000059604645 <= xp_484 <= 0.4500000059604645
+ xp_485 <= 0.05
+ xp_486 <= 0.05
+ xp_487 <= 0.05
+ xp_488 <= 0.05
+ xp_489 <= 0.05
+ xp_490 <= 0.05
+ xp_491 <= 0.05
+ xp_492 <= 0.05
+ xp_493 <= 0.05
+ xp_494 <= 0.05
+ xp_495 <= 0.05
+ 0.3068627536296845 <= xp_496 <= 0.4068627536296844
+ 0.9421568632125854 <= xp_497 <= 1
+ 0.9421568632125854 <= xp_498 <= 1
+ 0.7617647171020507 <= xp_499 <= 0.8617647171020508
+ 9.8039284348487576e-04 <= xp_500 <= 0.1009803928434849
+ xp_501 <= 0.05
+ xp_502 <= 0.05
+ xp_503 <= 0.05
+ xp_504 <= 0.05
+ xp_505 <= 0.05
+ xp_506 <= 0.05
+ xp_507 <= 0.05
+ xp_508 <= 0.05
+ xp_509 <= 0.05
+ 0.2166666805744171 <= xp_510 <= 0.3166666805744171
+ 0.8950980424880981 <= xp_511 <= 0.9950980424880982
+ 0.7578431487083435 <= xp_512 <= 0.8578431487083436
+ 0.0480392172932625 <= xp_513 <= 0.1480392172932625
+ xp_514 <= 0.05
+ xp_515 <= 0.05
+ xp_516 <= 0.05
+ xp_517 <= 0.05
+ xp_518 <= 0.05
+ xp_519 <= 0.05
+ xp_520 <= 0.05
+ xp_521 <= 0.05
+ xp_522 <= 0.05
+ 0.0401960805058479 <= xp_523 <= 0.1401960805058479
+ 0.8833333373069763 <= xp_524 <= 0.9833333373069764
+ 0.9421568632125854 <= xp_525 <= 1
+ 0.9421568632125854 <= xp_526 <= 1
+ 0.6676470756530761 <= xp_527 <= 0.7676470756530762
+ xp_528 <= 0.05
+ xp_529 <= 0.05
+ xp_530 <= 0.05
+ xp_531 <= 0.05
+ xp_532 <= 0.05
+ xp_533 <= 0.05
+ xp_534 <= 0.05
+ xp_535 <= 0.05
+ xp_536 <= 0.05
+ xp_537 <= 0.05
+ xp_538 <= 0.05
+ 0.5460784554481506 <= xp_539 <= 0.6460784554481507
+ 0.9421568632125854 <= xp_540 <= 1
+ 0.6441176652908325 <= xp_541 <= 0.7441176652908326
+ xp_542 <= 0.0617647061124444
+ xp_543 <= 0.05
+ xp_544 <= 0.05
+ xp_545 <= 0.05
+ xp_546 <= 0.05
+ xp_547 <= 0.05
+ xp_548 <= 0.05
+ xp_549 <= 0.05
+ xp_550 <= 0.05
+ 0.3303921639919281 <= xp_551 <= 0.4303921639919281
+ 0.9421568632125854 <= xp_552 <= 1
+ 0.9421568632125854 <= xp_553 <= 1
+ 0.9303921580314636 <= xp_554 <= 1
+ 0.2323529541492462 <= xp_555 <= 0.3323529541492462
+ xp_556 <= 0.05
+ xp_557 <= 0.05
+ xp_558 <= 0.05
+ xp_559 <= 0.05
+ xp_560 <= 0.05
+ xp_561 <= 0.05
+ xp_562 <= 0.05
+ xp_563 <= 0.05
+ xp_564 <= 0.05
+ xp_565 <= 0.05
+ xp_566 <= 0.05
+ xp_567 <= 0.0578431377187371
+ 0.6715686440467834 <= xp_568 <= 0.7715686440467835
+ 0.9421568632125854 <= xp_569 <= 1
+ 0.451960813999176 <= xp_570 <= 0.5519608139991761
+ xp_571 <= 0.05
+ xp_572 <= 0.05
+ xp_573 <= 0.05
+ xp_574 <= 0.05
+ xp_575 <= 0.05
+ xp_576 <= 0.05
+ xp_577 <= 0.05
+ 0.3225490272045136 <= xp_578 <= 0.4225490272045135
+ 0.9303921580314636 <= xp_579 <= 1
+ 0.9421568632125854 <= xp_580 <= 1
+ 0.9421568632125854 <= xp_581 <= 1
+ 0.5264706134796142 <= xp_582 <= 0.6264706134796143
+ xp_583 <= 0.05
+ xp_584 <= 0.05
+ xp_585 <= 0.05
+ xp_586 <= 0.05
+ xp_587 <= 0.05
+ xp_588 <= 0.05
+ xp_589 <= 0.05
+ xp_590 <= 0.05
+ xp_591 <= 0.05
+ xp_592 <= 0.05
+ xp_593 <= 0.05
+ xp_594 <= 0.05
+ xp_595 <= 0.05
+ 0.0519607856869698 <= xp_596 <= 0.1519607856869697
+ 0.5617647290229797 <= xp_597 <= 0.6617647290229798
+ 0.9382352948188781 <= xp_598 <= 1
+ 0.5147059082984924 <= xp_599 <= 0.6147059082984925
+ 0.0441176488995552 <= xp_600 <= 0.1441176488995552
+ xp_601 <= 0.05
+ xp_602 <= 0.05
+ xp_603 <= 0.05
+ xp_604 <= 0.0852941192686558
+ 0.6323529601097106 <= xp_605 <= 0.7323529601097107
+ 0.9107843160629272 <= xp_606 <= 1
+ 0.9421568632125854 <= xp_607 <= 1
+ 0.9421568632125854 <= xp_608 <= 1
+ 0.608823549747467 <= xp_609 <= 0.7088235497474671
+ 0.0323529437184334 <= xp_610 <= 0.1323529437184334
+ xp_611 <= 0.05
+ xp_612 <= 0.05
+ xp_613 <= 0.05
+ xp_614 <= 0.05
+ xp_615 <= 0.05
+ xp_616 <= 0.05
+ xp_617 <= 0.05
+ xp_618 <= 0.05
+ xp_619 <= 0.05
+ xp_620 <= 0.05
+ xp_621 <= 0.05
+ xp_622 <= 0.05
+ xp_623 <= 0.05
+ xp_624 <= 0.05
+ 0.0950980454683304 <= xp_625 <= 0.1950980454683304
+ 0.7774509906768798 <= xp_626 <= 0.8774509906768799
+ 0.9421568632125854 <= xp_627 <= 1
+ 0.6049019813537597 <= xp_628 <= 0.7049019813537598
+ 0.2950980484485626 <= xp_629 <= 0.3950980484485626
+ 0.0794117718935013 <= xp_630 <= 0.1794117718935013
+ 0.2323529541492462 <= xp_631 <= 0.3323529541492462
+ 0.9029411792755127 <= xp_632 <= 1
+ 0.9421568632125854 <= xp_633 <= 1
+ 0.9421568632125854 <= xp_634 <= 1
+ 0.9421568632125854 <= xp_635 <= 1
+ 0.9107843160629272 <= xp_636 <= 1
+ 0.0950980454683304 <= xp_637 <= 0.1950980454683304
+ xp_638 <= 0.05
+ xp_639 <= 0.05
+ xp_640 <= 0.05
+ xp_641 <= 0.05
+ xp_642 <= 0.05
+ xp_643 <= 0.05
+ xp_644 <= 0.05
+ xp_645 <= 0.05
+ xp_646 <= 0.05
+ xp_647 <= 0.05
+ xp_648 <= 0.05
+ xp_649 <= 0.05
+ xp_650 <= 0.05
+ xp_651 <= 0.05
+ xp_652 <= 0.05
+ xp_653 <= 0.05
+ xp_654 <= 0.0813725508749485
+ 0.8401960849761962 <= xp_655 <= 0.9401960849761963
+ 0.9421568632125854 <= xp_656 <= 1
+ 0.9421568632125854 <= xp_657 <= 1
+ 0.9421568632125854 <= xp_658 <= 1
+ 0.9421568632125854 <= xp_659 <= 1
+ 0.9421568632125854 <= xp_660 <= 1
+ 0.9421568632125854 <= xp_661 <= 1
+ 0.9421568632125854 <= xp_662 <= 1
+ 0.7500000119209289 <= xp_663 <= 0.850000011920929
+ 0.1696078449487686 <= xp_664 <= 0.2696078449487686
+ xp_665 <= 0.05
+ xp_666 <= 0.05
+ xp_667 <= 0.05
+ xp_668 <= 0.05
+ xp_669 <= 0.05
+ xp_670 <= 0.05
+ xp_671 <= 0.05
+ xp_672 <= 0.05
+ xp_673 <= 0.05
+ xp_674 <= 0.05
+ xp_675 <= 0.05
+ xp_676 <= 0.05
+ xp_677 <= 0.05
+ xp_678 <= 0.05
+ xp_679 <= 0.05
+ xp_680 <= 0.05
+ xp_681 <= 0.05
+ xp_682 <= 0.05
+ 0.0401960805058479 <= xp_683 <= 0.1401960805058479
+ 0.565686297416687 <= xp_684 <= 0.6656862974166871
+ 0.9421568632125854 <= xp_685 <= 1
+ 0.9421568632125854 <= xp_686 <= 1
+ 0.9421568632125854 <= xp_687 <= 1
+ 0.9421568632125854 <= xp_688 <= 1
+ 0.9421568632125854 <= xp_689 <= 1
+ 0.7813725590705871 <= xp_690 <= 0.8813725590705872
+ 0.0362745121121407 <= xp_691 <= 0.1362745121121406
+ xp_692 <= 0.05
+ xp_693 <= 0.05
+ xp_694 <= 0.05
+ xp_695 <= 0.05
+ xp_696 <= 0.05
+ xp_697 <= 0.05
+ xp_698 <= 0.05
+ xp_699 <= 0.05
+ xp_700 <= 0.05
+ xp_701 <= 0.05
+ xp_702 <= 0.05
+ xp_703 <= 0.05
+ xp_704 <= 0.05
+ xp_705 <= 0.05
+ xp_706 <= 0.05
+ xp_707 <= 0.05
+ xp_708 <= 0.05
+ xp_709 <= 0.05
+ xp_710 <= 0.05
+ xp_711 <= 0.05
+ xp_712 <= 0.05
+ xp_713 <= 0.05
+ xp_714 <= 0.05
+ xp_715 <= 0.05
+ xp_716 <= 0.05
+ xp_717 <= 0.05
+ xp_718 <= 0.05
+ xp_719 <= 0.05
+ xp_720 <= 0.05
+ xp_721 <= 0.05
+ xp_722 <= 0.05
+ xp_723 <= 0.05
+ xp_724 <= 0.05
+ xp_725 <= 0.05
+ xp_726 <= 0.05
+ xp_727 <= 0.05
+ xp_728 <= 0.05
+ xp_729 <= 0.05
+ xp_730 <= 0.05
+ xp_731 <= 0.05
+ xp_732 <= 0.05
+ xp_733 <= 0.05
+ xp_734 <= 0.05
+ xp_735 <= 0.05
+ xp_736 <= 0.05
+ xp_737 <= 0.05
+ xp_738 <= 0.05
+ xp_739 <= 0.05
+ xp_740 <= 0.05
+ xp_741 <= 0.05
+ xp_742 <= 0.05
+ xp_743 <= 0.05
+ xp_744 <= 0.05
+ xp_745 <= 0.05
+ xp_746 <= 0.05
+ xp_747 <= 0.05
+ xp_748 <= 0.05
+ xp_749 <= 0.05
+ xp_750 <= 0.05
+ xp_751 <= 0.05
+ xp_752 <= 0.05
+ xp_753 <= 0.05
+ xp_754 <= 0.05
+ xp_755 <= 0.05
+ xp_756 <= 0.05
+ xp_757 <= 0.05
+ xp_758 <= 0.05
+ xp_759 <= 0.05
+ xp_760 <= 0.05
+ xp_761 <= 0.05
+ xp_762 <= 0.05
+ xp_763 <= 0.05
+ xp_764 <= 0.05
+ xp_765 <= 0.05
+ xp_766 <= 0.05
+ xp_767 <= 0.05
+ xp_768 <= 0.05
+ xp_769 <= 0.05
+ xp_770 <= 0.05
+ xp_771 <= 0.05
+ xp_772 <= 0.05
+ xp_773 <= 0.05
+ xp_774 <= 0.05
+ xp_775 <= 0.05
+ xp_776 <= 0.05
+ xp_777 <= 0.05
+ xp_778 <= 0.05
+ xp_779 <= 0.05
+ xp_780 <= 0.05
+ xp_781 <= 0.05
+ xp_782 <= 0.05
+ xp_783 <= 0.05
+ t <= 0.05
+ 3.024109249211817 <= s1_0 <= 6.087788538314819
+ -0.130796865908045 <= s1_1 <= 3.55523009689538
+ 4.941143431127487 <= s1_2 <= 8.981188924610056
+ 1.383405222181997 <= s1_3 <= 4.876498529060065
+ 1.185585588485358 <= s1_4 <= 4.641235430259142
+ 4.812485090057764 <= s1_5 <= 8.999053145951287
+ -3.094268958117481 <= s1_6 <= 0.6024830231258749
+ -5.443230258403957 <= s1_7 <= -2.229130008212586
+ -0.1386110449480285 <= s1_8 <= 3.243236713864758
+ 3.274005440393148 <= s1_9 <= 7.460995132622915
+ -4.110320357225574 <= s1_10 <= 0.00495110546463007
+ -1.688949803017057 <= s1_11 <= 1.630666672740919
+ -1.007059243607752 <= s1_12 <= 2.809428749769249
+ 1.927516072004958 <= s1_13 <= 5.307273894156246
+ -2.497652234565694 <= s1_14 <= 1.53221120932267
+ -5.280899545987318 <= s1_15 <= -1.461811193742197
+ -5.618997505882641 <= s1_16 <= -1.553590543072431
+ 0.0735614110737863 <= s1_17 <= 3.513873975335284
+ -4.44526705564139 <= s1_18 <= 0.1176445456742936
+ -1.545919921636426 <= s1_19 <= -0.6858241322863012
+ -2.714470004075539 <= s1_20 <= 1.533387286146477
+ -0.4883717347500731 <= s1_21 <= 2.902496026009845
+ -9.266586707018762 <= s1_22 <= -5.511833627470848
+ -17.66601845217223 <= s1_23 <= -12.15470252024933
+ -2.554659710821931 <= s1_24 <= 1.643801450158166
+ 3.374480585417569 <= s1_25 <= 7.232102265958413
+ -5.810442097490247 <= s1_26 <= -1.753718272785187
+ -0.6988649576117512 <= s1_27 <= 2.670215304722834
+ -3.311557669137646 <= s1_28 <= 0.8254617741806509
+ -0.5783697771736938 <= s1_29 <= 3.211723923737465
+ -2.731480515278525 <= s1_30 <= 1.039616557876066
+ -5.179598684116437 <= s1_31 <= -0.8113547705564805
+ -1.267035939735017 <= s1_32 <= 1.861875837608397
+ -4.265350668385472 <= s1_33 <= 0.0569710395001852
+ -3.009052944577599 <= s1_34 <= 0.5923184677210021
+ -3.607153460635014 <= s1_35 <= -0.1387075618554299
+ -4.302795762110237 <= s1_36 <= 0.4423334642579508
+ 0.7579138482771688 <= s1_37 <= 4.39198803611994
+ -8.945833969162091 <= s1_38 <= -4.702947918106588
+ -0.4227214599142517 <= s1_39 <= 3.099280790391747
+ -1.116642443866972 <= s1_40 <= 2.486523237539986
+ 0.9601797435556314 <= s1_41 <= 4.301515878482745
+ -4.132736528181012 <= s1_42 <= -0.2456618367536425
+ -4.968102163056434 <= s1_43 <= -1.00967334610352
+ -1.290741980277319 <= s1_44 <= 2.117484134361217
+ -1.347412548008372 <= s1_45 <= 1.718280484164201
+ -4.106469084962587 <= s1_46 <= -0.5269920951833615
+ -2.456389208235827 <= s1_47 <= 0.5388892102859333
+ -4.173022455675603 <= s1_48 <= 0.1790862202392693
+ -2.670029411944418 <= s1_49 <= 1.666919479539363
+ -2.96647917242845 <= s1_50 <= 0.3750192040450893
+ -5.038939531130705 <= s1_51 <= -0.5596248885518875
+ -1.648867281921259 <= s1_52 <= 2.201792638101754
+ 4.804872951075293 <= s1_53 <= 8.437040075044139
+ 2.316263486564846 <= s1_54 <= 6.155360144565145
+ -0.743620105546368 <= s1_55 <= 3.301274013204969
+ -0.4201437385313387 <= s1_56 <= 3.154071459761395
+ -3.23995955232764 <= s1_57 <= 0.4471844680155641
+ -1.050884247672323 <= s1_58 <= -0.1995785411672748
+ -2.494007894983145 <= s1_59 <= 1.147468493529054
+ -0.5258822056513015 <= s1_60 <= 3.334918743495958
+ -4.194829790323531 <= s1_61 <= -0.2216806178756396
+ 0.6717381702735024 <= s1_62 <= 4.277001748521047
+ -1.383308280391086 <= s1_63 <= 2.159627572525829
+ 3.024109249211817 <= y1_0 <= 6.087788538314819
+ y1_1 <= 3.55523009689538
+ 4.941143431127487 <= y1_2 <= 8.981188924610056
+ 1.383405222181997 <= y1_3 <= 4.876498529060065
+ 1.185585588485358 <= y1_4 <= 4.641235430259142
+ 4.812485090057764 <= y1_5 <= 8.999053145951287
+ y1_6 <= 0.6024830231258749
+ y1_7 = 0
+ y1_8 <= 3.243236713864758
+ 3.274005440393148 <= y1_9 <= 7.460995132622915
+ y1_10 <= 0.00495110546463007
+ y1_11 <= 1.630666672740919
+ y1_12 <= 2.809428749769249
+ 1.927516072004958 <= y1_13 <= 5.307273894156246
+ y1_14 <= 1.53221120932267
+ y1_15 = 0
  y1_16 = 0
- y1_17 <= 5.323132023912136
- y1_18 <= 3.312025882309645
+ 0.0735614110737863 <= y1_17 <= 3.513873975335284
+ y1_18 <= 0.1176445456742936
  y1_19 = 0
- y1_20 <= 0.8333176086110292
- y1_21 <= 5.449601488048602
- y1_22 <= 3.86085162349653
- y1_23 <= 6.234242770248631
- y1_24 <= 3.232131551484228
- y1_25 <= 6.805226600683936
- y1_26 <= 4.482667361202519
- 0.4060132443547948 <= y1_27 <= 6.822774596968741
- y1_28 <= 7.540239605776253
- y1_29 <= 5.794646073660028
- y1_30 <= 6.378612054171911
- y1_31 <= 7.545233323431829
- 0.0139888345917019 <= y1_32 <= 6.126104874376955
- y1_33 <= 3.660527190652182
- y1_34 <= 3.9250995838897
- y1_35 <= 2.667337125460493
- 0.140391749268014 <= y1_36 <= 8.704550570997725
- y1_37 <= 4.631337844899891
- y1_38 <= 7.581298546536718
- y1_39 <= 4.731288078004597
- y1_40 <= 6.016990431957126
- y1_41 <= 5.250234239934813
- y1_42 <= 6.488349003272334
- y1_43 <= 4.918857919345798
- y1_44 <= 5.841010686385213
- y1_45 <= 5.749310572949723
- y1_46 <= 4.393299931175216
- 0.0476676354464791 <= y1_47 <= 5.860400373950847
- y1_48 <= 3.944439273144219
- y1_49 <= 4.122251826961245
- y1_50 <= 3.825703185579451
- y1_51 <= 1.40930445686637
- y1_52 <= 4.148952598516429
- y1_53 <= 5.895039742304522
- y1_54 <= 5.139539164818538
- y1_55 <= 5.850085565495949
- 0.5615539098442719 <= y1_56 <= 7.393535250123797
- y1_57 <= 3.86200872057979
+ y1_20 <= 1.533387286146477
+ y1_21 <= 2.902496026009845
+ y1_22 = 0
+ y1_23 = 0
+ y1_24 <= 1.643801450158166
+ 3.374480585417569 <= y1_25 <= 7.232102265958413
+ y1_26 = 0
+ y1_27 <= 2.670215304722834
+ y1_28 <= 0.8254617741806509
+ y1_29 <= 3.211723923737465
+ y1_30 <= 1.039616557876066
+ y1_31 = 0
+ y1_32 <= 1.861875837608397
+ y1_33 <= 0.0569710395001852
+ y1_34 <= 0.5923184677210021
+ y1_35 = 0
+ y1_36 <= 0.4423334642579508
+ 0.7579138482771688 <= y1_37 <= 4.39198803611994
+ y1_38 = 0
+ y1_39 <= 3.099280790391747
+ y1_40 <= 2.486523237539986
+ 0.9601797435556314 <= y1_41 <= 4.301515878482745
+ y1_42 = 0
+ y1_43 = 0
+ y1_44 <= 2.117484134361217
+ y1_45 <= 1.718280484164201
+ y1_46 = 0
+ y1_47 <= 0.5388892102859333
+ y1_48 <= 0.1790862202392693
+ y1_49 <= 1.666919479539363
+ y1_50 <= 0.3750192040450893
+ y1_51 = 0
+ y1_52 <= 2.201792638101754
+ 4.804872951075293 <= y1_53 <= 8.437040075044139
+ 2.316263486564846 <= y1_54 <= 6.155360144565145
+ y1_55 <= 3.301274013204969
+ y1_56 <= 3.154071459761395
+ y1_57 <= 0.4471844680155641
  y1_58 = 0
- y1_59 <= 3.366983856843856
- y1_60 <= 6.592911485286402
- y1_61 <= 0.0443335336644113
- y1_62 <= 6.242643227918838
- y1_63 <= 4.457641089981976
- -13.34040383904419 <= s2_0 <= 25.1294253069166
- -12.13819562969097 <= s2_1 <= 24.65851606183109
- -16.19896892253377 <= s2_2 <= 4.17609121317931
- -14.08589389011588 <= s2_3 <= 5.211735074913306
- -18.47182864716958 <= s2_4 <= 21.46528070419397
- -18.53848734052048 <= s2_5 <= 24.18162155174294
- -14.74459778739217 <= s2_6 <= 23.80194284142751
- -12.34209326048396 <= s2_7 <= 19.66271834737137
- -16.87193727036019 <= s2_8 <= 21.58749796559547
- -13.03834804967202 <= s2_9 <= 22.9723851237708
- -12.17363928974083 <= s2_10 <= 28.2340943713442
- -13.43198941634713 <= s2_11 <= 20.31031532389492
- -17.13468130909114 <= s2_12 <= 20.19325486316682
- -12.27469118516819 <= s2_13 <= 26.64929650885735
- -10.85039185567788 <= s2_14 <= 23.94225446602536
- -25.03109664684617 <= s2_15 <= 16.38144548176055
- -29.93300933256136 <= s2_16 <= 19.6121126178446
- -15.45545703844651 <= s2_17 <= 22.72294695583097
- -17.73749424698068 <= s2_18 <= 20.39976390139327
- -13.52672374024816 <= s2_19 <= 18.91782042113521
- -17.85724597916382 <= s2_20 <= 11.91504365767377
- -16.98319843615357 <= s2_21 <= 20.32532498910454
- -19.39515800563879 <= s2_22 <= 22.63276806532486
- -20.59368964774366 <= s2_23 <= 17.37303558292964
- -14.50932101628202 <= s2_24 <= 18.10309055792798
- -15.65485016273795 <= s2_25 <= 22.27913216349043
- -19.65981732609523 <= s2_26 <= 14.22713618470078
- -13.02715632425754 <= s2_27 <= 3.39259523052287
- -16.06280738923674 <= s2_28 <= 29.70507114419462
- -12.74423489103068 <= s2_29 <= 24.51332316181806
- -17.32017155321574 <= s2_30 <= 23.82730882381642
- -14.74493007835403 <= s2_31 <= 18.5087423159287
- -18.14991649466324 <= s2_32 <= 21.25382490917825
- -11.07097119892618 <= s2_33 <= 19.54240247649152
- -10.35716242696434 <= s2_34 <= 18.79059337844836
- -13.36550167589659 <= s2_35 <= 26.05663167199416
- -13.36131283581588 <= s2_36 <= 19.03390046829986
- -10.88248365518629 <= s2_37 <= 24.16054369418493
- -8.353660109940124 <= s2_38 <= 29.09327417020294
- -23.89885102832296 <= s2_39 <= 17.46017436511318
- -15.88682837411007 <= s2_40 <= 24.01693164209373
- -18.85185360102713 <= s2_41 <= 18.53941996738196
- -21.48700660833627 <= s2_42 <= 18.61334124443896
- -11.56091176701897 <= s2_43 <= 20.03097769836779
- -19.96278751620893 <= s2_44 <= 20.62316182578241
- -15.39386054618176 <= s2_45 <= 14.72644812262965
- -14.99265449987276 <= s2_46 <= 21.70309523063203
- -13.64833270567888 <= s2_47 <= 28.30321146275794
- -14.46955233949843 <= s2_48 <= 23.19179105690349
- -14.17063752538207 <= s2_49 <= 7.117867718589209
- -16.47512378797233 <= s2_50 <= 23.50057418331354
- -12.52188116821209 <= s2_51 <= 19.39911535293266
- -15.80347336444993 <= s2_52 <= 22.05760878380332
- -19.01887994543836 <= s2_53 <= 29.59331695303413
- -20.70806943945654 <= s2_54 <= 22.48155098985011
- -15.61417136972564 <= s2_55 <= 22.80359659769328
- -14.50419682113366 <= s2_56 <= 18.28633247932723
- -15.37726942175292 <= s2_57 <= 22.50068738684502
- -12.88574329749232 <= s2_58 <= 19.89104847887907
- -16.95892739852338 <= s2_59 <= 20.92385468327194
- -15.84136181627666 <= s2_60 <= 24.76451606561533
- -16.06331465562068 <= s2_61 <= 21.37993443482536
- -23.47999595827021 <= s2_62 <= 17.30471529869347
- -14.27023042616338 <= s2_63 <= 21.58610122053706
- y2_0 <= 25.1294253069166
- y2_1 <= 24.65851606183109
- y2_2 <= 4.17609121317931
- y2_3 <= 5.211735074913306
- y2_4 <= 21.46528070419397
- y2_5 <= 24.18162155174294
- y2_6 <= 23.80194284142751
- y2_7 <= 19.66271834737137
- y2_8 <= 21.58749796559547
- y2_9 <= 22.9723851237708
- y2_10 <= 28.2340943713442
- y2_11 <= 20.31031532389492
- y2_12 <= 20.19325486316682
- y2_13 <= 26.64929650885735
- y2_14 <= 23.94225446602536
- y2_15 <= 16.38144548176055
- y2_16 <= 19.6121126178446
- y2_17 <= 22.72294695583097
- y2_18 <= 20.39976390139327
- y2_19 <= 18.91782042113521
- y2_20 <= 11.91504365767377
- y2_21 <= 20.32532498910454
- y2_22 <= 22.63276806532486
- y2_23 <= 17.37303558292964
- y2_24 <= 18.10309055792798
- y2_25 <= 22.27913216349043
- y2_26 <= 14.22713618470078
- y2_27 <= 3.39259523052287
- y2_28 <= 29.70507114419462
- y2_29 <= 24.51332316181806
- y2_30 <= 23.82730882381642
- y2_31 <= 18.5087423159287
- y2_32 <= 21.25382490917825
- y2_33 <= 19.54240247649152
- y2_34 <= 18.79059337844836
- y2_35 <= 26.05663167199416
- y2_36 <= 19.03390046829986
- y2_37 <= 24.16054369418493
- y2_38 <= 29.09327417020294
- y2_39 <= 17.46017436511318
- y2_40 <= 24.01693164209373
- y2_41 <= 18.53941996738196
- y2_42 <= 18.61334124443896
- y2_43 <= 20.03097769836779
- y2_44 <= 20.62316182578241
- y2_45 <= 14.72644812262965
- y2_46 <= 21.70309523063203
- y2_47 <= 28.30321146275794
- y2_48 <= 23.19179105690349
- y2_49 <= 7.117867718589209
- y2_50 <= 23.50057418331354
- y2_51 <= 19.39911535293266
- y2_52 <= 22.05760878380332
- y2_53 <= 29.59331695303413
- y2_54 <= 22.48155098985011
- y2_55 <= 22.80359659769328
- y2_56 <= 18.28633247932723
- y2_57 <= 22.50068738684502
- y2_58 <= 19.89104847887907
- y2_59 <= 20.92385468327194
- y2_60 <= 24.76451606561533
- y2_61 <= 21.37993443482536
- y2_62 <= 17.30471529869347
- y2_63 <= 21.58610122053706
- -131.2754000182056 <= z_0 <= 78.07709701878736
- -144.7463303628105 <= z_1 <= 94.894108011562
- -111.2812809857483 <= z_2 <= 91.69167590972606
- -124.5122047244026 <= z_3 <= 88.23594331731252
- -131.6623374240779 <= z_4 <= 98.27901592353615
- -121.0703700956138 <= z_5 <= 101.0166273841996
- -180.5828203550143 <= z_6 <= 78.32354690257031
- -143.2529895967945 <= z_7 <= 98.11308859859014
- -113.1194654489255 <= z_8 <= 77.58334326559253
- -114.8624947257655 <= z_9 <= 93.8574183225271
+ y1_59 <= 1.147468493529054
+ y1_60 <= 3.334918743495958
+ y1_61 = 0
+ 0.6717381702735024 <= y1_62 <= 4.277001748521047
+ y1_63 <= 2.159627572525829
+ -1.772069403105123 <= s2_0 <= 11.29247686032507
+ -2.368285721020937 <= s2_1 <= 9.680665382752716
+ -9.137922624540261 <= s2_2 <= -0.6651566368324291
+ -8.180852438258777 <= s2_3 <= -0.6768059952204657
+ -9.731537211602886 <= s2_4 <= 4.53207884349494
+ -6.788324755962365 <= s2_5 <= 8.267947061444602
+ -3.338692132563978 <= s2_6 <= 8.16005482989342
+ -0.2445040887323118 <= s2_7 <= 11.62552295525642
+ -9.618652073448102 <= s2_8 <= 3.888114198248826
+ -1.687697052192296 <= s2_9 <= 11.62138806671657
+ -6.258666699008275 <= s2_10 <= 8.194331365013102
+ -2.723150124934579 <= s2_11 <= 8.137378783723879
+ -7.768904106511749 <= s2_12 <= 4.657219727970021
+ -5.865400313767546 <= s2_13 <= 8.290544541348819
+ -0.4442330789624505 <= s2_14 <= 10.79813796317165
+ -3.994523152017951 <= s2_15 <= 10.08401831303437
+ -16.76212330913519 <= s2_16 <= -0.607742581593941
+ -7.981078047195939 <= s2_17 <= 7.071583137887106
+ -5.419254919185493 <= s2_18 <= 9.242702232817404
+ -4.110533389039688 <= s2_19 <= 6.968643198053115
+ -4.363081559975579 <= s2_20 <= 6.216537582576956
+ -4.037940168849689 <= s2_21 <= 9.200993489538085
+ -7.421052269779703 <= s2_22 <= 8.319027197061994
+ -7.353512071244521 <= s2_23 <= 4.132230155007829
+ -5.018627202990979 <= s2_24 <= 5.402940513667845
+ -7.498248677045288 <= s2_25 <= 4.518477524574943
+ -9.860186678895928 <= s2_26 <= 1.993720279803814
+ -6.538858295437944 <= s2_27 <= -0.3242597882033387
+ -5.192672019586649 <= s2_28 <= 8.160001899021463
+ -0.5722390867245526 <= s2_29 <= 13.15005308190726
+ -3.179543835357666 <= s2_30 <= 11.21656390373432
+ -6.026746124068525 <= s2_31 <= 5.372864018729963
+ -5.25128200318541 <= s2_32 <= 6.494147101535468
+ -1.277917554197101 <= s2_33 <= 9.810448374664274
+ -6.630811361254064 <= s2_34 <= 5.148039226688734
+ -8.87613016027451 <= s2_35 <= 6.250436587719186
+ -7.762140023832961 <= s2_36 <= 4.285997417805789
+ -0.2353144947993644 <= s2_37 <= 11.97477550577025
+ -0.038425570686603 <= s2_38 <= 13.02049949015379
+ -6.882665148387269 <= s2_39 <= 6.787162367737801
+ -7.690355752748771 <= s2_40 <= 5.796266273674334
+ -6.71633231376563 <= s2_41 <= 5.929568845774895
+ -11.79570691360853 <= s2_42 <= 5.213420495963756
+ -1.723544244950133 <= s2_43 <= 11.47382266793457
+ -7.412591740145523 <= s2_44 <= 7.221962846318821
+ -2.452606643578348 <= s2_45 <= 5.93612412853362
+ -6.163062166290967 <= s2_46 <= 8.090966227816939
+ -3.961286522571447 <= s2_47 <= 10.2825714328308
+ -0.8645602323532806 <= s2_48 <= 13.32837043559124
+ -8.365799234356269 <= s2_49 <= -0.2693337877492183
+ -8.198936885321295 <= s2_50 <= 6.626039245048396
+ -5.359672620178674 <= s2_51 <= 4.503453302846802
+ -6.417335875936815 <= s2_52 <= 5.232075785684789
+ -7.40363676026239 <= s2_53 <= 8.438906757067882
+ -4.375188577897386 <= s2_54 <= 8.726714077281116
+ -9.503011955792926 <= s2_55 <= 3.937868600334579
+ -4.388755129148931 <= s2_56 <= 6.384843190966605
+ -7.71634441001728 <= s2_57 <= 6.133223850001926
+ -1.390850784626259 <= s2_58 <= 11.00526052078663
+ -0.0718468747029055 <= s2_59 <= 13.58979262352342
+ -5.731787539948916 <= s2_60 <= 7.210977338585266
+ -7.789463311145179 <= s2_61 <= 5.992113763039287
+ -4.150025032089392 <= s2_62 <= 11.67432120639674
+ -3.988328090729095 <= s2_63 <= 7.865988233660505
+ y2_0 <= 11.29247686032507
+ y2_1 <= 9.680665382752716
+ y2_2 = 0
+ y2_3 = 0
+ y2_4 <= 4.53207884349494
+ y2_5 <= 8.267947061444602
+ y2_6 <= 8.16005482989342
+ y2_7 <= 11.62552295525642
+ y2_8 <= 3.888114198248826
+ y2_9 <= 11.62138806671657
+ y2_10 <= 8.194331365013102
+ y2_11 <= 8.137378783723879
+ y2_12 <= 4.657219727970021
+ y2_13 <= 8.290544541348819
+ y2_14 <= 10.79813796317165
+ y2_15 <= 10.08401831303437
+ y2_16 = 0
+ y2_17 <= 7.071583137887106
+ y2_18 <= 9.242702232817404
+ y2_19 <= 6.968643198053115
+ y2_20 <= 6.216537582576956
+ y2_21 <= 9.200993489538085
+ y2_22 <= 8.319027197061994
+ y2_23 <= 4.132230155007829
+ y2_24 <= 5.402940513667845
+ y2_25 <= 4.518477524574943
+ y2_26 <= 1.993720279803814
+ y2_27 = 0
+ y2_28 <= 8.160001899021463
+ y2_29 <= 13.15005308190726
+ y2_30 <= 11.21656390373432
+ y2_31 <= 5.372864018729963
+ y2_32 <= 6.494147101535468
+ y2_33 <= 9.810448374664274
+ y2_34 <= 5.148039226688734
+ y2_35 <= 6.250436587719186
+ y2_36 <= 4.285997417805789
+ y2_37 <= 11.97477550577025
+ y2_38 <= 13.02049949015379
+ y2_39 <= 6.787162367737801
+ y2_40 <= 5.796266273674334
+ y2_41 <= 5.929568845774895
+ y2_42 <= 5.213420495963756
+ y2_43 <= 11.47382266793457
+ y2_44 <= 7.221962846318821
+ y2_45 <= 5.93612412853362
+ y2_46 <= 8.090966227816939
+ y2_47 <= 10.2825714328308
+ y2_48 <= 13.32837043559124
+ y2_49 = 0
+ y2_50 <= 6.626039245048396
+ y2_51 <= 4.503453302846802
+ y2_52 <= 5.232075785684789
+ y2_53 <= 8.438906757067882
+ y2_54 <= 8.726714077281116
+ y2_55 <= 3.937868600334579
+ y2_56 <= 6.384843190966605
+ y2_57 <= 6.133223850001926
+ y2_58 <= 11.00526052078663
+ y2_59 <= 13.58979262352342
+ y2_60 <= 7.210977338585266
+ y2_61 <= 5.992113763039287
+ y2_62 <= 11.67432120639674
+ y2_63 <= 7.865988233660505
+ -39.32457400446252 <= z_0 <= 35.76478913809753
+ -52.81068173759354 <= z_1 <= 32.34504123729555
+ -38.00477179447975 <= z_2 <= 30.50440785568371
+ -44.60848996585553 <= z_3 <= 29.95594127246531
+ -50.24959601444465 <= z_4 <= 35.56052069418529
+ -45.02499647433179 <= z_5 <= 34.70843807616883
+ -63.60089122828116 <= z_6 <= 26.33046580039781
+ -48.0449636741678 <= z_7 <= 37.2349712264888
+ -38.43555449851172 <= z_8 <= 28.8685957385118
+ -38.49668948828625 <= z_9 <= 33.00605841165383
 Binaries
- a1_0 a1_3 a1_4 a1_5 a1_6 a1_7 a1_9 a1_10 a1_11 a1_12 a1_13 a1_14 a1_17
- a1_18 a1_20 a1_21 a1_22 a1_23 a1_24 a1_25 a1_26 a1_28 a1_29 a1_30 a1_31
- a1_33 a1_34 a1_35 a1_37 a1_38 a1_39 a1_40 a1_41 a1_42 a1_43 a1_44 a1_45
- a1_46 a1_48 a1_49 a1_50 a1_51 a1_52 a1_53 a1_54 a1_55 a1_57 a1_59 a1_60
- a1_61 a1_62 a1_63 a2_0 a2_1 a2_2 a2_3 a2_4 a2_5 a2_6 a2_7 a2_8 a2_9 a2_10
- a2_11 a2_12 a2_13 a2_14 a2_15 a2_16 a2_17 a2_18 a2_19 a2_20 a2_21 a2_22
- a2_23 a2_24 a2_25 a2_26 a2_27 a2_28 a2_29 a2_30 a2_31 a2_32 a2_33 a2_34
- a2_35 a2_36 a2_37 a2_38 a2_39 a2_40 a2_41 a2_42 a2_43 a2_44 a2_45 a2_46
- a2_47 a2_48 a2_49 a2_50 a2_51 a2_52 a2_53 a2_54 a2_55 a2_56 a2_57 a2_58
- a2_59 a2_60 a2_61 a2_62 a2_63 c_0 c_1 c_2 c_3 c_4 c_6 c_7 c_8 c_9
+ a1_1 a1_6 a1_8 a1_10 a1_11 a1_12 a1_14 a1_18 a1_20 a1_21 a1_24 a1_27 a1_28
+ a1_29 a1_30 a1_32 a1_33 a1_34 a1_36 a1_39 a1_40 a1_44 a1_45 a1_47 a1_48
+ a1_49 a1_50 a1_52 a1_55 a1_56 a1_57 a1_59 a1_60 a1_63 a2_0 a2_1 a2_4 a2_5
+ a2_6 a2_7 a2_8 a2_9 a2_10 a2_11 a2_12 a2_13 a2_14 a2_15 a2_17 a2_18 a2_19
+ a2_20 a2_21 a2_22 a2_23 a2_24 a2_25 a2_26 a2_28 a2_29 a2_30 a2_31 a2_32
+ a2_33 a2_34 a2_35 a2_36 a2_37 a2_38 a2_39 a2_40 a2_41 a2_42 a2_43 a2_44
+ a2_45 a2_46 a2_47 a2_48 a2_50 a2_51 a2_52 a2_53 a2_54 a2_55 a2_56 a2_57
+ a2_58 a2_59 a2_60 a2_61 a2_62 a2_63 c_1 c_2 c_3 c_4 c_5 c_6 c_7 c_8 c_9
 End
