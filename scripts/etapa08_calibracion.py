@@ -87,13 +87,12 @@ def fila_desde_resultado(arq, eps, pos, res, nombre_solver, limite_s):
 
 
 def imprimir_resumen(filas):
-    """Resumen por (arquitectura, eps, solver): fracciones y tiempo mediano."""
+    """Resumen por (arquitectura, eps, solver): conteos, fracciones y tiempo mediano."""
     print("")
     print("-" * 64)
     print("RESUMEN POR (ARQUITECTURA, EPS, SOLVER)")
     print("-" * 64)
-    print(f"{'arq':<8}{'eps':>6}{'solver':<8}{'n':>4}{'infactible':>12}"
-          f"{'adversarial':>13}{'limite':>8}{'t_mediana_s':>13}")
+    print(f"{'arq':<8}{'eps':>6} {'solver':<8}{'n':>4}{'n_inf':>6}{'n_adv':>6}{'n_lim':>6}{'infactible':>12}{'adversarial':>13}{'limite':>8}{'t_mediana_s':>13}")
     grupos = {}
     for fila in filas:
         clave = (fila["arquitectura"], fila["eps"], fila["solver"])
@@ -105,8 +104,7 @@ def imprimir_resumen(filas):
         n_limite = sum(str(f["estado"]).startswith("LIMITE_TIEMPO") for f in grupo)
         tiempos = [f["tiempo_s"] for f in grupo if f["tiempo_s"] is not None]
         t_mediana = float(np.median(tiempos)) if tiempos else float("nan")
-        print(f"{arq:<8}{eps:>6g}{solver:<8}{n:>4}{n_infactibles / n:>12.2f}"
-              f"{n_adversarial / n:>13.2f}{n_limite / n:>8.2f}{t_mediana:>13.2f}")
+        print(f"{arq:<8}{eps:>6g} {solver:<8}{n:>4}{n_infactibles:>6}{n_adversarial:>6}{n_limite:>6}{n_infactibles / n:>12.2f}{n_adversarial / n:>13.2f}{n_limite / n:>8.2f}{t_mediana:>13.2f}")
 
 
 def main():

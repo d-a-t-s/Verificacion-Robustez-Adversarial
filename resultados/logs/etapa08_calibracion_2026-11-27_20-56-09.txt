@@ -1,0 +1,108 @@
+=== Log iniciado: etapa08_calibracion | 2026-11-27 20:56:09 ===
+=== Archivo de log: C:\Users\dtama\Desktop\Verificacion-Robustez-Adversarial\resultados\logs\etapa08_calibracion_2026-11-27_20-56-09.txt ===
+================================================================
+ETAPA 8: CALIBRACIÓN DE INSTANCIAS
+================================================================
+Parte B (épsilon) | arquitecturas: ['c64x2'] | eps: [0.02, 0.05, 0.1, 0.15, 0.2]
+n_imagenes: 3 | limite: 300.0 s | solvers: ['gurobi'] | threads: 10 | semilla: 42
+Instancias previstas: 15 | resoluciones previstas: 15
+
+--- Instancia 1 de 15: c64x2, eps = 0.02, posicion = 0 ---
+Set parameter Username
+Set parameter LicenseID to value 2870067
+Academic license - for non-commercial use only - expires 2027-09-30
+Set parameter LogToConsole to value 0
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1119 variables, 68 binarias, 2007 restricciones | inestables {1: 14, 2: 45}
+    gurobi: estado=INFACTIBLE | tiempo=2.204 s | objetivo=NA | mipgap=NA % | n_binarias=68 | inestables=59
+
+--- Instancia 2 de 15: c64x2, eps = 0.02, posicion = 1 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1119 variables, 68 binarias, 1994 restricciones | inestables {1: 11, 2: 48}
+    gurobi: estado=INFACTIBLE | tiempo=10.083 s | objetivo=NA | mipgap=NA % | n_binarias=68 | inestables=59
+
+--- Instancia 3 de 15: c64x2, eps = 0.02, posicion = 2 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1108 variables, 57 binarias, 1952 restricciones | inestables {1: 12, 2: 36}
+    gurobi: estado=INFACTIBLE | tiempo=0.926 s | objetivo=NA | mipgap=NA % | n_binarias=57 | inestables=48
+
+--- Instancia 4 de 15: c64x2, eps = 0.05, posicion = 0 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1152 variables, 101 binarias, 2112 restricciones | inestables {1: 28, 2: 64}
+    gurobi: estado=LIMITE_TIEMPO_SIN_SOLUCION | tiempo=300.111 s | objetivo=NA | mipgap=NA % | n_binarias=101 | inestables=92
+
+--- Instancia 5 de 15: c64x2, eps = 0.05, posicion = 1 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1155 variables, 104 binarias, 2117 restricciones | inestables {1: 31, 2: 64}
+    gurobi: estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=300.083 s | objetivo=0.0347874 | mipgap=35.7664 % | n_binarias=104 | inestables=95
+
+--- Instancia 6 de 15: c64x2, eps = 0.05, posicion = 2 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1153 variables, 102 binarias, 2102 restricciones | inestables {1: 34, 2: 59}
+    gurobi: estado=LIMITE_TIEMPO_SIN_SOLUCION | tiempo=300.108 s | objetivo=NA | mipgap=NA % | n_binarias=102 | inestables=93
+
+--- Instancia 7 de 15: c64x2, eps = 0.1, posicion = 0 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1176 variables, 125 binarias, 2187 restricciones | inestables {1: 52, 2: 64}
+    gurobi: estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=300.099 s | objetivo=0.0659001 | mipgap=90.4977 % | n_binarias=125 | inestables=116
+
+--- Instancia 8 de 15: c64x2, eps = 0.1, posicion = 1 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1181 variables, 130 binarias, 2204 restricciones | inestables {1: 57, 2: 64}
+    gurobi: estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=300.123 s | objetivo=0.0347874 | mipgap=51.0397 % | n_binarias=130 | inestables=121
+
+--- Instancia 9 de 15: c64x2, eps = 0.1, posicion = 2 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1175 variables, 124 binarias, 2184 restricciones | inestables {1: 51, 2: 64}
+    gurobi: estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=300.123 s | objetivo=0.0612261 | mipgap=72.7375 % | n_binarias=124 | inestables=115
+
+--- Instancia 10 de 15: c64x2, eps = 0.15, posicion = 0 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1188 variables, 137 binarias, 2228 restricciones | inestables {1: 64, 2: 64}
+    gurobi: estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=300.129 s | objetivo=0.0631048 | mipgap=77.1618 % | n_binarias=137 | inestables=128
+
+--- Instancia 11 de 15: c64x2, eps = 0.15, posicion = 1 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1187 variables, 136 binarias, 2224 restricciones | inestables {1: 63, 2: 64}
+    gurobi: estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=300.122 s | objetivo=0.0347874 | mipgap=52.0773 % | n_binarias=136 | inestables=127
+
+--- Instancia 12 de 15: c64x2, eps = 0.15, posicion = 2 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1181 variables, 130 binarias, 2204 restricciones | inestables {1: 57, 2: 64}
+    gurobi: estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=300.096 s | objetivo=0.0612261 | mipgap=100 % | n_binarias=130 | inestables=121
+
+--- Instancia 13 de 15: c64x2, eps = 0.2, posicion = 0 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1188 variables, 137 binarias, 2228 restricciones | inestables {1: 64, 2: 64}
+    gurobi: estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=300.103 s | objetivo=0.0631048 | mipgap=87.3566 % | n_binarias=137 | inestables=128
+
+--- Instancia 14 de 15: c64x2, eps = 0.2, posicion = 1 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1187 variables, 136 binarias, 2224 restricciones | inestables {1: 63, 2: 64}
+    gurobi: estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=300.094 s | objetivo=0.0349843 | mipgap=49.4836 % | n_binarias=136 | inestables=127
+
+--- Instancia 15 de 15: c64x2, eps = 0.2, posicion = 2 ---
+[Gurobi] Parámetros efectivos: timelimit_s=300.0, threads=10, semilla=42, mipgap=0.0001, mipgap_abs=1e-10, tol_integralidad=1e-05, tol_factibilidad=1e-06
+    MILP: 1187 variables, 136 binarias, 2224 restricciones | inestables {1: 63, 2: 64}
+    gurobi: estado=LIMITE_TIEMPO_CON_SOLUCION | tiempo=300.112 s | objetivo=0.0612261 | mipgap=100 % | n_binarias=136 | inestables=127
+
+CSV guardado en: C:\Users\dtama\Desktop\Verificacion-Robustez-Adversarial\resultados\calibracion\calibracion_b.csv
+
+----------------------------------------------------------------
+RESUMEN POR (ARQUITECTURA, EPS, SOLVER)
+----------------------------------------------------------------
+arq        eps solver     n n_inf n_adv n_lim  infactible  adversarial  limite  t_mediana_s
+c64x2     0.02 gurobi     3     3     0     0        1.00         0.00    0.00         2.20
+c64x2     0.05 gurobi     3     0     1     3        0.00         0.33    1.00       300.11
+c64x2      0.1 gurobi     3     0     3     3        0.00         1.00    1.00       300.12
+c64x2     0.15 gurobi     3     0     3     3        0.00         1.00    1.00       300.12
+c64x2      0.2 gurobi     3     0     3     3        0.00         1.00    1.00       300.10
+
+================================================================
+REPORTE DE VALIDACIÓN
+================================================================
+[OK] CSV escrito con las resoluciones previstas (15)
+[OK] Ninguna resolución quedó con estado OTRO
+----------------------------------------------------------------
+Resumen: 2 verificaciones, 0 fallas
+================================================================
